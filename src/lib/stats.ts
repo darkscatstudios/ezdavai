@@ -1,4 +1,4 @@
-import { WEEKS } from "../data/course";
+import { A1_WEEKS, WEEKS } from "../data/course";
 import type { AppState, DayActivity } from "../state/types";
 import { addDays, dayKey, previousDayKey, weekdayLetter } from "./date";
 
@@ -247,7 +247,14 @@ export function achievements(state: AppState, now: number): Achievement[] {
     {
       id: "a1",
       title: "Primer A1",
-      description: "Completa las 24 semanas del curso.",
+      description: "Completa las 24 semanas del tramo A1.",
+      unlocked: completed >= A1_WEEKS,
+      progress: `${Math.min(completed, A1_WEEKS)}/${A1_WEEKS}`,
+    },
+    {
+      id: "a2",
+      title: "A2 en marcha",
+      description: "Completa las 24 semanas del tramo A2.",
       unlocked: completed >= WEEKS.length,
       progress: `${completed}/${WEEKS.length}`,
     },

@@ -2,13 +2,16 @@ import { VOCAB_BY_RU, getVocab } from "./vocab";
 import { WEEKS_01_08 } from "./weeks-01-08";
 import { WEEKS_09_16 } from "./weeks-09-16";
 import { WEEKS_17_24 } from "./weeks-17-24";
+import { WEEKS_25_48 } from "./weeks-25-48";
 import type { Exercise, Week } from "./types";
 
-export const WEEKS: Week[] = [...WEEKS_01_08, ...WEEKS_09_16, ...WEEKS_17_24].sort(
+export const WEEKS: Week[] = [...WEEKS_01_08, ...WEEKS_09_16, ...WEEKS_17_24, ...WEEKS_25_48].sort(
   (a, b) => a.id - b.id,
 );
 
 export const WEEKS_BY_ID: ReadonlyMap<number, Week> = new Map(WEEKS.map((week) => [week.id, week]));
+export const A1_WEEKS = 24;
+export const TOTAL_WEEKS = WEEKS.length;
 
 export function getWeek(id: number): Week {
   const week = WEEKS_BY_ID.get(id);

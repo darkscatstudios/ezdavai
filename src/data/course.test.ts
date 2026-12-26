@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { WEEKS, STARTER_WORDS } from "./course";
-import { EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB, VOCAB_BY_RU, getVocab } from "./vocab";
+import { A1_WEEKS, TOTAL_WEEKS, WEEKS, STARTER_WORDS } from "./course";
+import { A2_VOCAB, EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB, VOCAB_BY_RU, getVocab } from "./vocab";
 
 const CYR = /[А-Яа-яЁё]/;
 const LATIN = /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]/;
@@ -48,7 +48,7 @@ function collectRussianContent(): string[] {
   return out;
 }
 
-describe("vocabulario: manual y ampliación A1", () => {
+describe("vocabulario: manual, ampliación A1 y A2", () => {
   it("contiene 568 entradas con id único y ruso no vacío", () => {
     expect(MANUAL_VOCAB).toHaveLength(568);
     expect(new Set(MANUAL_VOCAB.map((entry) => entry.id)).size).toBe(568);
@@ -62,12 +62,9 @@ describe("vocabulario: manual y ampliación A1", () => {
     }
   });
 
-  it("añade 212 fichas A1 en los 15 temas y suma 780 entradas únicas", () => {
+  it("añade 212 fichas A1 en los 15 temas y deja 780 entradas A1", () => {
     expect(EXPANSION_VOCAB).toHaveLength(212);
-    expect(VOCAB).toHaveLength(780);
-    expect(new Set(VOCAB.map((entry) => entry.id)).size).toBe(780);
-    expect(new Set(VOCAB.map((entry) => entry.ru)).size).toBe(780);
-    expect(new Set(VOCAB.map((entry) => entry.topic)).size).toBe(15);
+    expect(MANUAL_VOCAB.length + EXPANSION_VOCAB.length).toBe(780);
     expect(EXPANSION_VOCAB[0].id).toBe("w0569");
     expect(EXPANSION_VOCAB.at(-1)?.id).toBe("w0780");
 
@@ -77,6 +74,24 @@ describe("vocabulario: manual y ampliación A1", () => {
       expect(entry.es.length).toBeGreaterThan(0);
       expect(CYR.test(entry.ru)).toBe(true);
       expect(manualTopics.get(entry.topic)).toBe(entry.topicSlug);
+      expect(VOCAB_BY_RU.get(entry.ru)).toBe(entry);
+    }
+  });
+
+  it("añade 520 fichas A2, suma 1300 entradas únicas y 20 temas", () => {
+    expect(A2_VOCAB).toHaveLength(520);
+    expect(VOCAB).toHaveLength(1300);
+    expect(new Set(VOCAB.map((entry) => entry.id)).size).toBe(1300);
+    expect(new Set(VOCAB.map((entry) => entry.ru)).size).toBe(1300);
+    expect(new Set(VOCAB.map((entry) => entry.topic)).size).toBe(20);
+    expect(A2_VOCAB[0].id).toBe("w0781");
+    expect(A2_VOCAB.at(-1)?.id).toBe("w1300");
+    const topics = new Map(VOCAB.map((entry) => [entry.topic, entry.topicSlug]));
+    for (const entry of A2_VOCAB) {
+      expect(entry.ru.trim()).toBe(entry.ru);
+      expect(entry.es.length).toBeGreaterThan(0);
+      expect(CYR.test(entry.ru)).toBe(true);
+      expect(topics.get(entry.topic)).toBe(entry.topicSlug);
       expect(VOCAB_BY_RU.get(entry.ru)).toBe(entry);
     }
   });
@@ -113,12 +128,16 @@ describe("vocabulario: manual y ampliación A1", () => {
   });
 });
 
-describe("curso de 24 semanas", () => {
-  it("tiene 24 semanas en orden, con fases válidas y contenido completo", () => {
-    expect(WEEKS.map((week) => week.id)).toEqual(Array.from({ length: 24 }, (_, i) => i + 1));
+describe("curso de 48 semanas: A1 y A2", () => {
+  it("tiene 48 semanas en orden, 6 fases por nivel y contenido completo", () => {
+    expect(TOTAL_WEEKS).toBe(48);
+    expect(A1_WEEKS).toBe(24);
+    expect(WEEKS.map((week) => week.id)).toEqual(Array.from({ length: 48 }, (_, i) => i + 1));
+    expect(WEEKS.slice(0, A1_WEEKS).every((week) => week.phase <= 6)).toBe(true);
+    expect(WEEKS.slice(A1_WEEKS).every((week) => week.phase >= 7 && week.phase <= 12)).toBe(true);
     for (const week of WEEKS) {
       expect(week.phase).toBeGreaterThanOrEqual(1);
-      expect(week.phase).toBeLessThanOrEqual(6);
+      expect(week.phase).toBeLessThanOrEqual(12);
       expect(week.title.length).toBeGreaterThan(4);
       expect(week.goal.length).toBeGreaterThan(15);
       expect(week.notes.length).toBeGreaterThanOrEqual(3);

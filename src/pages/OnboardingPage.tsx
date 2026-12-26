@@ -42,7 +42,7 @@ export function OnboardingPage() {
             cada día.
           </h1>
           <p>
-            Micro-lecciones, memoria a largo plazo y cero agobio. Tu primer A1 empieza con una palabra.
+            Micro-lecciones, memoria a largo plazo y cero agobio. Tu camino hasta el A2 empieza con una palabra.
           </p>
         </div>
 
@@ -97,7 +97,7 @@ export function OnboardingPage() {
                 <li>
                   <span className="feature-icon feature-gold"><Route size={19} aria-hidden="true" /></span>
                   <div>
-                    <strong>24 semanas con rumbo</strong>
+                    <strong>48 semanas: A1 y A2</strong>
                     <span>Del alfabeto al aspecto verbal, sin saltos ni relleno.</span>
                   </div>
                 </li>

@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { WEEKS } from "../data/course";
 
 export type RoutePage = "home" | "path" | "week" | "lesson" | "review" | "vocab" | "progress" | "guide";
 
@@ -19,7 +20,7 @@ export function parseRoute(hash: string): AppRoute {
   const parts = clean.split("/").filter(Boolean);
   if ((parts[0] === "semana" || parts[0] === "leccion") && parts[1]) {
     const weekId = Number(parts[1]);
-    if (Number.isInteger(weekId) && weekId >= 1 && weekId <= 24) {
+    if (Number.isInteger(weekId) && weekId >= 1 && weekId <= WEEKS.length) {
       return { page: parts[0] === "semana" ? "week" : "lesson", weekId, hash };
     }
   }

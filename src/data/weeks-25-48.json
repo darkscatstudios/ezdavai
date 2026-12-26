@@ -1,0 +1,3090 @@
+[
+  {
+    "id": 25,
+    "phase": 7,
+    "title": "A2: mapa del terreno",
+    "goal": "Reconocer lo que ya dominas de A1 y usar los seis casos para contar experiencias cotidianas con más precisión.",
+    "notes": [
+      {
+        "title": "Los casos, por su función",
+        "body": "No estudies terminaciones sueltas: pregunta qué papel cumple la palabra. Nominativo: quién o qué. Genitivo: de quién, sin, cantidad. Dativo: a quién, para quién. Acusativo: objeto directo. Instrumental: con quién o con qué. Prepositivo: dónde o sobre qué.",
+        "examples": [
+          {
+            "ru": "Я чита́ю кни́гу.",
+            "es": "Leo un libro (acusativo)."
+          },
+          {
+            "ru": "Я говорю́ с дру́гом.",
+            "es": "Hablo con un amigo (instrumental)."
+          },
+          {
+            "ru": "Я ду́маю о пое́здке.",
+            "es": "Pienso en el viaje (prepositivo)."
+          }
+        ]
+      },
+      {
+        "title": "De A1 a A2: frases más largas",
+        "body": "A2 no exige discursos largos: exige conectar frases sencillas y añadir motivo, tiempo y comparación. Empieza por una idea clara y añade una sola capa: porque, cuando, pero, por eso.",
+        "examples": [
+          {
+            "ru": "Я учу́ ру́сский, потому́ что хочу́ рабо́тать в Росси́и.",
+            "es": "Estudio ruso porque quiero trabajar en Rusia."
+          },
+          {
+            "ru": "Вчера́ я был до́ма, но сейча́с иду́ гуля́ть.",
+            "es": "Ayer estuve en casa, pero ahora voy a pasear."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "жизнь",
+      "мир",
+      "си́ла",
+      "пра́вда",
+      "ме́сто",
+      "раз",
+      "де́ло",
+      "сторона́",
+      "наро́д",
+      "гру́ппа"
+    ],
+    "matchWords": [
+      "жизнь",
+      "мир",
+      "си́ла",
+      "ме́сто"
+    ],
+    "evidence": "Escribe 8 frases sobre tu semana usando tres casos. Añade 10 palabras A2 a tu mazo.",
+    "resources": {
+      "extra": "A2 · TBU: introducción y diagnóstico"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Elige la forma correcta",
+        "prompt": "Мне 20 лет. Я ___ в Испа́нии.",
+        "options": [
+          "живу́",
+          "живёт",
+          "живёшь",
+          "живу́т"
+        ],
+        "correct": 0,
+        "explanation": "Я живу́ — primera persona singular de жить."
+      },
+      {
+        "type": "choice",
+        "instruction": "Aspecto y pasado",
+        "prompt": "Вчера́ я ___ но́вую кни́гу.",
+        "options": [
+          "купи́л",
+          "покупа́ю",
+          "куплю́",
+          "купи́ть"
+        ],
+        "correct": 0,
+        "explanation": "Вчера́ + perfectivo: купи́л; la acción está terminada."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Ayer leí un libro interesante.",
+        "answer": [
+          "Вчера́",
+          "я",
+          "прочита́л",
+          "интере́сную",
+          "кни́гу."
+        ],
+        "bank": [
+          "Вчера́",
+          "я",
+          "прочита́л",
+          "интере́сную",
+          "кни́гу."
+        ],
+        "explanation": "Проце́сс зако́нчен: прочита́л. Интере́сную concuerda con кни́гу."
+      },
+      {
+        "type": "choice",
+        "instruction": "Concordancia",
+        "prompt": "¿Cuál es «mi lugar»?",
+        "options": [
+          "моё ме́сто",
+          "моя́ ме́сто",
+          "мои́ ме́сто",
+          "моего́ ме́сто"
+        ],
+        "correct": 0,
+        "explanation": "Ме́сто es neutro: моё ме́сто."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "phase": 7,
+    "title": "Plurales que ya no asustan",
+    "goal": "Formar y reconocer plurales de genitivo, dativo, instrumental y prepositivo.",
+    "notes": [
+      {
+        "title": "Genitivo plural: de cero a muchos",
+        "body": "El genitivo plural se usa con números 5+, мно́го, ма́ло, не́сколько, нет. Terminaciones frecuentes: -ов/-ев (masculinos), -ей (femeninos en -ь y algunos masculinos), cero en muchas femeninas y neutras. Aprende cada plural como una pareja: кни́га → книг, друг → друзе́й.",
+        "examples": [
+          {
+            "ru": "пять книг",
+            "es": "cinco libros"
+          },
+          {
+            "ru": "мно́го друзе́й",
+            "es": "muchos amigos"
+          },
+          {
+            "ru": "не́сколько рубле́й",
+            "es": "varios rublos"
+          }
+        ]
+      },
+      {
+        "title": "Dativo, instrumental y prepositivo plural",
+        "body": "En plural los tres casos comparten terminaciones muy regulares: dativo -ам/-ям, instrumental -ами/-ями, prepositivo -ах/-ях. El adjetivo concuerda en caso y número, pero tiene terminaciones propias: dativo -ым/-им, instrumental -ыми/-ими, prepositivo -ых/-их.",
+        "examples": [
+          {
+            "ru": "по города́м",
+            "es": "por las ciudades"
+          },
+          {
+            "ru": "с друзья́ми",
+            "es": "con amigos"
+          },
+          {
+            "ru": "о кни́гах",
+            "es": "sobre libros"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "весь",
+      "не́который",
+      "о́ба",
+      "не́сколько",
+      "друг дру́га",
+      "сто́лько",
+      "па́ра",
+      "полови́на",
+      "миллио́н",
+      "че́тверть"
+    ],
+    "matchWords": [
+      "весь",
+      "не́который",
+      "о́ба",
+      "не́сколько"
+    ],
+    "evidence": "Escribe cinco frases con «мно́го / не́сколько / с / о» y plurales. Cuenta tus compras de la semana.",
+    "resources": {
+      "extra": "A2 · TBU: sistema de casos, plural"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Genitivo plural",
+        "prompt": "Пять ___ (год) — э́то мно́го.",
+        "options": [
+          "лет",
+          "го́да",
+          "го́ды",
+          "годо́в"
+        ],
+        "correct": 0,
+        "explanation": "год → лет con 5–20 y con números terminados en 5–9 o 0; год → го́да con 2–4, salvo 12–14."
+      },
+      {
+        "type": "choice",
+        "instruction": "Dativo plural",
+        "prompt": "Я помога́ю ___ (мои́ роди́тели).",
+        "options": [
+          "роди́телям",
+          "роди́телей",
+          "роди́телями",
+          "роди́телях"
+        ],
+        "correct": 0,
+        "explanation": "Помога́ть + dativo plural: роди́телям."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Hablamos con amigos sobre libros.",
+        "answer": [
+          "Мы",
+          "говори́м",
+          "с друзья́ми",
+          "о",
+          "кни́гах."
+        ],
+        "bank": [
+          "Мы",
+          "говори́м",
+          "с друзья́ми",
+          "о",
+          "кни́гах."
+        ],
+        "explanation": "Instrumental plural: с друзья́ми; prepositivo plural: о кни́гах."
+      },
+      {
+        "type": "choice",
+        "instruction": "Instrumental plural",
+        "prompt": "В шко́ле я учу́сь с хоро́шими ___.",
+        "options": [
+          "друзья́ми",
+          "друзе́й",
+          "дру́жба",
+          "друзья́х"
+        ],
+        "correct": 0,
+        "explanation": "Instrumental plural de друг: друзья́ми."
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "phase": 7,
+    "title": "Adjetivos y pronombres que acompañan",
+    "goal": "Concordar adjetivos, posesivos y demostrativos con el sustantivo en los seis casos.",
+    "notes": [
+      {
+        "title": "El adjetivo copia al sustantivo",
+        "body": "Adjetivo y sustantivo comparten caso, número y género. Aprende grupos de terminaciones por caso: но́вый дом; но́вого до́ма; но́вому до́му; но́вый дом; но́вым до́мом; о но́вом до́ме. En femenino: но́вая кни́га; но́вой кни́ги; но́вой кни́ге…",
+        "examples": [
+          {
+            "ru": "но́вый дом",
+            "es": "una casa nueva (nominativo)"
+          },
+          {
+            "ru": "но́вого до́ма",
+            "es": "de una casa nueva (genitivo)"
+          },
+          {
+            "ru": "но́вому до́му",
+            "es": "a una casa nueva (dativo)"
+          }
+        ]
+      },
+      {
+        "title": "Posesivos y demostrativos",
+        "body": "мой, твой, наш, ваш y свой cambian como adjetivos: мой дом, моя́ кни́га, моё окно́, мои́ друзья́. э́тот y тот también: э́тот дом, э́того до́ма, э́тому до́му; э́ти дома́, э́тих домо́в. весь significa «todo entero»: весь го́род, вся семья́, всё вре́мя, все лю́ди.",
+        "examples": [
+          {
+            "ru": "мой но́вый дом",
+            "es": "mi casa nueva"
+          },
+          {
+            "ru": "э́та кни́га",
+            "es": "este libro"
+          },
+          {
+            "ru": "все студе́нты",
+            "es": "todos los estudiantes"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "ну́жный",
+      "взро́слый",
+      "серьёзный",
+      "ве́жливый",
+      "споко́йный",
+      "ста́рший",
+      "мла́дший",
+      "обы́чный",
+      "изве́стный",
+      "дома́шний"
+    ],
+    "matchWords": [
+      "ну́жный",
+      "взро́слый",
+      "серьёзный",
+      "ве́жливый"
+    ],
+    "evidence": "Describe tu habitación y tu familia con 8 frases usando dos adjetivos y dos posesivos.",
+    "resources": {
+      "extra": "A2 · TBU: adjetivos y pronombres"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Concordancia",
+        "prompt": "У меня́ нет ___ кни́ги. (nueva)",
+        "options": [
+          "но́вой",
+          "но́вая",
+          "но́вую",
+          "но́вое"
+        ],
+        "correct": 0,
+        "explanation": "Genitivo femenino: нет + но́вой кни́ги."
+      },
+      {
+        "type": "choice",
+        "instruction": "Concordancia",
+        "prompt": "Я помога́ю ___ бра́ту. (mayor)",
+        "options": [
+          "ста́ршему",
+          "ста́рший",
+          "ста́ршего",
+          "ста́ршим"
+        ],
+        "correct": 0,
+        "explanation": "Dativo masculino: ста́ршему бра́ту."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Esta es mi casa nueva.",
+        "answer": [
+          "Э́то",
+          "мой",
+          "но́вый",
+          "дом."
+        ],
+        "bank": [
+          "Э́то",
+          "мой",
+          "но́вый",
+          "дом."
+        ],
+        "explanation": "Дом es masculino: мой но́вый дом."
+      },
+      {
+        "type": "choice",
+        "instruction": "Prepositivo",
+        "prompt": "Мы говори́ли об ___ фи́льме. (este)",
+        "options": [
+          "э́том",
+          "э́тот",
+          "э́того",
+          "э́тому"
+        ],
+        "correct": 0,
+        "explanation": "Prepositivo masculino: об э́том фи́льме."
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "phase": 7,
+    "title": "El imperativo y las peticiones",
+    "goal": "Dar órdenes, consejos y peticiones amables con el imperativo y fórmulas de cortesía.",
+    "notes": [
+      {
+        "title": "Imperativo: tres finales",
+        "body": "El imperativo se forma desde la 3.ª persona plural del presente: чита́ют → чита́й; говоря́т → говори́; смо́трят → смотри́. Añade -те para usted/ustedes o para ser amable: чита́йте, говори́те, смотри́те. Algunos son irregulares: дать → дай, сказа́ть → скажи́, откры́ть → откро́й.",
+        "examples": [
+          {
+            "ru": "Чита́йте, пожа́луйста.",
+            "es": "Lea, por favor."
+          },
+          {
+            "ru": "Скажи́ мне.",
+            "es": "Dímelo."
+          },
+          {
+            "ru": "Откро́йте дверь.",
+            "es": "Abran la puerta."
+          }
+        ]
+      },
+      {
+        "title": "Pedir sin sonar brusco",
+        "body": "Para pedir algo con cortesía: Бу́дьте добры́, … + imperativo; Мо́жно мне…?; Извини́те, … . El aspecto matiza la petición: откро́й окно́ presenta la acción como cerrada; открыва́й окно́ también puede pedir que empieces ahora, pero suele insistir en el proceso o en un hábito. Consejo: не опа́здывай, одева́йся тепле́е.",
+        "examples": [
+          {
+            "ru": "Бу́дьте добры́, повтори́те.",
+            "es": "Sea tan amable, repítalo."
+          },
+          {
+            "ru": "Мо́жно мне вопро́с?",
+            "es": "¿Puedo hacer una pregunta?"
+          },
+          {
+            "ru": "Не опа́здывай!",
+            "es": "¡No llegues tarde!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "сове́товать / посове́товать",
+      "предлага́ть / предложи́ть",
+      "отка́зываться / отказа́ться",
+      "соглаша́ться / согласи́ться",
+      "обеща́ть / пообеща́ть",
+      "стара́ться",
+      "меша́ть / помеша́ть",
+      "извини́ть / извиня́ть",
+      "благодари́ть / поблагодари́ть",
+      "поздравля́ю"
+    ],
+    "matchWords": [
+      "сове́товать / посове́товать",
+      "предлага́ть / предложи́ть",
+      "отка́зываться / отказа́ться",
+      "соглаша́ться / согласи́ться"
+    ],
+    "evidence": "Graba 1 min: tres peticiones a un amigo y dos a un desconocido. Usa imperativos formales e informales.",
+    "resources": {
+      "extra": "A2 · TBU: imperativo y peticiones"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Imperativo informal (tú)",
+        "prompt": "___ дверь, пожа́луйста. (Abre la puerta ahora.)",
+        "options": [
+          "Откро́й",
+          "Откры́л",
+          "Откры́ть",
+          "Откро́ет"
+        ],
+        "correct": 0,
+        "explanation": "Imperativo informal de откры́ть: откро́й. Откры́ть = infinitivo; откро́ет = presente/futuro; откры́л = pasado."
+      },
+      {
+        "type": "choice",
+        "instruction": "Imperativo formal",
+        "prompt": "Бу́дьте добры́, ___ ме́дленнее.",
+        "options": [
+          "говори́те",
+          "говори́шь",
+          "говори́ть",
+          "говоря́т"
+        ],
+        "correct": 0,
+        "explanation": "Imperativo formal: говори́те."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "No llegues tarde, ven a tiempo.",
+        "answer": [
+          "Не",
+          "опа́здывай,",
+          "приходи́",
+          "во́время."
+        ],
+        "bank": [
+          "Не",
+          "опа́здывай,",
+          "приходи́",
+          "во́время."
+        ],
+        "explanation": "Imperativos informales: не опа́здывай, приходи́ во́время."
+      },
+      {
+        "type": "choice",
+        "instruction": "Infinitivo",
+        "prompt": "Разреши́те ___ оди́н вопро́с?",
+        "options": [
+          "зада́ть",
+          "задава́ть",
+          "зада́м",
+          "зада́ст"
+        ],
+        "correct": 0,
+        "explanation": "Зада́ть вопро́с = hacer una pregunta. Разреши́те + infinitivo; задава́ть sería imperfectivo."
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "phase": 8,
+    "title": "Movimiento con prefijos I: llegar y salir",
+    "goal": "Usar verbos de movimiento con по-, при-, у-, вы- y в- para salida, llegada y entrada.",
+    "notes": [
+      {
+        "title": "Prefijos que cambian la dirección",
+        "body": "La raíz de movimiento se combina con prefijos: идти/ходить → пойти́ (ponerse en marcha), прийти́ (llegar a pie), уйти́ (marcharse), вы́йти (salir), войти́ (entrar). En pasado: пришёл, пришла́, пришли́; en futuro: приду́, придёшь.",
+        "examples": [
+          {
+            "ru": "Я пришёл домо́й.",
+            "es": "Llegué a casa (a pie)."
+          },
+          {
+            "ru": "Он вы́шел из до́ма.",
+            "es": "Salió de casa."
+          },
+          {
+            "ru": "Мы уе́хали в Москву́.",
+            "es": "Nos fuimos a Moscú (en vehículo)."
+          }
+        ]
+      },
+      {
+        "title": "Una dirección, un verbo",
+        "body": "Los verbos unidireccionales (идти́, е́хать) describen un trayecto ahora o en una dirección; los multidireccionales (ходи́ть, е́здить) describen hábitos, idas y vueltas o experiencia. Вчера́ я ходи́л в теа́тр = fui al teatro y volví. Сейча́с я иду́ в теа́тр = estoy yendo.",
+        "examples": [
+          {
+            "ru": "Я иду́ в шко́лу.",
+            "es": "Voy a la escuela (ahora)."
+          },
+          {
+            "ru": "Я хожу́ в шко́лу ка́ждый день.",
+            "es": "Voy a la escuela cada día."
+          },
+          {
+            "ru": "Вчера́ я е́здил в центр.",
+            "es": "Ayer fui al centro y volví."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "войти́ / входи́ть",
+      "вы́йти / выходи́ть",
+      "прие́хать / приезжа́ть",
+      "уе́хать / уезжа́ть",
+      "подойти́ / подходи́ть",
+      "отойти́ / отходи́ть",
+      "перейти́ / переходи́ть",
+      "пройти́ / проходи́ть",
+      "дойти́ / доходи́ть",
+      "оста́ться / остава́ться"
+    ],
+    "matchWords": [
+      "войти́ / входи́ть",
+      "вы́йти / выходи́ть",
+      "прие́хать / приезжа́ть",
+      "уе́хать / уезжа́ть"
+    ],
+    "evidence": "Cuenta tu trayecto de ayer y el de hoy en 6 frases. Alterna идти/ходить y ехать/ездить.",
+    "resources": {
+      "extra": "A2 · TBU: prefijos по-, при-, у-, вы-, в-"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Movimiento",
+        "prompt": "Ка́ждый день я ___ в шко́лу пешко́м.",
+        "options": [
+          "хожу́",
+          "иду́",
+          "пое́ду",
+          "лечу́"
+        ],
+        "correct": 0,
+        "explanation": "Hábito e ida y vuelta: хожу́. Иду́ sería ahora, en este momento."
+      },
+      {
+        "type": "choice",
+        "instruction": "Prefijo вы-",
+        "prompt": "Он ___ из магази́на с паке́том.",
+        "options": [
+          "вы́шел",
+          "вошёл",
+          "входи́л",
+          "въе́хал"
+        ],
+        "correct": 0,
+        "explanation": "Salir de un interior: вы́шел (de вы́йти)."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Mañana vendré a casa.",
+        "answer": [
+          "За́втра",
+          "я",
+          "приду́",
+          "домо́й."
+        ],
+        "bank": [
+          "За́втра",
+          "я",
+          "приду́",
+          "домо́й."
+        ],
+        "explanation": "Прийти́ → приду́; llegar a casa."
+      },
+      {
+        "type": "choice",
+        "instruction": "Prefijo до-",
+        "prompt": "Мы ___ до па́рка за де́сять ми́нут.",
+        "options": [
+          "дошли́",
+          "пришли́",
+          "вы́шли",
+          "перешли́"
+        ],
+        "correct": 0,
+        "explanation": "Дойти́ до + genitivo: дошли́ до па́рка."
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "phase": 8,
+    "title": "Movimiento con prefijos II: traer y llevar",
+    "goal": "Distinguir нести/носить y везти/возить; usar принести́, привезти́, отнести́ y увезти́.",
+    "notes": [
+      {
+        "title": "Llevar a pie y en vehículo",
+        "body": "нести/носить = llevar cargando, a pie; везти/возить = llevar en vehículo. нести́, везти́ son para un trayecto concreto; носи́ть, вози́ть para hábitos. вести/водить se usan con personas o animales que van con nosotros: веду́ ребёнка в сад.",
+        "examples": [
+          {
+            "ru": "Я несу́ су́мку.",
+            "es": "Llevo una bolsa (a pie, ahora)."
+          },
+          {
+            "ru": "Я везу́ дете́й в шко́лу.",
+            "es": "Llevo a los niños a la escuela (en coche)."
+          },
+          {
+            "ru": "Он но́сит очки́.",
+            "es": "Él lleva gafas."
+          }
+        ]
+      },
+      {
+        "title": "Traer o llevar según el prefijo",
+        "body": "принести/приносить = traer a pie; привезти/привозить = traer en vehículo; отнести/относить = llevar a pie; отвезти/отвозить = llevar en vehículo. El prefijo при- acerca; от- aleja.",
+        "examples": [
+          {
+            "ru": "Принеси́ мне кни́гу.",
+            "es": "Tráeme el libro (a pie)."
+          },
+          {
+            "ru": "Мы привезли́ пода́рки.",
+            "es": "Trajimos los regalos (en vehículo)."
+          },
+          {
+            "ru": "Он отнёс письмо́ на по́чту.",
+            "es": "Llevó la carta a Correos (a pie)."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "нести́",
+      "носи́ть",
+      "везти́",
+      "вози́ть",
+      "вести́",
+      "води́ть",
+      "принести́ / приноси́ть",
+      "привезти́ / привози́ть",
+      "прие́хать / приезжа́ть",
+      "уе́хать / уезжа́ть"
+    ],
+    "matchWords": [
+      "нести́",
+      "носи́ть",
+      "везти́",
+      "вози́ть"
+    ],
+    "evidence": "Escribe seis frases con нести/носить, везти/возить y принести/привезти.",
+    "resources": {
+      "extra": "A2 · TBU: глаго́лы движе́ния с приста́вками"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Traer a pie",
+        "prompt": "Он ___ мне кни́гу: шёл пешко́м.",
+        "options": [
+          "принёс",
+          "привёз",
+          "отвёз",
+          "увёз"
+        ],
+        "correct": 0,
+        "explanation": "Traer a pie: принести́ → принёс."
+      },
+      {
+        "type": "choice",
+        "instruction": "Futuro",
+        "prompt": "Я иду́ к тебе́ пешко́м и ___ тебе́ кни́гу.",
+        "options": [
+          "принесу́",
+          "привезу́",
+          "прихожу́",
+          "вы́хожу"
+        ],
+        "correct": 0,
+        "explanation": "Futuro de принести́: принесу́; a pie."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Llevé los libros a casa (a pie).",
+        "answer": [
+          "Я",
+          "отнёс",
+          "кни́ги",
+          "домо́й."
+        ],
+        "bank": [
+          "Я",
+          "отнёс",
+          "кни́ги",
+          "домо́й."
+        ],
+        "explanation": "Отнести́ → отнёс: llevar a pie, alejándose."
+      },
+      {
+        "type": "choice",
+        "instruction": "Hábito",
+        "prompt": "Она́ ___ сы́на в шко́лу пешко́м ка́ждый день.",
+        "options": [
+          "во́дит",
+          "во́зит",
+          "ведёт",
+          "но́сит"
+        ],
+        "correct": 0,
+        "explanation": "Hábito: води́ть; ведёт sería ahora."
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "phase": 8,
+    "title": "Cómo ocurrió: pasado y estilo",
+    "goal": "Contar una historia pasada enlazando acciones terminadas y acciones en proceso con el aspecto verbal.",
+    "notes": [
+      {
+        "title": "Fondo y primer plano",
+        "body": "El imperfectivo pinta el fondo: qué pasaba, cómo era, qué se repetía. El perfectivo marca el suceso que hace avanzar la historia: qué ocurrió y terminó. Я чита́л кни́гу, когда́ позвони́л друг. = Estaba leyendo cuando llamó un amigo.",
+        "examples": [
+          {
+            "ru": "Я чита́л кни́гу, когда́ позвони́л друг.",
+            "es": "Estaba leyendo cuando llamó un amigo."
+          },
+          {
+            "ru": "Мы жи́ли в дере́вне, пото́м перее́хали в го́род.",
+            "es": "Vivíamos en el pueblo; después nos mudamos a la ciudad."
+          }
+        ]
+      },
+      {
+        "title": "Conectores del relato",
+        "body": "Usa marcadores de tiempo: вчера́, в про́шлом году́, когда́, пото́м, че́рез час. Una historia sencilla sigue: cuándo → qué pasaba → qué ocurrió → cómo terminó.",
+        "examples": [
+          {
+            "ru": "Вчера́ ве́чером я был до́ма.",
+            "es": "Ayer por la noche estaba en casa."
+          },
+          {
+            "ru": "Снача́ла мы пошли́ в кафе́, а пото́м в кино́.",
+            "es": "Primero fuimos al café y después al cine."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "случи́ться / случа́ться",
+      "происходи́ть / произойти́",
+      "заме́тить / замеча́ть",
+      "вспо́мнить / вспомина́ть",
+      "узна́ть / узнава́ть",
+      "удиви́ться / удивля́ться",
+      "каза́ться / показа́ться",
+      "получи́ться / получа́ться",
+      "по́зже",
+      "ра́ньше"
+    ],
+    "matchWords": [
+      "случи́ться / случа́ться",
+      "узна́ть / узнава́ть",
+      "заме́тить / замеча́ть",
+      "вспо́мнить / вспомина́ть"
+    ],
+    "evidence": "Escribe una anécdota de 8 frases: dos imperfectivos de fondo y tres perfectivos de acción.",
+    "resources": {
+      "extra": "A2 · TBU: вид глаго́ла в проше́дшем вре́мени"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Fondo en proceso",
+        "prompt": "Я ___ кни́гу, когда́ позвони́л друг.",
+        "options": [
+          "чита́л",
+          "прочита́л",
+          "чита́ю",
+          "бу́ду чита́ть"
+        ],
+        "correct": 0,
+        "explanation": "Fondo en proceso: чита́л (imperfectivo)."
+      },
+      {
+        "type": "choice",
+        "instruction": "Resultado terminado",
+        "prompt": "Вчера́ я ___ э́ту кни́гу до конца́.",
+        "options": [
+          "прочита́л",
+          "чита́л",
+          "чита́ю",
+          "бу́ду чита́ть"
+        ],
+        "correct": 0,
+        "explanation": "Resultado terminado: прочита́л."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Ayer vi a un amigo cuando salía del trabajo.",
+        "answer": [
+          "Вчера́",
+          "я",
+          "ви́дел",
+          "дру́га,",
+          "когда́",
+          "вы́ходил",
+          "с",
+          "рабо́ты."
+        ],
+        "bank": [
+          "Вчера́",
+          "я",
+          "ви́дел",
+          "дру́га,",
+          "когда́",
+          "вы́ходил",
+          "с",
+          "рабо́ты."
+        ],
+        "explanation": "Ви́дел = lo veía; выходи́л = salía (fondo)."
+      },
+      {
+        "type": "choice",
+        "instruction": "Pasado",
+        "prompt": "Он ___ в Росси́и в 2020 году́.",
+        "options": [
+          "жил",
+          "живёт",
+          "бу́дет жить",
+          "живи́"
+        ],
+        "correct": 0,
+        "explanation": "Pasado, acción durativa: жи́л."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "phase": 8,
+    "title": "Planes, promesas y futuro",
+    "goal": "Expresar planes, promesas, decisiones y predicciones combinando futuro compuesto, futuro perfectivo y собира́ться.",
+    "notes": [
+      {
+        "title": "Dos futuros",
+        "body": "El futuro imperfectivo (бу́ду + infinitivo) describe proceso, plan o hábito: За́втра я бу́ду чита́ть. El futuro perfectivo es una sola palabra y suele prometer resultado: Я прочита́ю кни́гу. No existe presente perfectivo: la forma прочита́ю siempre es futuro.",
+        "examples": [
+          {
+            "ru": "За́втра я бу́ду чита́ть.",
+            "es": "Mañana leeré / voy a estar leyendo."
+          },
+          {
+            "ru": "Я прочита́ю кни́гу.",
+            "es": "Leeré el libro (lo terminaré)."
+          }
+        ]
+      },
+      {
+        "title": "Собира́ться, обеща́ть, реши́ть",
+        "body": "собира́ться + infinitivo = pensar, tener la intención de; обеща́ть = prometer; реши́ть = decidir; наде́яться = esperar. Собира́юсь пое́хать ле́том. Обеща́ю позвони́ть. Реши́ли встре́титься в суббо́ту.",
+        "examples": [
+          {
+            "ru": "Я собира́юсь пое́хать ле́том.",
+            "es": "Pienso ir en verano."
+          },
+          {
+            "ru": "Обеща́ю позвони́ть.",
+            "es": "Prometo llamar."
+          },
+          {
+            "ru": "Мы реши́ли встре́титься в суббо́ту.",
+            "es": "Decidimos quedar el sábado."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "обеща́ть / пообеща́ть",
+      "предлага́ть / предложи́ть",
+      "соглаша́ться / согласи́ться",
+      "отка́зываться / отказа́ться",
+      "наде́яться",
+      "собира́ться / собра́ться",
+      "встреча́ться / встре́титься",
+      "проводи́ть / провести́",
+      "измени́ть / изменя́ть",
+      "реше́ние"
+    ],
+    "matchWords": [
+      "обеща́ть / пообеща́ть",
+      "предлага́ть / предложи́ть",
+      "соглаша́ться / согласи́ться",
+      "отка́зываться / отказа́ться"
+    ],
+    "evidence": "Escribe tres planes, dos promesas y una predicción. Usa собира́ться, обеща́ть y futuro perfectivo.",
+    "resources": {
+      "extra": "A2 · TBU: бу́дущее вре́мя; вид глаго́ла"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Promesa",
+        "prompt": "Сейча́с я ___ тебе́, что приду́.",
+        "options": [
+          "обеща́ю",
+          "обеща́л",
+          "обеща́ют",
+          "обеща́ть"
+        ],
+        "correct": 0,
+        "explanation": "Promesa en el momento de hablar: обеща́ю."
+      },
+      {
+        "type": "choice",
+        "instruction": "Intención",
+        "prompt": "Она́ ___ пое́хать в Москву́ ле́том.",
+        "options": [
+          "собира́ется",
+          "собира́ть",
+          "соберёт",
+          "собрала́"
+        ],
+        "correct": 0,
+        "explanation": "Собира́ться + infinitivo: intención."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Mañana te llamaré sin falta.",
+        "answer": [
+          "За́втра",
+          "я",
+          "обяза́тельно",
+          "тебе́",
+          "позвоню́."
+        ],
+        "bank": [
+          "За́втра",
+          "я",
+          "обяза́тельно",
+          "тебе́",
+          "позвоню́."
+        ],
+        "explanation": "Futuro perfectivo позвони́ть → позвоню́; resultado prometido."
+      },
+      {
+        "type": "choice",
+        "instruction": "Futuro",
+        "prompt": "Когда́ я приду́ домо́й, я сра́зу ___ тебе́.",
+        "options": [
+          "позвоню́",
+          "звоню́",
+          "позвони́л",
+          "позвони́ть"
+        ],
+        "correct": 0,
+        "explanation": "Después de приду́, la acción siguiente es un resultado: позвоню́."
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "phase": 9,
+    "title": "Viajes: billetes, hotel y transporte",
+    "goal": "Resolver situaciones de viaje: comprar billetes, registrarse en el hotel, preguntar horarios y transporte.",
+    "notes": [
+      {
+        "title": "Moverse por la ciudad",
+        "body": "Para el medio de transporte se usa на + prepositivo: на по́езде, на авто́бусе, на самолёте, на метро́. También es posible usar el instrumental: по́ездом. Recuerda: еду́ в Москву́ (destino), еду́ из Москвы́ (origen), еду́ че́рез Минск (pasando por), еду́ до вокза́ла (hasta).",
+        "examples": [
+          {
+            "ru": "Мы е́дем в Санкт-Петербу́рг на по́езде.",
+            "es": "Vamos a San Petersburgo en tren."
+          },
+          {
+            "ru": "Ско́лько сто́ит биле́т до Москвы́?",
+            "es": "¿Cuánto cuesta un billete a Moscú?"
+          },
+          {
+            "ru": "По́езд отправля́ется че́рез два ча́са.",
+            "es": "El tren sale dentro de dos horas."
+          }
+        ]
+      },
+      {
+        "title": "En el hotel y en la taquilla",
+        "body": "En la taquilla: Мне ну́жен биле́т…; Когда́ отправля́ется по́езд?; На како́й платфо́рме? En el hotel: У вас есть свобо́дный но́мер?; Мне ну́жен но́мер на две но́чи.; Во ско́лько за́втрак? Fíjate en ну́жен / нужна́ / ну́жно: concuerdan con el sustantivo.",
+        "examples": [
+          {
+            "ru": "Мне ну́жен но́мер на две но́чи.",
+            "es": "Necesito una habitación para dos noches."
+          },
+          {
+            "ru": "Когда́ отправля́ется по́езд?",
+            "es": "¿Cuándo sale el tren?"
+          },
+          {
+            "ru": "На како́й платфо́рме?",
+            "es": "¿En qué andén?"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "экску́рсия",
+      "но́мер",
+      "рейс",
+      "вы́лет",
+      "прилёт",
+      "тамо́жня",
+      "бага́ж",
+      "путь",
+      "село́",
+      "переу́лок"
+    ],
+    "matchWords": [
+      "экску́рсия",
+      "но́мер",
+      "рейс",
+      "бага́ж"
+    ],
+    "evidence": "Prepara un diálogo de 8 líneas para comprar un billete y registrar una habitación. Grábalo o escríbelo.",
+    "resources": {
+      "extra": "A2 · TBU: обще́ние в тра́нспорте и гости́нице"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Medio de transporte",
+        "prompt": "Мы е́дем в Петербу́рг ___ . (en tren)",
+        "options": [
+          "на по́езде",
+          "по по́езду",
+          "с по́ездом",
+          "в по́езд"
+        ],
+        "correct": 0,
+        "explanation": "Transporte con на + prepositivo: на по́езде."
+      },
+      {
+        "type": "choice",
+        "instruction": "Precio",
+        "prompt": "Ско́лько ___ биле́т до Москвы́?",
+        "options": [
+          "сто́ит",
+          "стоя́т",
+          "стои́шь",
+          "сто́ить"
+        ],
+        "correct": 0,
+        "explanation": "Un billete (singular): сто́ит."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Necesito una habitación para dos noches.",
+        "answer": [
+          "Мне",
+          "нужна́",
+          "ко́мната",
+          "на",
+          "две",
+          "но́чи."
+        ],
+        "bank": [
+          "Мне",
+          "нужна́",
+          "ко́мната",
+          "на",
+          "две",
+          "но́чи."
+        ],
+        "explanation": "Нужна́ concuerda con ко́мната (femenino); на две но́чи = para dos noches."
+      },
+      {
+        "type": "choice",
+        "instruction": "Tiempo",
+        "prompt": "По́езд отправля́ется ___ три ча́са.",
+        "options": [
+          "че́рез",
+          "наза́д",
+          "до",
+          "у"
+        ],
+        "correct": 0,
+        "explanation": "Че́рез + acusativo = dentro de tres horas."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "phase": 9,
+    "title": "Servicios: banco, correos y teléfono",
+    "goal": "Usar el ruso en bancos, correos, teléfono y oficinas; pedir que repitan, aclarar y resumir.",
+    "notes": [
+      {
+        "title": "Peticiones y aclaraciones",
+        "body": "Para pedir en una oficina: Бу́дьте добры́, повтори́те, пожа́луйста.; Извини́те, я не понима́ю.; Что зна́чит…?; Мо́жно…? Si quieres aclarar, pide una palabra o una frase concreta. Si no entiendes, no te bloquees: pide que hablen más despacio.",
+        "examples": [
+          {
+            "ru": "Бу́дьте добры́, повтори́те, пожа́луйста.",
+            "es": "Sea tan amable, repítalo, por favor."
+          },
+          {
+            "ru": "Что зна́чит сло́во «квита́нция»?",
+            "es": "¿Qué significa la palabra «recibo»?"
+          },
+          {
+            "ru": "Говори́те, пожа́луйста, ме́дленнее.",
+            "es": "Hable más despacio, por favor."
+          }
+        ]
+      },
+      {
+        "title": "Por teléfono",
+        "body": "Al contestar: Алло́! / Да!; para presentarte: Э́то А́нна.; para pedir a alguien: Могу́ я поговори́ть с…?; para pedir que vuelvan a llamar: Перезвони́те, пожа́луйста.; para despedirte: До свида́ния! Escucha con atención y anota los datos importantes: nombre, número, hora.",
+        "examples": [
+          {
+            "ru": "Алло́! Э́то А́нна. Мо́жно поговори́ть с Ива́ном?",
+            "es": "¿Diga? Soy Anna. ¿Puedo hablar con Iván?"
+          },
+          {
+            "ru": "Перезвони́те, пожа́луйста, че́рез час.",
+            "es": "Vuelva a llamar dentro de una hora, por favor."
+          },
+          {
+            "ru": "Запиши́те мой но́мер телефо́на.",
+            "es": "Apunte mi número de teléfono."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "сообще́ние",
+      "звоно́к",
+      "связь",
+      "услу́га",
+      "квита́нция",
+      "платёж",
+      "банкома́т",
+      "валю́та",
+      "обме́н",
+      "зака́з"
+    ],
+    "matchWords": [
+      "сообще́ние",
+      "звоно́к",
+      "связь",
+      "услу́га"
+    ],
+    "evidence": "Escribe un correo de 6 frases al banco o a una oficina. Pide información y aclara una palabra.",
+    "resources": {
+      "extra": "A2 · TBU: обще́ние в ба́нке и по телефо́ну"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Pagar",
+        "prompt": "Мо́жно ___ ка́ртой?",
+        "options": [
+          "заплати́ть",
+          "заплати́л",
+          "плачу́",
+          "заплати́шь"
+        ],
+        "correct": 0,
+        "explanation": "Мо́жно + infinitivo: заплати́ть (pagar)."
+      },
+      {
+        "type": "choice",
+        "instruction": "Futuro",
+        "prompt": "Я бу́ду ___ тебе́ ка́ждый день.",
+        "options": [
+          "звони́ть",
+          "позвони́ть",
+          "позвони́л",
+          "звони́т"
+        ],
+        "correct": 0,
+        "explanation": "Бу́ду + imperfectivo звони́ть = llamaré cada día."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Dígame, por favor, ¿puedo pagar con tarjeta?",
+        "answer": [
+          "Скажи́те,",
+          "пожа́луйста,",
+          "мо́жно",
+          "заплати́ть",
+          "ка́ртой?"
+        ],
+        "bank": [
+          "Скажи́те,",
+          "пожа́луйста,",
+          "мо́жно",
+          "заплати́ть",
+          "ка́ртой?"
+        ],
+        "explanation": "Скажи́те — imperativo formal; мо́жно заплати́ть ка́ртой = se puede pagar con tarjeta."
+      },
+      {
+        "type": "choice",
+        "instruction": "Pedir aclaración",
+        "prompt": "Извини́те, я сейча́с пло́хо ___ по-ру́сски.",
+        "options": [
+          "говорю́",
+          "говори́л",
+          "говори́ть",
+          "говори́т"
+        ],
+        "correct": 0,
+        "explanation": "Primera persona: я говорю́."
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "phase": 9,
+    "title": "Comer fuera y comprar",
+    "goal": "Pedir en restaurantes y tiendas: cantidades, precios, preferencias y cambios; entender la cuenta.",
+    "notes": [
+      {
+        "title": "Pedir en el restaurante",
+        "body": "Empieza con cortesía: «Мо́жно меню́, пожа́луйста?»; Я хочу́… / Мне, пожа́луйста, …; Что вы посове́туете? Al pedir algo concreto: Я возьму́… (de взять). Para preguntar por un plato: Что э́то тако́е? ¿Qué lleva? = Что в э́том блю́де?",
+        "examples": [
+          {
+            "ru": "Мо́жно меню́, пожа́луйста?",
+            "es": "¿Me trae el menú, por favor?"
+          },
+          {
+            "ru": "Я возьму́ суп и сала́т.",
+            "es": "Voy a tomar sopa y ensalada."
+          },
+          {
+            "ru": "Что в э́том блю́де?",
+            "es": "¿Qué lleva este plato?"
+          }
+        ]
+      },
+      {
+        "title": "Cantidades y cuenta",
+        "body": "Para pedir y pagar: Ско́лько сто́ит…?; Ско́лько с меня́?; Мо́жно заплати́ть ка́ртой?; Да́йте, пожа́луйста, счёт. Con cantidades: килогра́мм, полкило́, две буты́лки, пять я́блок; счёт — cuenta. No confundas счёт (cuenta) con чек (recibo/cheque).",
+        "examples": [
+          {
+            "ru": "Ско́лько с меня́?",
+            "es": "¿Cuánto le debo?"
+          },
+          {
+            "ru": "Мне, пожа́луйста, две буты́лки воды́.",
+            "es": "Dos botellas de agua, por favor."
+          },
+          {
+            "ru": "Да́йте, пожа́луйста, счёт.",
+            "es": "La cuenta, por favor."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "официа́нт",
+      "блю́до",
+      "напи́ток",
+      "десе́рт",
+      "заку́ска",
+      "зака́з",
+      "доста́вка",
+      "цена́",
+      "ски́дка",
+      "чек"
+    ],
+    "matchWords": [
+      "официа́нт",
+      "блю́до",
+      "напи́ток",
+      "десе́рт"
+    ],
+    "evidence": "Escribe un diálogo de 8 réplicas en un restaurante: pedir, preguntar un ingrediente y pagar.",
+    "resources": {
+      "extra": "A2 · TBU: обще́ние в кафе́ и магази́не"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "En el restaurante",
+        "prompt": "Что вы бу́дете ___?",
+        "options": [
+          "зака́зывать",
+          "заказа́ть",
+          "заказа́ли",
+          "зака́зываете"
+        ],
+        "correct": 0,
+        "explanation": "Бу́дете + imperfectivo зака́зывать: ¿qué va a pedir?"
+      },
+      {
+        "type": "choice",
+        "instruction": "Concordancia",
+        "prompt": "Я хочу́ ___ суп.",
+        "options": [
+          "горя́чий",
+          "горя́чая",
+          "горя́чее",
+          "горя́чие"
+        ],
+        "correct": 0,
+        "explanation": "Суп es masculino y objeto directo inanimado: горя́чий."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "La cuenta, por favor. ¿Puedo pagar con tarjeta?",
+        "answer": [
+          "Счёт,",
+          "пожа́луйста.",
+          "Мо́жно",
+          "заплати́ть",
+          "ка́ртой?"
+        ],
+        "bank": [
+          "Счёт,",
+          "пожа́луйста.",
+          "Мо́жно",
+          "заплати́ть",
+          "ка́ртой?"
+        ],
+        "explanation": "Счёт = cuenta; мо́жно заплати́ть ка́ртой = puedo pagar con tarjeta."
+      },
+      {
+        "type": "choice",
+        "instruction": "Precio",
+        "prompt": "Э́тот торт ___ 500 рубле́й.",
+        "options": [
+          "сто́ит",
+          "стоя́т",
+          "пла́тит",
+          "це́нит"
+        ],
+        "correct": 0,
+        "explanation": "Э́тот торт (singular) сто́ит 500 рубле́й."
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "phase": 9,
+    "title": "Salud y estilo de vida",
+    "goal": "Describir síntomas, pedir consejo y expresar hábitos saludables con imperativos y construcciones con dolor.",
+    "notes": [
+      {
+        "title": "En la consulta: síntomas y consejos",
+        "body": "Para decir qué te duele: У меня́ боли́т голова́ / го́рло / живо́т. Con partes del cuerpo en plural: У меня́ боля́т глаза́ / зу́бы. El médico pregunta: Что вас беспоко́ит?; Что случи́лось? Y aconseja: Вам ну́жно…; Принима́йте…; Ну́жно лежа́ть до́ма.",
+        "examples": [
+          {
+            "ru": "У меня́ боли́т голова́.",
+            "es": "Me duele la cabeza."
+          },
+          {
+            "ru": "Что вас беспоко́ит?",
+            "es": "¿Qué le ocurre?"
+          },
+          {
+            "ru": "Вам ну́жно пить бо́льше воды́.",
+            "es": "Tiene que beber más agua."
+          }
+        ]
+      },
+      {
+        "title": "Hábitos y consejos",
+        "body": "Usa adverbios de frecuencia: всегда́, ча́сто, иногда́, ре́дко, никогда́. Para hábitos saludables: занима́ться спо́ртом, де́лать заря́дку, гуля́ть, спать во́семь часо́в. Para prohibir: нельзя́ кури́ть здесь; не кури́те! Y para recomendar: вам лу́чше…",
+        "examples": [
+          {
+            "ru": "Ну́жно занима́ться спо́ртом ка́ждый день.",
+            "es": "Hay que hacer deporte cada día."
+          },
+          {
+            "ru": "Здесь нельзя́ кури́ть.",
+            "es": "Aquí no se puede fumar."
+          },
+          {
+            "ru": "Вам лу́чше бо́льше отдыха́ть.",
+            "es": "Le conviene descansar más."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "здоро́вый",
+      "больно́й",
+      "грипп",
+      "ка́шель",
+      "на́сморк",
+      "медици́на",
+      "грудь",
+      "ко́жа",
+      "кость",
+      "лоб"
+    ],
+    "matchWords": [
+      "здоро́вый",
+      "больно́й",
+      "грипп",
+      "ка́шель"
+    ],
+    "evidence": "Escribe 8 consejos para una vida sana. Usa ну́жно, нельзя́, ча́сто y los imperativos.",
+    "resources": {
+      "extra": "A2 · TBU: здоро́вье и стиль жи́зни"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Dolor",
+        "prompt": "У меня́ ___ голова́.",
+        "options": [
+          "боли́т",
+          "боля́т",
+          "боле́ет",
+          "боли́шь"
+        ],
+        "correct": 0,
+        "explanation": "Голова́ (singular) боли́т. En plural sería боля́т глаза́."
+      },
+      {
+        "type": "choice",
+        "instruction": "Hábito",
+        "prompt": "Вам ну́жно ___ лека́рство ка́ждый день.",
+        "options": [
+          "принима́ть",
+          "приня́ть",
+          "принима́ете",
+          "при́няли"
+        ],
+        "correct": 0,
+        "explanation": "Acción repetida cada día: принима́ть (imperfectivo)."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Necesitas dormir más y no fumar.",
+        "answer": [
+          "Тебе́",
+          "ну́жно",
+          "бо́льше",
+          "спать",
+          "и",
+          "не",
+          "кури́ть."
+        ],
+        "bank": [
+          "Тебе́",
+          "ну́жно",
+          "бо́льше",
+          "спать",
+          "и",
+          "не",
+          "кури́ть."
+        ],
+        "explanation": "Тебе́ ну́жно + infinitivo; спать = dormir; кури́ть = fumar."
+      },
+      {
+        "type": "choice",
+        "instruction": "Sentirse",
+        "prompt": "Сейча́с я пло́хо себя́ ___.",
+        "options": [
+          "чу́вствую",
+          "чу́вствуешь",
+          "чу́вствуем",
+          "чу́вствует"
+        ],
+        "correct": 0,
+        "explanation": "Primera persona: я чу́вствую себя́."
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "phase": 10,
+    "title": "Describir personas y relaciones",
+    "goal": "Describir carácter, parecido y relaciones con oraciones de relativo y comparativos.",
+    "notes": [
+      {
+        "title": "Кото́рый une dos ideas",
+        "body": "кото́рый funciona como «que/el cual» y concuerda en género y número con la palabra a la que se refiere, no con la primera parte: Э́то друг, кото́рый живёт в Москве́ (кото́рый → друг, masculino); Э́то подру́га, кото́рая живёт в Москве́ (кото́рая → подру́га). En casos: кни́гу, кото́рую я чита́ю; о челове́ке, о кото́ром мы говори́ли.",
+        "examples": [
+          {
+            "ru": "Э́то друг, кото́рый живёт в Москве́.",
+            "es": "Es un amigo que vive en Moscú."
+          },
+          {
+            "ru": "Э́то де́вушка, кото́рая рабо́тает врачо́м.",
+            "es": "Es una chica que trabaja de médica."
+          },
+          {
+            "ru": "Кни́га, кото́рую я чита́ю, интере́сная.",
+            "es": "El libro que estoy leyendo es interesante."
+          }
+        ]
+      },
+      {
+        "title": "Parecerse, ser mayor o menor",
+        "body": "похож/похожа/похожи на + acusativo = parecerse a: Он похо́ж на отца́. Comparativos: ста́рше y моло́же + genitivo: Она́ ста́рше бра́та. Мой брат ста́рше меня́ на два го́да = es dos años mayor que yo. Para hablar de matrimonio: жена́т (hombre), за́мужем (mujer).",
+        "examples": [
+          {
+            "ru": "Он похо́ж на отца́.",
+            "es": "Se parece a su padre."
+          },
+          {
+            "ru": "Она́ ста́рше бра́та.",
+            "es": "Es mayor que su hermano."
+          },
+          {
+            "ru": "Он жена́т, а она́ за́мужем.",
+            "es": "Él está casado y ella casada."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "дру́жба",
+      "дове́рие",
+      "уваже́ние",
+      "хара́ктер",
+      "привы́чка",
+      "поведе́ние",
+      "отноше́ние",
+      "чу́вство",
+      "настрое́ние",
+      "мысль"
+    ],
+    "matchWords": [
+      "дру́жба",
+      "дове́рие",
+      "уваже́ние",
+      "хара́ктер"
+    ],
+    "evidence": "Describe a dos personas (6 frases cada una) usando кото́рый, похо́ж на y dos comparativos.",
+    "resources": {
+      "extra": "A2 · TBU: ка́чества ли́чности и отноше́ния"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Relativo",
+        "prompt": "Э́то моя́ сестра́, ___ рабо́тает в ба́нке.",
+        "options": [
+          "кото́рая",
+          "кото́рый",
+          "кото́рое",
+          "кото́рые"
+        ],
+        "correct": 0,
+        "explanation": "Сестра́ es femenino singular: кото́рая."
+      },
+      {
+        "type": "choice",
+        "instruction": "Parecerse",
+        "prompt": "Он похо́ж ___ отца́.",
+        "options": [
+          "на",
+          "в",
+          "с",
+          "у"
+        ],
+        "correct": 0,
+        "explanation": "Похо́ж на + acusativo: похо́ж на отца́."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Mi hermano es dos años mayor que yo.",
+        "answer": [
+          "Мой",
+          "брат",
+          "ста́рше",
+          "меня́",
+          "на",
+          "два",
+          "го́да."
+        ],
+        "bank": [
+          "Мой",
+          "брат",
+          "ста́рше",
+          "меня́",
+          "на",
+          "два",
+          "го́да."
+        ],
+        "explanation": "Ста́рше + genitivo; на два го́да = dos años de diferencia."
+      },
+      {
+        "type": "choice",
+        "instruction": "Nominativo",
+        "prompt": "Мне нра́вится её ___.",
+        "options": [
+          "хара́ктер",
+          "хара́ктера",
+          "хара́ктеру",
+          "хара́ктером"
+        ],
+        "correct": 0,
+        "explanation": "Субъе́кт нра́вится: её хара́ктер (nominativo)."
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "phase": 10,
+    "title": "Gustos, opiniones y emociones",
+    "goal": "Expresar gustos, sorpresa, acuerdo y desacuerdo; dar razones y opiniones sencillas.",
+    "notes": [
+      {
+        "title": "Me gusta… ¿me gustan?",
+        "body": "La persona que siente va en dativo: Мне нра́вится э́тот фильм. Мне нра́вятся э́ти фи́льмы. Мне не нра́вится… El verbo concuerda con lo que gusta: singular → нра́вится; plural → нра́вятся. Pregunta: Что тебе́ нра́вится? Отве́т: Мне нра́вится му́зыка / Мне нра́вятся кни́ги.",
+        "examples": [
+          {
+            "ru": "Мне нра́вится э́тот фильм.",
+            "es": "Me gusta esta película."
+          },
+          {
+            "ru": "Мне нра́вятся э́ти кни́ги.",
+            "es": "Me gustan estos libros."
+          },
+          {
+            "ru": "Что тебе́ нра́вится?",
+            "es": "¿Qué te gusta?"
+          }
+        ]
+      },
+      {
+        "title": "Dar una opinión y razones",
+        "body": "Fórmulas útiles: Я ду́маю, что…; Мне ка́жется, что…; Я согла́сен / Я согла́сна. Para razonar: потому́ что = porque; поэ́тому = por eso. Para mostrar contraste: но; хотя́ = aunque. Escucha la opinión y responde con una razón sencilla.",
+        "examples": [
+          {
+            "ru": "Я ду́маю, что э́то хоро́шая иде́я.",
+            "es": "Creo que es una buena idea."
+          },
+          {
+            "ru": "Мне ка́жется, что он прав.",
+            "es": "Me parece que tiene razón."
+          },
+          {
+            "ru": "Я не согла́сен, потому́ что э́то тру́дно.",
+            "es": "No estoy de acuerdo porque es difícil."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "ра́дость",
+      "сча́стье",
+      "го́ре",
+      "печа́ль",
+      "злость",
+      "удивле́ние",
+      "страх",
+      "иде́я",
+      "мне́ние",
+      "па́мять"
+    ],
+    "matchWords": [
+      "ра́дость",
+      "сча́стье",
+      "го́ре",
+      "печа́ль"
+    ],
+    "evidence": "Escribe tus gustos sobre tres películas o canciones y explica por qué. Usa нра́вится, нра́вятся, потому́ что y но.",
+    "resources": {
+      "extra": "A2 · TBU: выраже́ние оце́нки и мне́ния"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Gustar",
+        "prompt": "Мне ___ ру́сская му́зыка.",
+        "options": [
+          "нра́вится",
+          "нра́вятся",
+          "нра́виться",
+          "нра́вился"
+        ],
+        "correct": 0,
+        "explanation": "Му́зыка es singular: нра́вится."
+      },
+      {
+        "type": "choice",
+        "instruction": "Gustar en plural",
+        "prompt": "Мне нра́вятся э́ти ___.",
+        "options": [
+          "фи́льмы",
+          "фильм",
+          "фи́льма",
+          "фи́льмом"
+        ],
+        "correct": 0,
+        "explanation": "Нра́вятся + plural: э́ти фи́льмы."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Creo que este libro es interesante, pero demasiado largo.",
+        "answer": [
+          "Я",
+          "ду́маю,",
+          "что",
+          "э́та",
+          "кни́га",
+          "интере́сная,",
+          "но",
+          "сли́шком",
+          "дли́нная."
+        ],
+        "bank": [
+          "Я",
+          "ду́маю,",
+          "что",
+          "э́та",
+          "кни́га",
+          "интере́сная,",
+          "но",
+          "сли́шком",
+          "дли́нная."
+        ],
+        "explanation": "Я ду́маю, что…; прида́точное con что; противопоставле́ние но."
+      },
+      {
+        "type": "choice",
+        "instruction": "Acuerdo",
+        "prompt": "Я не согла́сен ___ тобо́й.",
+        "options": [
+          "с",
+          "на",
+          "в",
+          "по"
+        ],
+        "correct": 0,
+        "explanation": "Согла́сен + с + instrumental: с тобо́й."
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "phase": 10,
+    "title": "Casa, ciudad y cambios",
+    "goal": "Comparar cómo era un lugar antes y cómo es ahora; describir cambios y calidad de vida.",
+    "notes": [
+      {
+        "title": "Antes y ahora",
+        "body": "Para comparar dos momentos: Ра́ньше… (antes), Тепе́рь… (ahora), Ста́ло… (se ha vuelto). Приме́р: Ра́ньше здесь был ры́нок, а тепе́рь здесь парк. В го́роде ста́ло бо́льше па́рков. Fíjate en был/была/было/были y в + prepositivo.",
+        "examples": [
+          {
+            "ru": "Ра́ньше здесь был ры́нок.",
+            "es": "Antes había aquí un mercado."
+          },
+          {
+            "ru": "Тепе́рь здесь парк.",
+            "es": "Ahora hay aquí un parque."
+          },
+          {
+            "ru": "В го́роде ста́ло бо́льше па́рков.",
+            "es": "En la ciudad hay ahora más parques."
+          }
+        ]
+      },
+      {
+        "title": "Comparar lugares",
+        "body": "Comparativo: ти́ше, краси́вее, бо́льше, ме́ньше, лу́чше, ху́же. Estructura: X + comparativo + чем + Y: Э́тот райо́н ти́ше, чем центр. También: В це́нтре шумне́е, чем в дере́вне. Para decir «se ha vuelto más…»: ста́ло + comparativo.",
+        "examples": [
+          {
+            "ru": "Э́тот райо́н ти́ше, чем центр.",
+            "es": "Este barrio es más tranquilo que el centro."
+          },
+          {
+            "ru": "В дере́вне жизнь споко́йнее.",
+            "es": "En el pueblo la vida es más tranquila."
+          },
+          {
+            "ru": "Центр стал краси́вее.",
+            "es": "El centro se ha vuelto más bonito."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "райо́н",
+      "переу́лок",
+      "двор",
+      "подъе́зд",
+      "коридо́р",
+      "у́гол",
+      "замо́к",
+      "сад",
+      "му́сор",
+      "што́ры"
+    ],
+    "matchWords": [
+      "райо́н",
+      "переу́лок",
+      "двор",
+      "подъе́зд"
+    ],
+    "evidence": "Escribe un texto de 8 frases: cómo era tu ciudad o barrio antes y cómo es ahora. Usa два comparativos.",
+    "resources": {
+      "extra": "A2 · TBU: родно́й го́род и переме́на"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Pasado",
+        "prompt": "Ра́ньше здесь ___ ма́ленький магази́н.",
+        "options": [
+          "был",
+          "была́",
+          "бы́ло",
+          "бы́ли"
+        ],
+        "correct": 0,
+        "explanation": "Магази́н es masculino: был."
+      },
+      {
+        "type": "choice",
+        "instruction": "Cambio",
+        "prompt": "Тепе́рь в моём го́роде ___ бо́льше па́рков.",
+        "options": [
+          "ста́ло",
+          "стал",
+          "ста́ла",
+          "ста́ли"
+        ],
+        "correct": 0,
+        "explanation": "Ста́ло + comparativo: «llegó a haber más / ahora hay más»."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Antes vivía en un pueblo, ahora vivo en la ciudad.",
+        "answer": [
+          "Ра́ньше",
+          "я",
+          "жил",
+          "в",
+          "селе́,",
+          "а",
+          "тепе́рь",
+          "живу́",
+          "в",
+          "го́роде."
+        ],
+        "bank": [
+          "Ра́ньше",
+          "я",
+          "жил",
+          "в",
+          "селе́,",
+          "а",
+          "тепе́рь",
+          "живу́",
+          "в",
+          "го́роде."
+        ],
+        "explanation": "Село́ → в селе́ (prepositivo); го́род → в го́роде."
+      },
+      {
+        "type": "choice",
+        "instruction": "Comparativo",
+        "prompt": "Э́тот райо́н ___ , чем центр.",
+        "options": [
+          "ти́ше",
+          "ти́хий",
+          "ти́хо",
+          "ти́хая"
+        ],
+        "correct": 0,
+        "explanation": "Comparativo de ти́хий: ти́ше; чем = que."
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "phase": 10,
+    "title": "Narración y anécdotas",
+    "goal": "Contar anécdotas y transmitir lo que otro dijo usando pasado, estilo indirecto sencillo y conectores.",
+    "notes": [
+      {
+        "title": "Estilo indirecto: что y ли",
+        "body": "Para contar lo que alguien dijo: Он сказа́л, что придёт. Она́ спроси́ла, где я живу́. Preguntas de sí/no: Она́ спроси́ла, говорю́ ли я по-ру́сски. No hay retroceso de tiempos como en español, pero sí cambia la persona: Я приду́ → Он сказа́л, что придёт.",
+        "examples": [
+          {
+            "ru": "Он сказа́л, что придёт за́втра.",
+            "es": "Dijo que vendría mañana."
+          },
+          {
+            "ru": "Она́ спроси́ла, где я живу́.",
+            "es": "Preguntó dónde vivo."
+          },
+          {
+            "ru": "Он спроси́л, говорю́ ли я по-ру́сски.",
+            "es": "Preguntó si hablo ruso."
+          }
+        ]
+      },
+      {
+        "title": "Ordenar el relato",
+        "body": "Conectores de secuencia: снача́ла, пото́м, зате́м, по́зже, наконе́ц. Para añadir una idea: кро́ме того́; para contrastar: наоборо́т, вме́сто э́того; para explicar: и́менно, ведь. Empieza por una frase que sitúe el tiempo y el lugar, y termina con la reacción o el resultado.",
+        "examples": [
+          {
+            "ru": "Снача́ла мы пошли́ в музе́й, пото́м в кафе́.",
+            "es": "Primero fuimos al museo, luego al café."
+          },
+          {
+            "ru": "Одна́жды я опозда́л на по́езд.",
+            "es": "Una vez perdí el tren."
+          },
+          {
+            "ru": "Наконе́ц мы прие́хали.",
+            "es": "Por fin llegamos."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "одна́жды",
+      "зате́м",
+      "по́зже",
+      "ра́ньше",
+      "наоборо́т",
+      "вме́сто",
+      "кро́ме",
+      "и́менно",
+      "ведь",
+      "ли"
+    ],
+    "matchWords": [
+      "одна́жды",
+      "зате́м",
+      "наоборо́т",
+      "ра́ньше"
+    ],
+    "evidence": "Cuenta una anécdota de 10 frases. Incluye una frase en estilo indirecto y tres conectores de secuencia.",
+    "resources": {
+      "extra": "A2 · TBU: повествова́ние и переска́з"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Estilo indirecto",
+        "prompt": "Он сказа́л, ___ придёт за́втра.",
+        "options": [
+          "что",
+          "что́бы",
+          "ли",
+          "е́сли"
+        ],
+        "correct": 0,
+        "explanation": "Afirmación: сказа́л, что придёт."
+      },
+      {
+        "type": "choice",
+        "instruction": "Pregunta indirecta",
+        "prompt": "Она́ спроси́ла, ___ я говорю́ по-ру́сски и́ли нет.",
+        "options": [
+          "ли",
+          "что",
+          "что́бы",
+          "кото́рый"
+        ],
+        "correct": 0,
+        "explanation": "Pregunta de sí/no: … ли …."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Primero fuimos al museo, luego al café.",
+        "answer": [
+          "Снача́ла",
+          "мы",
+          "пошли́",
+          "в",
+          "музе́й,",
+          "пото́м",
+          "в",
+          "кафе́."
+        ],
+        "bank": [
+          "Снача́ла",
+          "мы",
+          "пошли́",
+          "в",
+          "музе́й,",
+          "пото́м",
+          "в",
+          "кафе́."
+        ],
+        "explanation": "Снача́ла… пото́м… ordena el relato; пошли́ = perfectivo."
+      },
+      {
+        "type": "choice",
+        "instruction": "Pregunta indirecta",
+        "prompt": "Я не зна́ю, ___ он живёт.",
+        "options": [
+          "где",
+          "кото́рый",
+          "что́бы",
+          "что"
+        ],
+        "correct": 0,
+        "explanation": "Pregunta por lugar: где он живёт."
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "phase": 11,
+    "title": "Trabajo y carrera",
+    "goal": "Hablar de trabajo, estudios, experiencia y planes de carrera con estructuras de nivel A2.",
+    "notes": [
+      {
+        "title": "Trabajar de... y estudiar para...",
+        "body": "La profesión con trabajar va en instrumental: Он рабо́тает врачо́м. Она́ рабо́тает учи́тельницей. Para un cambio o un deseo: стать кем → Он хо́чет стать диза́йнером. Los estudios: учи́ться в университе́те, учи́ться на ку́рсах.",
+        "examples": [
+          {
+            "ru": "Он рабо́тает врачо́м.",
+            "es": "Trabaja de médico."
+          },
+          {
+            "ru": "Она́ хо́чет стать диза́йнером.",
+            "es": "Quiere llegar a ser diseñadora."
+          },
+          {
+            "ru": "Я учу́сь в университе́те.",
+            "es": "Estudio en la universidad."
+          }
+        ]
+      },
+      {
+        "title": "Experiencia y currículum",
+        "body": "Para hablar de experiencia: где, кем, ско́лько вре́мени. Я рабо́тал в компа́нии два го́да. Он рабо́тал инжене́ром. Она́ учи́лась в Москве́. En un CV: образова́ние, о́пыт рабо́ты, зна́ние языко́в. Para preguntar: Кем вы рабо́таете? Где вы учи́лись?",
+        "examples": [
+          {
+            "ru": "Я рабо́тал в компа́нии два го́да.",
+            "es": "Trabajé en una empresa dos años."
+          },
+          {
+            "ru": "Кем вы рабо́таете?",
+            "es": "¿De qué trabaja?"
+          },
+          {
+            "ru": "Он учи́лся в Москве́.",
+            "es": "Estudió en Moscú."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "до́лжность",
+      "сотру́дник",
+      "компа́ния",
+      "прое́кт",
+      "о́пыт",
+      "успе́х",
+      "догово́р",
+      "совеща́ние",
+      "докуме́нт",
+      "цель"
+    ],
+    "matchWords": [
+      "до́лжность",
+      "сотру́дник",
+      "компа́ния",
+      "прое́кт"
+    ],
+    "evidence": "Escribe un mini-CV de 8 frases: estudios, experiencia, habilidades y objetivo profesional.",
+    "resources": {
+      "extra": "A2 · TBU: рабо́та и профе́ссия"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Profesión",
+        "prompt": "Он рабо́тает ___.",
+        "options": [
+          "инжене́ром",
+          "инжене́р",
+          "инжене́ра",
+          "инжене́ре"
+        ],
+        "correct": 0,
+        "explanation": "Profesión con твори́тельный: инжене́ром."
+      },
+      {
+        "type": "choice",
+        "instruction": "Plan de carrera",
+        "prompt": "Она́ хо́чет ___ врачо́м.",
+        "options": [
+          "стать",
+          "ста́нет",
+          "ста́ла",
+          "станови́тся"
+        ],
+        "correct": 0,
+        "explanation": "Хо́чет + infinitivo: стать врачо́м."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Trabajo en esta empresa desde hace dos años.",
+        "answer": [
+          "Я",
+          "рабо́таю",
+          "в",
+          "э́той",
+          "компа́нии",
+          "два",
+          "го́да."
+        ],
+        "bank": [
+          "Я",
+          "рабо́таю",
+          "в",
+          "э́той",
+          "компа́нии",
+          "два",
+          "го́да."
+        ],
+        "explanation": "Я рабо́таю в э́той компа́нии два го́да; компа́ния → компа́нии en prepositivo."
+      },
+      {
+        "type": "choice",
+        "instruction": "Reunión",
+        "prompt": "Мне ну́жно сего́дня ___ с клие́нтом.",
+        "options": [
+          "встре́титься",
+          "встре́ча",
+          "встре́чу",
+          "встре́тил"
+        ],
+        "correct": 0,
+        "explanation": "Ну́жно + infinitivo; встре́титься — una cita concreta."
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "phase": 11,
+    "title": "Estudios e idiomas",
+    "goal": "Hablar de cómo estudiar idiomas, experiencias de aprendizaje y exámenes; expresar propósito con что́бы.",
+    "notes": [
+      {
+        "title": "Учи́ть, учи́ться, изуча́ть, занима́ться",
+        "body": "учи́ть что? = memorizar o aprender algo: учи́ть слова́, учи́ть стихотворе́ние. учи́ться где/как = estudiar: учи́ться в университе́те, учи́ться хорошо́. изуча́ть что = estudiar una materia: изуча́ть ру́сский язы́к. занима́ться чем = dedicarse a: занима́ться спо́ртом, занима́ться ру́сским языко́м.",
+        "examples": [
+          {
+            "ru": "Я учу́ ру́сские слова́.",
+            "es": "Estudio / memorizo palabras rusas."
+          },
+          {
+            "ru": "Она́ у́чится в университе́те.",
+            "es": "Estudia en la universidad."
+          },
+          {
+            "ru": "Мы изуча́ем ру́сский язы́к.",
+            "es": "Estudiamos la lengua rusa."
+          }
+        ]
+      },
+      {
+        "title": "Para qué: что́бы + infinitivo",
+        "body": "Para expresar finalidad: Я пришёл, что́бы учи́ться. = Vine para estudiar. Е́сли el sujeto es el mismo, что́бы + infinitivo. También: что́бы не забы́ть = para no olvidar. Para + sustantivo: для учёбы, для рабо́ты.",
+        "examples": [
+          {
+            "ru": "Я пришёл, что́бы учи́ться.",
+            "es": "Vine para estudiar."
+          },
+          {
+            "ru": "Я повторя́ю слова́, что́бы не забы́ть.",
+            "es": "Repito las palabras para no olvidarlas."
+          },
+          {
+            "ru": "Э́то ну́жно для учёбы.",
+            "es": "Esto hace falta para los estudios."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "научи́ться",
+      "преподава́ть",
+      "гото́виться",
+      "сдава́ть",
+      "поступи́ть",
+      "око́нчить",
+      "прове́рить",
+      "испра́вить",
+      "запо́мнить",
+      "заня́тие"
+    ],
+    "matchWords": [
+      "научи́ться",
+      "преподава́ть",
+      "гото́виться",
+      "сдава́ть"
+    ],
+    "evidence": "Escribe un texto de 9 frases sobre cómo estudias ruso, qué quieres conseguir y cómo te preparas.",
+    "resources": {
+      "extra": "A2 · TBU: учёба и изуче́ние языка́"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Aprender a",
+        "prompt": "Я хочу́ ___ говори́ть по-ру́сски.",
+        "options": [
+          "научи́ться",
+          "научи́ть",
+          "учи́ть",
+          "занима́ться"
+        ],
+        "correct": 0,
+        "explanation": "Научи́ться + infinitivo = aprender a hacer algo; научи́ть = enseñar a alguien."
+      },
+      {
+        "type": "choice",
+        "instruction": "Clase habitual",
+        "prompt": "Обы́чно преподава́тель ___ нам грамма́тику на ка́ждом уро́ке.",
+        "options": [
+          "объясня́ет",
+          "объясни́ть",
+          "объясня́ть",
+          "объясни́л"
+        ],
+        "correct": 0,
+        "explanation": "Обы́чно + на ка́ждом уро́ке = hábito: объясня́ет."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Estudio ruso para viajar a Moscú.",
+        "answer": [
+          "Я",
+          "изуча́ю",
+          "ру́сский",
+          "язы́к,",
+          "что́бы",
+          "пое́хать",
+          "в",
+          "Москву́."
+        ],
+        "bank": [
+          "Я",
+          "изуча́ю",
+          "ру́сский",
+          "язы́к,",
+          "что́бы",
+          "пое́хать",
+          "в",
+          "Москву́."
+        ],
+        "explanation": "Что́бы + infinitivo expresa finalidad; изуча́ть ру́сский язы́к."
+      },
+      {
+        "type": "choice",
+        "instruction": "Prepararse para",
+        "prompt": "Я гото́влюсь ___ экза́мену.",
+        "options": [
+          "к",
+          "на",
+          "в",
+          "с"
+        ],
+        "correct": 0,
+        "explanation": "Гото́виться к + dativo: к экза́мену."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "phase": 11,
+    "title": "Planes, sueños y objetivos",
+    "goal": "Hablar de metas, deseos y condiciones; expresar finalidad y planes a medio plazo con что́бы, е́сли y собира́ться.",
+    "notes": [
+      {
+        "title": "Si… y para que…",
+        "body": "Condición real: Е́сли бу́дет вре́мя, я тебе́ позвоню́. = Si tengo tiempo, te llamaré. Para expresar un deseo con otro sujeto: Я хочу́, что́бы ты пришёл. = Quiero que vengas. Здесь по́сле что́бы + pasado: пришёл.",
+        "examples": [
+          {
+            "ru": "Е́сли бу́дет вре́мя, я тебе́ позвоню́.",
+            "es": "Si tengo tiempo, te llamaré."
+          },
+          {
+            "ru": "Я хочу́, что́бы ты пришёл.",
+            "es": "Quiero que vengas."
+          },
+          {
+            "ru": "Е́сли всё полу́чится, мы пое́дем в Росси́ю.",
+            "es": "Si todo sale bien, iremos a Rusia."
+          }
+        ]
+      },
+      {
+        "title": "Metas y sueños",
+        "body": "Плани́ровать, собира́ться, наде́яться, реши́ть. Моя́ цель — вы́учить ру́сский язы́к. Я наде́юсь пое́хать в Росси́ю. Я собира́юсь сдать экза́мен в ию́не. Е́сли мечта́ больша́я, раздели́ её на ма́ленькие зада́чи.",
+        "examples": [
+          {
+            "ru": "Моя́ цель — вы́учить ру́сский язы́к.",
+            "es": "Mi meta es aprender ruso."
+          },
+          {
+            "ru": "Я наде́юсь пое́хать в Росси́ю.",
+            "es": "Espero poder ir a Rusia."
+          },
+          {
+            "ru": "Я собира́юсь сдать экза́мен в ию́не.",
+            "es": "Pienso presentarme al examen en junio."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "план",
+      "цель",
+      "возмо́жность",
+      "собира́ться / собра́ться",
+      "наде́яться",
+      "обеща́ть / пообеща́ть",
+      "получи́ться / получа́ться",
+      "реше́ние",
+      "зада́ча",
+      "успе́х"
+    ],
+    "matchWords": [
+      "план",
+      "цель",
+      "возмо́жность",
+      "наде́яться"
+    ],
+    "evidence": "Escribe tres metas para este año: una de estudio, una de viaje y una personal. Explica cómo las vas a conseguir.",
+    "resources": {
+      "extra": "A2 · TBU: выраже́ние це́ли и усло́вия"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Esperanza",
+        "prompt": "Я наде́юсь, что за́втра ___ сдать экза́мен.",
+        "options": [
+          "смогу́",
+          "мог",
+          "смог",
+          "смочь"
+        ],
+        "correct": 0,
+        "explanation": "По́сле наде́юсь, что… hablamos del futuro: смогу́."
+      },
+      {
+        "type": "choice",
+        "instruction": "Condición",
+        "prompt": "___ бу́дет вре́мя, я тебе́ позвоню́.",
+        "options": [
+          "Е́сли",
+          "Что́бы",
+          "Поэ́тому",
+          "Кото́рый"
+        ],
+        "correct": 0,
+        "explanation": "Condición real: е́сли + futuro."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Quiero aprender a conducir.",
+        "answer": [
+          "Я",
+          "хочу́",
+          "научи́ться",
+          "води́ть",
+          "маши́ну."
+        ],
+        "bank": [
+          "Я",
+          "хочу́",
+          "научи́ться",
+          "води́ть",
+          "маши́ну."
+        ],
+        "explanation": "Научи́ться + infinitivo: води́ть маши́ну."
+      },
+      {
+        "type": "choice",
+        "instruction": "Finalidad",
+        "prompt": "Он ко́пит де́ньги, ___ купи́ть маши́ну.",
+        "options": [
+          "что́бы",
+          "потому́ что",
+          "е́сли",
+          "но"
+        ],
+        "correct": 0,
+        "explanation": "Что́бы + infinitivo expresa finalidad."
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "phase": 11,
+    "title": "Tecnología y comunicación",
+    "goal": "Usar el ruso en mensajes, correos y llamadas; describir problemas técnicos y pedir ayuda.",
+    "notes": [
+      {
+        "title": "En el móvil y en el ordenador",
+        "body": "Что случи́лось? У меня́ не рабо́тает…; Я забы́л паро́ль; Файл не открыва́ется; Нажми́ на кно́пку; Загрузи́ фо́то; Отпра́вь сообще́ние. Para decir que funciona: Рабо́тает!; no funciona: Не рабо́тает.",
+        "examples": [
+          {
+            "ru": "У меня́ не рабо́тает интерне́т.",
+            "es": "No me funciona internet."
+          },
+          {
+            "ru": "Я забы́л паро́ль.",
+            "es": "He olvidado la contraseña."
+          },
+          {
+            "ru": "Нажми́ на э́ту кно́пку.",
+            "es": "Pulsa este botón."
+          }
+        ]
+      },
+      {
+        "title": "Mensajes y llamadas",
+        "body": "Алло́, здра́вствуйте! Э́то…; Мо́жно…?; Перезвони́те, пожа́луйста.; Я отпра́вил / отпра́вила сообще́ние.; Ты получи́л? / Вы получи́ли?; Спаси́бо! En un correo: Здра́вствуйте!; Пишу́ вам, что́бы…; С уваже́нием…",
+        "examples": [
+          {
+            "ru": "Алло́, здра́вствуйте! Э́то А́нна.",
+            "es": "¿Diga? Hola, soy Anna."
+          },
+          {
+            "ru": "Я отпра́вил сообще́ние.",
+            "es": "He enviado el mensaje."
+          },
+          {
+            "ru": "Перезвони́те, пожа́луйста.",
+            "es": "Vuelva a llamar, por favor."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "ноутбу́к",
+      "экра́н",
+      "клавиату́ра",
+      "мы́шка",
+      "програ́мма",
+      "файл",
+      "па́пка",
+      "сайт",
+      "ссы́лка",
+      "паро́ль"
+    ],
+    "matchWords": [
+      "ноутбу́к",
+      "экра́н",
+      "клавиату́ра",
+      "мы́шка"
+    ],
+    "evidence": "Escribe un mensaje de 8 frases pidiendo ayuda con un problema técnico. Explica qué pasa y qué necesitas.",
+    "resources": {
+      "extra": "A2 · TBU: те́хника и обще́ние"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Objeto directo",
+        "prompt": "Я забы́л ___ от компью́тера.",
+        "options": [
+          "паро́ль",
+          "паро́ля",
+          "паро́лю",
+          "паро́лем"
+        ],
+        "correct": 0,
+        "explanation": "Забы́л + acusativo: паро́ль (objeto inanimado, forma igual al nominativo)."
+      },
+      {
+        "type": "choice",
+        "instruction": "Acusativo femenino",
+        "prompt": "Нажми́ на э́ту ___.",
+        "options": [
+          "кно́пку",
+          "кно́пка",
+          "кно́пки",
+          "кно́пкой"
+        ],
+        "correct": 0,
+        "explanation": "На + acusativo; э́ту кно́пку."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "¿Puedes enviarme el enlace por correo?",
+        "answer": [
+          "Мо́жешь",
+          "отпра́вить",
+          "мне",
+          "ссы́лку",
+          "по",
+          "по́чте?"
+        ],
+        "bank": [
+          "Мо́жешь",
+          "отпра́вить",
+          "мне",
+          "ссы́лку",
+          "по",
+          "по́чте?"
+        ],
+        "explanation": "Отпра́вить + dativo мне + acusativo ссы́лку; по по́чте = por correo."
+      },
+      {
+        "type": "choice",
+        "instruction": "Problema técnico",
+        "prompt": "Сообще́ние уже́ де́сять мину́т не ___. Прове́рь интерне́т.",
+        "options": [
+          "отправля́ется",
+          "отпра́вится",
+          "отпра́вить",
+          "отправля́ть"
+        ],
+        "correct": 0,
+        "explanation": "No se envía (ahora, proceso): не отправля́ется."
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "phase": 12,
+    "title": "Cultura y ocio",
+    "goal": "Hablar de cine, música, lectura y planes culturales; recomendar y valorar con comparativos y opiniones.",
+    "notes": [
+      {
+        "title": "Recomendar y valorar",
+        "body": "Сове́тую тебе́ + infinitivo: Сове́тую тебе́ посмотре́ть э́тот фильм. Para valorar: Мне понра́вился фильм. Э́то бы́ло интере́сно. Э́тот спекта́кль сто́ит посмотре́ть. Compara: Кни́га интере́снее фи́льма. El que recomienda puede usar: Лу́чше посмотри́…",
+        "examples": [
+          {
+            "ru": "Сове́тую тебе́ посмотре́ть э́тот фильм.",
+            "es": "Te aconsejo ver esta película."
+          },
+          {
+            "ru": "Мне понра́вился э́тот спекта́кль.",
+            "es": "Me gustó esta obra de teatro."
+          },
+          {
+            "ru": "Кни́га интере́снее фи́льма.",
+            "es": "El libro es más interesante que la película."
+          }
+        ]
+      },
+      {
+        "title": "Hablar de libros y películas",
+        "body": "О чём э́тот фильм? = ¿De qué trata esta película? Э́то исто́рия о… = Es una historia sobre…; Мне понра́вился гла́вный геро́й; Мне не понра́вился фина́л. Puedes recomendar con: Тебе́ понра́вится, е́сли…; Не пропусти́!",
+        "examples": [
+          {
+            "ru": "О чём э́тот фильм?",
+            "es": "¿De qué trata esta película?"
+          },
+          {
+            "ru": "Э́то исто́рия о любви́.",
+            "es": "Es una historia de amor."
+          },
+          {
+            "ru": "Тебе́ понра́вится э́та кни́га.",
+            "es": "Te gustará este libro."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "иску́сство",
+      "му́зыка",
+      "фильм",
+      "конце́рт",
+      "вы́ставка",
+      "журна́л",
+      "но́вости",
+      "статья́",
+      "рома́н",
+      "расска́з"
+    ],
+    "matchWords": [
+      "иску́сство",
+      "му́зыка",
+      "фильм",
+      "конце́рт"
+    ],
+    "evidence": "Escribe una recomendación de 8 frases sobre una película, serie, libro o canción. Di de qué trata y por qué te gusta.",
+    "resources": {
+      "extra": "A2 · TBU: свобо́дное вре́мя и культу́ра"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Aspecto y resultado",
+        "prompt": "Вчера́ я ___ э́тот фильм до конца́.",
+        "options": [
+          "посмотре́л",
+          "смотрю́",
+          "смотре́ть",
+          "бу́ду смотре́ть"
+        ],
+        "correct": 0,
+        "explanation": "Вчера́ + до конца́ = resultado terminado: посмотре́л."
+      },
+      {
+        "type": "choice",
+        "instruction": "Nominativo",
+        "prompt": "Мне понра́вился ___.",
+        "options": [
+          "спекта́кль",
+          "спекта́кля",
+          "спекта́клю",
+          "спекта́клем"
+        ],
+        "correct": 0,
+        "explanation": "Спекта́кль es el sujeto de понра́вился (masculino)."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Te aconsejo escuchar las canciones de este cantante.",
+        "answer": [
+          "Сове́тую",
+          "тебе́",
+          "послу́шать",
+          "пе́сни",
+          "э́того",
+          "певца́."
+        ],
+        "bank": [
+          "Сове́тую",
+          "тебе́",
+          "послу́шать",
+          "пе́сни",
+          "э́того",
+          "певца́."
+        ],
+        "explanation": "Сове́товать + dativo + infinitivo; пе́сни певца́ = las canciones del cantante."
+      },
+      {
+        "type": "choice",
+        "instruction": "Comparativo",
+        "prompt": "Э́та кни́га ___ , чем та.",
+        "options": [
+          "интере́снее",
+          "интере́сная",
+          "интере́сно",
+          "интере́сный"
+        ],
+        "correct": 0,
+        "explanation": "Comparativo de интере́сный: интере́снее; чем = que."
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "phase": 12,
+    "title": "Viajes y experiencias: contar el pasado",
+    "goal": "Contar viajes y experiencias pasadas con el aspecto adecuado, conectores y detalles.",
+    "notes": [
+      {
+        "title": "Una experiencia completa",
+        "body": "Para contar un viaje: Я уже́ был в…; Мы пое́хали…; Мы провели́ там неде́лю…; Верну́лись домо́й…; Мне понра́вилось…; Я уви́дел…; Я попро́бовал… El presente perfecto no existe como en español: usa el pasado con уже́ / ещё не.",
+        "examples": [
+          {
+            "ru": "Я уже́ был в Санкт-Петербу́рге.",
+            "es": "Ya he estado en San Petersburgo."
+          },
+          {
+            "ru": "Мы провели́ там неде́лю.",
+            "es": "Pasamos allí una semana."
+          },
+          {
+            "ru": "Мне понра́вилось мо́ре.",
+            "es": "Me gustó el mar."
+          }
+        ]
+      },
+      {
+        "title": "Preguntar y reaccionar",
+        "body": "Preguntas: Где ты был? Как там? Что ты ви́дел? Как тебе́ понра́вилось? Расскажи́! Reacciones: Пра́вда? Здоро́во! Как интере́сно! Как жаль! Para seguir: А пото́м? Что бы́ло да́льше?",
+        "examples": [
+          {
+            "ru": "Где ты был ле́том?",
+            "es": "¿Dónde estuviste en verano?"
+          },
+          {
+            "ru": "Как тебе́ понра́вилось?",
+            "es": "¿Qué te pareció?"
+          },
+          {
+            "ru": "Расскажи́, что ты ви́дел!",
+            "es": "¡Cuéntame qué viste!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "путь",
+      "экску́рсия",
+      "но́мер",
+      "рейс",
+      "вы́лет",
+      "прилёт",
+      "тамо́жня",
+      "бага́ж",
+      "фотогра́фия",
+      "расска́з"
+    ],
+    "matchWords": [
+      "путь",
+      "экску́рсия",
+      "но́мер",
+      "рейс"
+    ],
+    "evidence": "Escribe una crónica de viaje de 12 frases: lugar, fechas, transporte, hotel, una anécdota y una opinión final.",
+    "resources": {
+      "extra": "A2 · TBU: расска́з о путеше́ствии"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Experiencia de viaje",
+        "prompt": "Ра́ньше мы ча́сто ___ в Санкт-Петербу́рг.",
+        "options": [
+          "е́здили",
+          "е́хали",
+          "пое́хали",
+          "бу́дем е́хать"
+        ],
+        "correct": 0,
+        "explanation": "Ра́ньше + ча́сто = hábito repetido: е́здили; е́хали sería un trayecto concreto."
+      },
+      {
+        "type": "choice",
+        "instruction": "Fondo del trayecto",
+        "prompt": "Пока́ мы ___ в аэропо́рт, начался́ дождь.",
+        "options": [
+          "е́хали",
+          "пое́хали",
+          "е́здили",
+          "пое́дем"
+        ],
+        "correct": 0,
+        "explanation": "Пока́ + imperfectivo: е́хали (fondo en proceso); начался́ = suceso."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Pasamos dos días en un hotel junto al mar.",
+        "answer": [
+          "Мы",
+          "провели́",
+          "два",
+          "дня",
+          "в",
+          "гости́нице",
+          "у",
+          "мо́ря."
+        ],
+        "bank": [
+          "Мы",
+          "провели́",
+          "два",
+          "дня",
+          "в",
+          "гости́нице",
+          "у",
+          "мо́ря."
+        ],
+        "explanation": "Провели́ — resultado perfectivo; два дня; у мо́ря = junto al mar."
+      },
+      {
+        "type": "choice",
+        "instruction": "Pasado",
+        "prompt": "Он уже́ ___ в Москве́?",
+        "options": [
+          "был",
+          "была́",
+          "бы́ли",
+          "быть"
+        ],
+        "correct": 0,
+        "explanation": "Он + masculino: был."
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "phase": 12,
+    "title": "Repaso final A2: vocabulario y gramática",
+    "goal": "Repasar vocabulario y gramática A2 con preguntas mezcladas y revisar los errores más frecuentes.",
+    "notes": [
+      {
+        "title": "Cómo es una prueba A2",
+        "body": "Un examen oficial TBU comprueba comprensión auditiva y lectora, gramática y léxico, escritura y expresión oral. Este repaso de la app trabaja vocabulario y gramática; sirve para detectar huecos, pero no es un simulacro completo ni sustituye un certificado oficial.",
+        "examples": [
+          {
+            "ru": "Прочита́й вопро́с до конца́.",
+            "es": "Lee la pregunta hasta el final."
+          },
+          {
+            "ru": "Вы́бери пра́вильный вариа́нт.",
+            "es": "Elige la opción correcta."
+          }
+        ]
+      },
+      {
+        "title": "Estrategia antes de responder",
+        "body": "Lee la pregunta completa, identifica las palabras clave, descarta las opciones imposibles y vuelve a la pregunta y a la nota para confirmar. Si dudas, no te bloquees: marca y sigue. Al terminar, anota cada error y la regla que le corresponde.",
+        "examples": [
+          {
+            "ru": "Э́тот вариа́нт невозмо́жен.",
+            "es": "Esta opción es imposible."
+          },
+          {
+            "ru": "Прове́рь отве́т ещё раз.",
+            "es": "Comprueba la respuesta otra vez."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "информа́ция",
+      "сообще́ние",
+      "возмо́жность",
+      "необходи́мость",
+      "у́ровень",
+      "спо́соб",
+      "смысл",
+      "значе́ние",
+      "причи́на",
+      "усло́вие"
+    ],
+    "matchWords": [
+      "информа́ция",
+      "сообще́ние",
+      "возмо́жность",
+      "необходи́мость"
+    ],
+    "evidence": "Corrige el repaso con la bitácora de errores. Elige tus tres fallos más repetidos y repasa sus semanas.",
+    "resources": {
+      "extra": "A2 · TBU: repaso de vocabulario y gramática"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Causa",
+        "prompt": "Он не пришёл на встре́чу, ___ был бо́лен.",
+        "options": [
+          "потому́ что",
+          "поэ́тому",
+          "что́бы",
+          "хотя́"
+        ],
+        "correct": 0,
+        "explanation": "Causa: потому́ что. Поэ́тому sería consecuencia."
+      },
+      {
+        "type": "choice",
+        "instruction": "Interrogativa indirecta",
+        "prompt": "Я не зна́ю, ___ он вернётся.",
+        "options": [
+          "когда́",
+          "кото́рый",
+          "что́бы",
+          "поэ́тому"
+        ],
+        "correct": 0,
+        "explanation": "Pregunta indirecta: не зна́ю, когда́ он вернётся."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Estudio ruso porque quiero trabajar en Moscú.",
+        "answer": [
+          "Я",
+          "учу́",
+          "ру́сский,",
+          "потому́",
+          "что",
+          "хочу́",
+          "рабо́тать",
+          "в",
+          "Москве́."
+        ],
+        "bank": [
+          "Я",
+          "учу́",
+          "ру́сский,",
+          "потому́",
+          "что",
+          "хочу́",
+          "рабо́тать",
+          "в",
+          "Москве́."
+        ],
+        "explanation": "Учу́ ру́сский; потому́ что = porque; хочу́ рабо́тать в Москве́."
+      },
+      {
+        "type": "choice",
+        "instruction": "Superlativo",
+        "prompt": "Э́то са́мый ___ фильм, кото́рый я ви́дел.",
+        "options": [
+          "интере́сный",
+          "интере́снее",
+          "интере́сная",
+          "интере́сного"
+        ],
+        "correct": 0,
+        "explanation": "Са́мый + adjetivo en nominativo: са́мый интере́сный."
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "phase": 12,
+    "title": "Tu A2: evaluación integradora",
+    "goal": "Demostrar con una tarea integradora lo que puedes comprender, contar y escribir en ruso A2; planificar lo que viene.",
+    "notes": [
+      {
+        "title": "Tu prueba final",
+        "body": "La tarea final es escribir 10–12 frases sobre una experiencia o un plan: saludo, presentación, cuándo y dónde, qué pasó, una opinión y despedida. Después revisa casos, aspecto, conectores y concordancia. Lee en voz alta y escucha tu grabación.",
+        "examples": [
+          {
+            "ru": "Ле́том я пое́хал в Росси́ю.",
+            "es": "En verano fui a Rusia."
+          },
+          {
+            "ru": "Мне о́чень понра́вилась пое́здка.",
+            "es": "Me gustó mucho el viaje."
+          }
+        ]
+      },
+      {
+        "title": "Después de A2",
+        "body": "Ya puedes manejar situaciones cotidianas, contar experiencias y dar opiniones sencillas. Si quieres un certificado oficial, presenta el examen TBU. Para seguir, consume ruso real y prepara el B1; la app no certifica tu nivel por sí sola.",
+        "examples": [
+          {
+            "ru": "Я продо́лжу учи́ть ру́сский язы́к.",
+            "es": "Seguiré estudiando ruso."
+          },
+          {
+            "ru": "Спаси́бо за э́тот путь!",
+            "es": "¡Gracias por este camino!"
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      "успе́х",
+      "о́пыт",
+      "зна́ние",
+      "у́ровень",
+      "результа́т",
+      "реше́ние",
+      "цель",
+      "план",
+      "возмо́жность",
+      "необходи́мость"
+    ],
+    "matchWords": [
+      "успе́х",
+      "о́пыт",
+      "зна́ние",
+      "у́ровень"
+    ],
+    "evidence": "Escribe 10–12 frases sobre una experiencia o un plan. Revisa la rúbrica A2 y marca tus tres objetivos para B1.",
+    "resources": {
+      "extra": "A2 · TBU: evaluación y siguientes pasos"
+    },
+    "exercises": [
+      {
+        "type": "choice",
+        "instruction": "Experiencia",
+        "prompt": "Я ___ ру́сский язы́к уже́ два го́да и продолжа́ю.",
+        "options": [
+          "изуча́ю",
+          "изучи́л",
+          "изуча́л",
+          "изучи́ть"
+        ],
+        "correct": 0,
+        "explanation": "Уже́ два го́да + presente: изуча́ю (sigo estudiando)."
+      },
+      {
+        "type": "choice",
+        "instruction": "Что́бы + pasado",
+        "prompt": "Я хочу́, что́бы ты ___ мне с э́тим.",
+        "options": [
+          "помо́г",
+          "по́мощь",
+          "помога́ть",
+          "по́мощью"
+        ],
+        "correct": 0,
+        "explanation": "Хочу́, что́бы ты помо́г: по́сле что́бы, para otro sujeto, pasado."
+      },
+      {
+        "type": "order",
+        "instruction": "Ordena las palabras",
+        "prompt": "Vine a Rusia a estudiar y aprendí mucho sobre su cultura.",
+        "answer": [
+          "Я",
+          "прие́хал",
+          "в",
+          "Росси́ю",
+          "учи́ться",
+          "и",
+          "узна́л",
+          "мно́го",
+          "о",
+          "её",
+          "культу́ре."
+        ],
+        "bank": [
+          "Я",
+          "прие́хал",
+          "в",
+          "Росси́ю",
+          "учи́ться",
+          "и",
+          "узна́л",
+          "мно́го",
+          "о",
+          "её",
+          "культу́ре."
+        ],
+        "explanation": "Прие́хал + infinitivo учи́ться; узна́л = perfectivo; о её культу́ре."
+      },
+      {
+        "type": "choice",
+        "instruction": "Instrumental",
+        "prompt": "Я счита́ю пое́здку ___.",
+        "options": [
+          "интере́сной",
+          "интере́сный",
+          "интере́сно",
+          "интере́сная"
+        ],
+        "correct": 0,
+        "explanation": "Счита́ть + acusativo + instrumental: счита́ю пое́здку интере́сной."
+      }
+    ]
+  }
+]

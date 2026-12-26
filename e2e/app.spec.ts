@@ -118,7 +118,7 @@ async function playLesson(page: Page, week: WeekFixture, options: { wrongFirst?:
   await expect(page.locator(".lesson-summary-screen")).toBeVisible();
 }
 
-test("onboarding, inicio, ruta de 24 semanas y semana 1", async ({ page }) => {
+test("onboarding, inicio, ruta de 48 semanas (A1 y A2) y semana 1", async ({ page }) => {
   const pageErrors: string[] = [];
   page.on("pageerror", (error) => pageErrors.push(error.message));
   await page.goto("/");
@@ -138,9 +138,10 @@ test("onboarding, inicio, ruta de 24 semanas y semana 1", async ({ page }) => {
 
   await page.locator('.side-link[data-nav="path"]').click();
   await expect(page.locator(".path-page")).toBeVisible();
-  await expect(page.locator(".station")).toHaveCount(24);
-  await expect(page.locator(".phase-section")).toHaveCount(6);
+  await expect(page.locator(".station")).toHaveCount(48);
+  await expect(page.locator(".phase-section")).toHaveCount(12);
   await expect(page.locator('[data-testid="week-card-24"]').locator("h3")).toBeVisible();
+  await expect(page.locator('[data-testid="week-card-48"]').locator("h3")).toBeVisible();
   await settle(page);
   await page.screenshot({ path: "screenshots/e2e-ruta-desktop.png", fullPage: true });
 
@@ -155,6 +156,24 @@ test("onboarding, inicio, ruta de 24 semanas y semana 1", async ({ page }) => {
 
   await page.goto("/#/semana/2");
   await expect(page.locator(".week-page h1")).toHaveText("Приве́т, ¿quién eres?");
+
+  await page.goto("/#/semana/25");
+  await expect(page.locator(".week-page h1")).toHaveText("A2: mapa del terreno");
+  await expect(page.locator(".note-card")).toHaveCount(3);
+  await expect(page.locator(".week-word-list li")).toHaveCount(10);
+  expect(pageErrors).toEqual([]);
+});
+
+test("A2: completa la semana 25 con sus ocho retos", async ({ page }) => {
+  const pageErrors: string[] = [];
+  page.on("pageerror", (error) => pageErrors.push(error.message));
+  await onboard(page);
+  const week = getWeek(25);
+  expect(week.exercises).toHaveLength(8);
+  await playLesson(page, week);
+  await expect(page.locator(".lesson-summary-screen")).toBeVisible();
+  const state = await readState(page);
+  expect(state.progress.completed["25"]).toBeDefined();
   expect(pageErrors).toEqual([]);
 });
 
@@ -394,7 +413,7 @@ test.describe("móvil", () => {
   });
 });
 
-test("recorrido de datos: las 24 semanas tienen ids únicos y total de retos esperado", async () => {
+test("recorrido de datos: las 48 semanas tienen ids únicos y total de retos esperado", async () => {
   const ids = new Set<string>();
   for (const week of WEEKS) {
     for (const exercise of week.exercises) {
@@ -402,5 +421,8 @@ test("recorrido de datos: las 24 semanas tienen ids únicos y total de retos esp
       ids.add(exercise.id);
     }
   }
+  expect(WEEKS).toHaveLength(48);
+  expect(WEEKS[24].id).toBe(25);
+  expect(WEEKS[47].id).toBe(48);
   expect(ids.size).toBe(WEEKS.reduce((total, week) => total + week.exercises.length, 0));
 });

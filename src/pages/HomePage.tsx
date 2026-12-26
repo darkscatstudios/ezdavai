@@ -11,7 +11,8 @@ import {
   Star,
   Zap,
 } from "lucide-react";
-import { STARTER_WORDS, getWeek } from "../data/course";
+import { STARTER_WORDS, TOTAL_WEEKS, WEEKS, getWeek } from "../data/course";
+import { phaseOfWeek } from "../data/phases";
 import { getVocab } from "../data/vocab";
 import { dayKey, greetingForHour, humanDate } from "../lib/date";
 import { dueCards } from "../lib/srs";
@@ -47,7 +48,8 @@ export function HomePage() {
   const goalProgress = Math.min(1, today.xp / goal);
   const nextId = nextWeekId(state);
   const allDone = nextId === null;
-  const week = getWeek(nextId ?? 24);
+  const week = getWeek(nextId ?? TOTAL_WEEKS);
+  const phase = phaseOfWeek(week.id);
   const weekDone = Boolean(nextId && state.progress.completed[String(nextId)]);
   const completed = completedCount(state);
   const xp = totalXp(state);
@@ -101,9 +103,9 @@ export function HomePage() {
       {allDone ? (
         <section className="hero-card hero-done">
           <div className="hero-copy">
-            <div className="hero-kicker"><span className="pill pill-gold">Ruta completada</span><span>24 de 24 semanas</span></div>
-            <h2>¡Llegaste a A1!</h2>
-            <p>Has terminado las 24 semanas. Ahora toca consolidar: repasa vocabulario, repite tus lecciones favoritas y vuelve a la guía para el siguiente tramo.</p>
+            <div className="hero-kicker"><span className="pill pill-gold">Ruta completada</span><span>{TOTAL_WEEKS} de {TOTAL_WEEKS} semanas</span></div>
+            <h2>¡Llegaste a A2!</h2>
+            <p>Has terminado las {TOTAL_WEEKS} semanas: el A1 y el A2 de la ruta. Ahora toca consolidar: repasa vocabulario, repite tus lecciones favoritas y sigue con ruso real.</p>
             <div className="hero-actions">
               <a className="btn btn-primary btn-lg" href="#/repaso">Repasar vocabulario <ArrowRight size={19} aria-hidden="true" /></a>
               <a className="btn btn-light" href="#/progreso">Ver mi progreso</a>
@@ -113,7 +115,7 @@ export function HomePage() {
             <div className="hero-tower">
               <span className="tower-letter tower-letter-1">A</span>
               <span className="tower-letter tower-letter-2">Я</span>
-              <span className="tower-letter tower-letter-3">1</span>
+              <span className="tower-letter tower-letter-3">2</span>
             </div>
             <span className="hero-stamp">ГОТОВО!</span>
           </div>
@@ -122,8 +124,8 @@ export function HomePage() {
         <section className={`hero-card hero-accent-${week.phase}`}>
           <div className="hero-copy">
             <div className="hero-kicker">
-              <span className="pill pill-light">Semana {week.id} de 24</span>
-              <span className="hero-phase">Fase {week.phase} · {["Cimientos", "Primeras estructuras", "Ampliación", "Casos y adjetivos", "Aspecto verbal", "Evaluación"][week.phase - 1]}</span>
+              <span className="pill pill-light">Semana {week.id} de {TOTAL_WEEKS}</span>
+              <span className="hero-phase">Fase {week.phase} · {phase.name}</span>
             </div>
             <h2>{week.title}</h2>
             <p className="hero-goal">{week.goal}</p>
@@ -247,10 +249,10 @@ export function HomePage() {
         <div className="stat-tile stat-blue">
           <span className="stat-icon"><Sparkles size={20} aria-hidden="true" /></span>
           <div>
-            <strong>{completed}<span className="stat-of">/24</span></strong>
+            <strong>{completed}<span className="stat-of">/{TOTAL_WEEKS}</span></strong>
             <span>lecciones hechas</span>
           </div>
-          <small>{Math.round((completed / 24) * 100)}% de la ruta</small>
+          <small>{Math.round((completed / TOTAL_WEEKS) * 100)}% de la ruta</small>
         </div>
       </section>
 

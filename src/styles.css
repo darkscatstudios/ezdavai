@@ -679,6 +679,12 @@ p { line-height: 1.6; }
 .hero-accent-4 { --hero-accent: #95b5ed; }
 .hero-accent-5 { --hero-accent: #cca4dd; }
 .hero-accent-6 { --hero-accent: #a7cf91; }
+.hero-accent-7 { --hero-accent: var(--gold); }
+.hero-accent-8 { --hero-accent: #81cdb9; }
+.hero-accent-9 { --hero-accent: #f2927e; }
+.hero-accent-10 { --hero-accent: #95b5ed; }
+.hero-accent-11 { --hero-accent: #cca4dd; }
+.hero-accent-12 { --hero-accent: #a7cf91; }
 .hero-card::before {
   content: "";
   position: absolute;

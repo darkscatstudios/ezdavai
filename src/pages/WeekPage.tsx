@@ -16,7 +16,7 @@ import {
   Target,
   Zap,
 } from "lucide-react";
-import { getWeek } from "../data/course";
+import { WEEKS, getWeek } from "../data/course";
 import { getVocab } from "../data/vocab";
 import { phaseOfWeek } from "../data/phases";
 import { lessonXp } from "../state/reducer";
@@ -34,7 +34,7 @@ export function WeekPage({ weekId }: { weekId: number }) {
   const phase = phaseOfWeek(weekId);
   const done = state.progress.completed[String(weekId)];
   const evidenceDone = Boolean(state.progress.evidence[String(weekId)]);
-  const nextWeek = weekId < 24 ? getWeek(weekId + 1) : null;
+  const nextWeek = weekId < WEEKS.length ? getWeek(weekId + 1) : null;
   const perfectXp = lessonXp(week.exercises.length, week.exercises.length);
   const accuracy = done ? Math.round(done.bestAccuracy * 100) : null;
   const words = week.vocab.length;

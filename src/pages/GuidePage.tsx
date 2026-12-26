@@ -15,7 +15,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { WEEKS } from "../data/course";
-import { EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB } from "../data/vocab";
+import { A2_VOCAB, EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB } from "../data/vocab";
 
 const LINKS = {
   anna: "https://www.youtube.com/playlist?list=PLvH29JFqNW_wTslJZO8n1HXwnzXLSroBt",
@@ -69,8 +69,8 @@ const PRINCIPLES = [
   {
     id: "07",
     title: "Vocabulario frecuente en contexto",
-    body: `Mejor 600 palabras que uses que 5.000 que reconoces a duras penas. Las ${MANUAL_VOCAB.length} del manual y las ${EXPANSION_VOCAB.length} de la ampliación A1 son tu base.`,
-    source: "Mínimo léxico TORFL A1: 780 unidades",
+    body: `Mejor 600 palabras que uses que 5.000 que reconoces a duras penas. El manual aporta ${MANUAL_VOCAB.length}; las ampliaciones A1 y A2 suman ${EXPANSION_VOCAB.length + A2_VOCAB.length} hasta llegar a ${VOCAB.length}.`,
+    source: "Estándar TBU: 780 unidades A1 y 1300 unidades A2",
   },
   {
     id: "08",
@@ -119,7 +119,7 @@ export function GuidePage() {
             «No necesitas acabar los vídeos: necesitas poder hacer algo nuevo con el ruso.»
           </blockquote>
           <p>
-            Esta app convierte la guía de 24 semanas en un entrenamiento diario: lecciones de 8–11 retos, repaso espaciado y una evidencia semanal para demostrar que de verdad lo sabes hacer.
+            Esta app convierte la ruta en un entrenamiento diario: 24 semanas A1 y 24 semanas A2, con lecciones de 8–11 retos, repaso espaciado y una evidencia semanal para demostrar que de verdad lo sabes hacer.
           </p>
         </div>
         <div className="guide-hero-art" aria-hidden="true">
@@ -129,6 +129,18 @@ export function GuidePage() {
           <span className="guide-letter g4">Я</span>
           <span className="guide-arrow">→</span>
         </div>
+      </section>
+
+      <section className="guide-block">
+        <div className="section-title-row">
+          <h2 className="section-title">Dos tramos: A1 y A2</h2>
+          <span className="section-hint"><Lightbulb size={15} aria-hidden="true" /> misma ruta, más autonomía</span>
+        </div>
+        <ul className="guide-audit-list">
+          <li><strong>A1 · semanas 1–24.</strong> Alfabeto, presente, pasado, casos básicos y aspecto. Al terminarlo puedes presentarte, pedir, describir y contar lo cotidiano.</li>
+          <li><strong>A2 · semanas 25–48.</strong> Plurales de los casos, adjetivos y pronombres declinados, imperativo, verbos de movimiento con prefijos, relatos en pasado, planes, servicios, trabajo, estudio y opinión.</li>
+          <li><strong>Evaluación.</strong> El tramo A2 termina con un simulacro y una tarea integradora. En <a href="#/progreso">Progreso</a> tienes dos autoevaluaciones: A1 y A2.</li>
+        </ul>
       </section>
 
       <section className="guide-block">
@@ -211,7 +223,7 @@ export function GuidePage() {
             </li>
           </ul>
           <a className="btn btn-light btn-block" href="./guia_ruso_24_semanas.pdf" target="_blank" rel="noreferrer">
-            <FileText size={17} aria-hidden="true" /> Abrir la guía completa en PDF
+              <FileText size={17} aria-hidden="true" /> Abrir la guía A1 en PDF
           </a>
         </section>
 
@@ -224,9 +236,9 @@ export function GuidePage() {
               </div>
             </div>
             <ul className="guide-audit-list">
-              <li><strong>No está mal; está incompleto.</strong> El manual trae {MANUAL_VOCAB.length} entradas; con la ampliación A1 ({EXPANSION_VOCAB.length} fichas extra) la app llega a {VOCAB.length} palabras y añade además las de cada lección.</li>
+              <li><strong>No está mal; está incompleto.</strong> El manual trae {MANUAL_VOCAB.length} entradas; las ampliaciones A1 y A2 suman {EXPANSION_VOCAB.length + A2_VOCAB.length} fichas y la app llega a {VOCAB.length} palabras, además de las de cada lección.</li>
               <li><strong>Pocos ejercicios.</strong> El capítulo 8 tiene 29 ítems. Aquí tienes {totalExercises} retos para practicar de verdad.</li>
-              <li><strong>Sin audio.</strong> Las transcripciones del manual son ayudas; la app incluye audio ruso propio para las 780 palabras y los ejercicios de escucha, y te ofrece la frase escrita si no se puede reproducir.</li>
+              <li><strong>Sin audio.</strong> Las transcripciones del manual son ayudas; la app incluye audio ruso propio para las {VOCAB.length} palabras y los ejercicios de escucha, y te ofrece la frase escrita si no se puede reproducir.</li>
             </ul>
           </section>
 
@@ -234,7 +246,7 @@ export function GuidePage() {
             <span className="guide-milestone-icon"><Brain size={22} aria-hidden="true" /></span>
             <div>
               <h3>¿Y cuándo sé que voy bien?</h3>
-              <p>Al terminar las 24 semanas, marca tu autoevaluación A1 en <a href="#/progreso">Progreso</a>. La meta no es la perfección: es poder presentarte, describir, pedir, contar y entender.</p>
+              <p>Al terminar las 24 semanas de A1, marca tu autoevaluación A1 en <a href="#/progreso">Progreso</a>. Al terminar las 48, marca la A2. La meta no es la perfección: es poder entender, contar, pedir y opinar en situaciones cotidianas.</p>
             </div>
           </section>
         </div>
@@ -245,7 +257,9 @@ export function GuidePage() {
         <p>
           Adesope, O. O., Trevisan, D. A. &amp; Sundararajan, N. (2017). Rethinking the use of tests: A meta-analysis of practice testing. <em>Review of Educational Research, 87</em>(3), 659–701. · Dunlosky, J. et al. (2013). Improving students’ learning with effective learning techniques. <em>Psychological Science in the Public Interest, 14</em>(1), 4–58. · Gollwitzer, P. M. &amp; Sheeran, P. (2006). Implementation intentions and goal achievement. <em>Advances in Experimental Social Psychology, 38</em>, 69–119. · Hu, H.-C. &amp; Nation, I. S. P. (2000). Unknown vocabulary density and reading comprehension. <em>Reading in a Foreign Language, 13</em>(1), 403–430. · Kim, S. K. &amp; Webb, S. (2022). The effects of spaced practice on second language learning. <em>Language Learning, 72</em>(1), 269–319. · Lee, J., Jang, J. &amp; Plonsky, L. (2015). The effectiveness of second language pronunciation instruction. <em>Applied Linguistics, 36</em>(3), 345–366. · Lyster, R. &amp; Saito, K. (2010). Oral feedback in classroom SLA. <em>Studies in Second Language Acquisition, 32</em>(2), 265–302. · Norris, J. M. &amp; Ortega, L. (2000). Effectiveness of L2 instruction. <em>Language Learning, 50</em>(3), 417–528. · Swain, M. (1995). Three functions of output in second language learning. En Cook &amp; Seidlhofer (Eds.), <em>Principle and practice in applied linguistics</em> (pp. 125–144).
         </p>
-        <p className="tiny-muted">Datos TORFL: <a href={LINKS.torfl} target="_blank" rel="noreferrer">OpenRussian · TORFL</a>. La evaluación de las playlists es estructural (títulos, orden, duración y descripción pública); el contenido del manual se revisó en la guía PDF.</p>
+        <p>
+          Marco de niveles: Council of Europe (2020), <em>Common European Framework of Reference for Languages: Learning, teaching, assessment – Companion volume</em> (<a href="https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4" target="_blank" rel="noreferrer">rm.coe.int</a>). Estándar ruso de nivel básico (TBU/A2): 180–200 horas de estudio, 1300 unidades léxicas y el inventario gramatical usado en las semanas 25–48 (<a href="https://www.torfl.it/Standard_TBU" target="_blank" rel="noreferrer">Standard TBU</a>; <a href={LINKS.torfl} target="_blank" rel="noreferrer">OpenRussian · TORFL</a>). La selección de las 520 palabras A2 es propia y está alineada con esos temas, no es una copia de la lista oficial. La evaluación de las playlists es estructural (títulos, orden, duración y descripción pública); el contenido del manual se revisó en la guía PDF (que cubre el tramo A1).
+        </p>
       </section>
     </div>
   );

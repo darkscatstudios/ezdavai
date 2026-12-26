@@ -1,5 +1,6 @@
 import raw from "./vocab.json";
 import rawExpansion from "./vocab-a1-expansion.json";
+import rawA2 from "./vocab-a2-expansion.json";
 
 export interface VocabEntry {
   id: string;
@@ -11,7 +12,8 @@ export interface VocabEntry {
 
 export const MANUAL_VOCAB = raw as VocabEntry[];
 export const EXPANSION_VOCAB = rawExpansion as VocabEntry[];
-export const VOCAB: VocabEntry[] = [...MANUAL_VOCAB, ...EXPANSION_VOCAB];
+export const A2_VOCAB = rawA2 as VocabEntry[];
+export const VOCAB: VocabEntry[] = [...MANUAL_VOCAB, ...EXPANSION_VOCAB, ...A2_VOCAB];
 
 export const VOCAB_BY_RU: ReadonlyMap<string, VocabEntry> = new Map(
   VOCAB.map((entry) => [entry.ru, entry]),

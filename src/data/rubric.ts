@@ -4,7 +4,7 @@ export interface CanDoItem {
   review: string;
 }
 
-/** Lista de control final, adaptada de la autoevaluación de la guía de 24 semanas. */
+/** Listas de control final: A1 (guía de 24 semanas) y A2 (descriptores TBU/MCER). */
 export const RUBRIC: CanDoItem[] = [
   {
     id: "read-aloud",
@@ -45,6 +45,49 @@ export const RUBRIC: CanDoItem[] = [
     id: "bridge",
     text: "Entiendo un diálogo A1 de 5–6 intercambios y escribo un texto de 7 frases o más.",
     review: "Semanas 23–24.",
+  },
+];
+
+export const RUBRIC_A2: CanDoItem[] = [
+  {
+    id: "a2-dialogue",
+    text: "Entiendo un diálogo o una conversación sencilla sobre la vida cotidiana y sé identificar la idea principal.",
+    review: "Semanas 25–32.",
+  },
+  {
+    id: "a2-story",
+    text: "Cuento en pasado una experiencia o una anécdota y distingo el fondo (imperfectivo) de lo que ocurrió (perfectivo).",
+    review: "Semanas 29–32 y 46.",
+  },
+  {
+    id: "a2-case-plural",
+    text: "Uso los plurales de los casos y hago concordar adjetivos, posesivos y demostrativos.",
+    review: "Semanas 26–27.",
+  },
+  {
+    id: "a2-services",
+    text: "Resuelvo una situación sencilla en una tienda, un restaurante, un hotel o una oficina.",
+    review: "Semanas 33–35.",
+  },
+  {
+    id: "a2-health",
+    text: "Describo síntomas, pido consejo y hablo de hábitos saludables.",
+    review: "Semana 36.",
+  },
+  {
+    id: "a2-people",
+    text: "Describo personas y relaciones con который, comparativos y vocabulario de carácter.",
+    review: "Semanas 37–39.",
+  },
+  {
+    id: "a2-opinion",
+    text: "Expreso gustos, opiniones, planes y condiciones usando porque, pero, если y чтобы.",
+    review: "Semanas 38 y 40–43.",
+  },
+  {
+    id: "a2-text",
+    text: "Escribo un texto de 10–12 frases y hablo sobre un tema conocido; reviso mis errores.",
+    review: "Semanas 47–48.",
   },
 ];
 

@@ -14,7 +14,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Confetti } from "../components/Confetti";
 import { Modal } from "../components/Modal";
 import { SpeakButton } from "../components/SpeakButton";
-import { getWeek } from "../data/course";
+import { WEEKS, getWeek } from "../data/course";
 import { phaseOfWeek } from "../data/phases";
 import type { ChoiceExercise, Exercise, ListenExercise, MatchExercise, OrderExercise, Week } from "../data/types";
 import {
@@ -681,7 +681,7 @@ function LessonSummary({
   soundOn: boolean;
 }) {
   const phase = phaseOfWeek(week.id);
-  const nextWeek = week.id < 24 ? getWeek(week.id + 1) : null;
+  const nextWeek = week.id < WEEKS.length ? getWeek(week.id + 1) : null;
   const minutes = Math.max(1, Math.round(summary.durationMs / 60000));
   const perfect = summary.accuracy === 1;
   const heading = perfect ? "¡Perfecto!" : summary.accuracy >= 0.7 ? "¡Muy bien!" : "¡Lección completada!";

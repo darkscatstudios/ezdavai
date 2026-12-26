@@ -1,15 +1,15 @@
 {
 	"fixed": {
-		"file_version": "1.2.0.0"
+		"file_version": "1.3.0.0"
 	},
 	"info": {
 		"0000": {
-			"ProductVersion": "1.2.0",
+			"ProductVersion": "1.3.0",
 			"CompanyName": "Darks Cat Studios",
 			"FileDescription": "ezdavai - Ruso desde cero",
 			"LegalCopyright": "Copyright (c) 2026 Darks Cat Studios",
 			"ProductName": "ezdavai - Ruso desde cero",
-			"Comments": "Aprende ruso desde cero: 24 semanas, micro-lecciones y repaso espaciado."
+			"Comments": "Aprende ruso desde cero: 48 semanas A1 y A2, micro-lecciones y repaso espaciado."
 		}
 	}
 }

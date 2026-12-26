@@ -12,7 +12,8 @@ import {
   Zap,
 } from "lucide-react";
 import { useState } from "react";
-import { RUBRIC, RUBRIC_VALUES } from "../data/rubric";
+import { TOTAL_WEEKS } from "../data/course";
+import { RUBRIC_A2, RUBRIC, RUBRIC_VALUES } from "../data/rubric";
 import { humanDate } from "../lib/date";
 import {
   achievements,
@@ -37,6 +38,7 @@ const ACHIEVEMENT_ICONS: Record<string, typeof Star> = {
   collector: Library,
   "xp-500": Zap,
   a1: Trophy,
+  a2: Trophy,
 };
 
 export function ProgressPage() {
@@ -54,8 +56,9 @@ export function ProgressPage() {
   const [showAllMistakes, setShowAllMistakes] = useState(false);
   const mistakes = state.progress.mistakes;
   const visibleMistakes = showAllMistakes ? mistakes : mistakes.slice(0, 5);
-  const answeredRubric = Object.keys(state.progress.selfAssessment).length;
-  const easyRubric = Object.values(state.progress.selfAssessment).filter((value) => value === "easy").length;
+  const answeredRubric = RUBRIC.filter((item) => state.progress.selfAssessment[item.id]).length;
+  const easyRubric = RUBRIC.filter((item) => state.progress.selfAssessment[item.id] === "easy").length;
+  const easyRubricA2 = RUBRIC_A2.filter((item) => state.progress.selfAssessment[item.id] === "easy").length;
 
   return (
     <div className="page progress-page">
@@ -78,7 +81,7 @@ export function ProgressPage() {
           <span className="progress-stat-icon"><Zap size={20} aria-hidden="true" /></span>
           <span className="progress-stat-label">XP total</span>
           <strong>{xp}</strong>
-          <small>{completed} de 24 lecciones</small>
+          <small>{completed} de {TOTAL_WEEKS} lecciones</small>
         </div>
         <div className="progress-stat progress-stat-gold">
           <span className="progress-stat-icon"><Flame size={20} aria-hidden="true" /></span>
@@ -262,6 +265,56 @@ export function ProgressPage() {
           </p>
         </section>
       </div>
+
+      <section className="panel-card rubric-card" style={{ marginTop: 20 }}>
+        <div className="panel-head">
+          <div>
+            <div className="eyebrow eyebrow-ink">Autoevaluación A2</div>
+            <h3>¿Qué puedes hacer ya en ruso cotidiano?</h3>
+          </div>
+          <span className="pill pill-cream">
+            {RUBRIC_A2.filter((item) => state.progress.selfAssessment[item.id]).length}/{RUBRIC_A2.length}
+          </span>
+        </div>
+        <p className="rubric-intro">Marca cómo te sientes con cada tarea. Si algo no sale, vuelve a las semanas indicadas antes de pasar al B1.</p>
+        <div className="rubric-list">
+          {RUBRIC_A2.map((item, index) => {
+            const value = state.progress.selfAssessment[item.id];
+            return (
+              <div key={item.id} className="rubric-row">
+                <p className="rubric-text"><span className="rubric-index">{index + 1}</span>{item.text}</p>
+                <div className="rubric-values" role="group" aria-label={`Autoevaluación A2: ${item.text}`}>
+                  {RUBRIC_VALUES.map((option) => (
+                    <button
+                      key={option.value}
+                      type="button"
+                      className={`rubric-value${value === option.value ? " is-selected" : ""}`}
+                      aria-pressed={value === option.value}
+                      onClick={() =>
+                        dispatch({
+                          type: "self-assessment/set",
+                          itemId: item.id,
+                          value: value === option.value ? null : option.value,
+                        })
+                      }
+                    >
+                      {option.label}
+                    </button>
+                  ))}
+                </div>
+                {(value === "help" || value === "doubt") && (
+                  <p className="rubric-help">Para reforzar: {item.review}</p>
+                )}
+              </div>
+            );
+          })}
+        </div>
+        <p className="tiny-muted rubric-footnote">
+          {easyRubricA2 >= 6
+            ? "Vas muy bien: seis o más tareas sin ayuda. Sigue con ruso real y prepara el B1."
+            : "Marca una opción por fila. Puedes cambiarla cuando quieras."}
+        </p>
+      </section>
     </div>
   );
 }

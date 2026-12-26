@@ -52,7 +52,7 @@ export interface MatchExercise {
 
 export type Exercise = ChoiceExercise | ListenExercise | OrderExercise | MatchExercise;
 
-type RawExercise =
+export type RawExercise =
   | Omit<ChoiceExercise, "id">
   | Omit<ListenExercise, "id">
   | Omit<OrderExercise, "id">

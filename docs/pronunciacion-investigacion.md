@@ -2,7 +2,7 @@
 
 Fecha de la pasada: 26 de diciembre de 2026.
 
-> **Actualización (26 de diciembre de 2026, tarde).** Implementado el audio ruso incluido: **803 clips MP3** (4,6 MB) para las 780 palabras y los 26 textos de escucha, generados con **Piper 1.9.2** y la voz **`ru_RU-dmitri-medium` (CC0)**. La app reproduce primero el clip incluido; `speechSynthesis` queda solo como respaldo si un texto futuro no tuviera clip. Ya no hace falta instalar voces rusas ni en Windows ni en el navegador. Los audios se precachean para funcionar sin red.
+> **Actualización (26 de diciembre de 2026, tarde).** Implementado el audio ruso incluido: **1323 clips MP3** (7,6 MB) para las 1300 palabras y los textos de escucha, generados con **Piper 1.9.2** y la voz **`ru_RU-dmitri-medium` (CC0)**. La app reproduce primero el clip incluido; `speechSynthesis` queda solo como respaldo si un texto futuro no tuviera clip. Ya no hace falta instalar voces rusas ni en Windows ni en el navegador. Los audios se precachean para funcionar sin red.
 >
 > **Actualización anterior (03:13).** Se instaló el paquete de voces rusas del sistema: Windows añadió **Microsoft Irina** y **Microsoft Pavel**; en Edge visible la app pronunció la palabra del día y una escucha real (eventos `start`/`end`). Se comprobó como alternativa; la app publicada ahora usa el audio propio.
 
@@ -50,12 +50,12 @@ No se ha implementado ninguna de estas tres cosas en esta pasada: el trabajo fue
 
 ### Fase 1 — sin nube, privacidad total (la que haría primero)
 
-1. **Audio de calidad (implementado con Piper)**: pre-generar con voces neuronales rusas los audios de vocabulario, opciones, frases y respuestas modelo. Guardar los archivos y un índice en el propio proyecto. La app deja de depender de lo que tenga instalado el visitante. La versión actual usa 803 clips de `ru_RU-dmitri-medium` (CC0) y un manifiesto de textos; no hay peticiones de voz en tiempo de ejecución.
+1. **Audio de calidad (implementado con Piper)**: pre-generar con voces neuronales rusas los audios de vocabulario, opciones, frases y respuestas modelo. Guardar los archivos y un índice en el propio proyecto. La app deja de depender de lo que tenga instalado el visitante. La versión actual usa 1323 clips de `ru_RU-dmitri-medium` (CC0) y un manifiesto de textos; no hay peticiones de voz en tiempo de ejecución.
 2. **Modo espejo**: en vocabulario y repaso, botón «Practicar». Flujo: *Escuchar modelo* (normal / lento) → *Grabar* → *Escuchar mi voz* → *Repetir*. Las grabaciones se quedan en memoria/`URL.createObjectURL` y se revocan al salir; no se guardan.
 3. **Micro-lab de sonidos rusos**: pares mínimos sacados del propio curso (ы/и, ш/щ, ж/з, sonorización al final, o átona) y palabras con el acento marcado. El acento ya está en los datos.
 4. **Degradación cuidada**: si no hay micrófono o se deniega, seguir con «Escuchar modelo» y la explicación; nunca bloquear la lección de texto.
 
-Esto no da nota automática, pero sí una **interacción de pronunciación real**, aplicable a las 780 palabras, sin cuentas, sin costes recurrentes y sin enviar la voz a terceros.
+Esto no da nota automática, pero sí una **interacción de pronunciación real**, aplicable a las 1300 palabras, sin cuentas, sin costes recurrentes y sin enviar la voz a terceros.
 
 ### Ruta gratuita comprobada: Piper local
 

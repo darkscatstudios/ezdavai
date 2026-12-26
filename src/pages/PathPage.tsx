@@ -1,6 +1,6 @@
 import { ArrowRight, Check, ChevronRight, Compass, Sparkles } from "lucide-react";
 import { PHASES } from "../data/phases";
-import { getWeek } from "../data/course";
+import { WEEKS, getWeek } from "../data/course";
 import { completedCount, nextWeekId } from "../lib/stats";
 import { useApp } from "../state/AppStateProvider";
 import { ProgressRing } from "../components/ProgressRing";
@@ -9,7 +9,7 @@ export function PathPage() {
   const { state } = useApp();
   const completed = completedCount(state);
   const nextId = nextWeekId(state);
-  const total = 24;
+  const total = WEEKS.length;
 
   function jumpToPhase(phaseId: number) {
     document.getElementById(`fase-${phaseId}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -20,9 +20,9 @@ export function PathPage() {
       <header className="page-head path-head">
         <div>
           <div className="eyebrow">Tu recorrido</div>
-          <h1>La ruta de 24 semanas</h1>
+          <h1>La ruta completa: A1 y A2</h1>
           <p className="page-lead">
-            Del alfabeto al aspecto verbal. Cada semana es una estación: una lección, un reto y las palabras que se quedan contigo.
+            Del alfabeto al A2. Veinticuatro semanas para construir el A1 y veinticuatro más para consolidar el A2. Cada semana es una estación con su lección, su reto y sus palabras.
           </p>
         </div>
         <div className="route-progress-card">
@@ -52,7 +52,7 @@ export function PathPage() {
       <div className="phase-jump" role="group" aria-label="Ir a una fase">
         {PHASES.map((phase) => (
           <button key={phase.id} type="button" className={`phase-chip phase-chip-${phase.color}`} onClick={() => jumpToPhase(phase.id)}>
-            <span>0{phase.id}</span>
+            <span>{String(phase.id).padStart(2, "0")}</span>
             {phase.name}
           </button>
         ))}
@@ -66,9 +66,9 @@ export function PathPage() {
           return (
             <section key={phase.id} id={`fase-${phase.id}`} className={`phase-section phase-${phase.color}`} aria-labelledby={`fase-title-${phase.id}`}>
               <header className="phase-header">
-                <div className="phase-number" aria-hidden="true">0{phase.id}</div>
+                <div className="phase-number" aria-hidden="true">{String(phase.id).padStart(2, "0")}</div>
                 <div className="phase-heading">
-                  <span className="eyebrow">Fase {phase.id} · Semanas {phase.weeks[0]}–{phase.weeks[1]}</span>
+                  <span className="eyebrow">{phase.level} · Fase {phase.id} · Semanas {phase.weeks[0]}–{phase.weeks[1]}</span>
                   <h2 id={`fase-title-${phase.id}`}>{phase.name}</h2>
                   <p>{phase.blurb}</p>
                 </div>
