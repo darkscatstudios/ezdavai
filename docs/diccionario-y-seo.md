@@ -55,3 +55,15 @@ Mientras tanto, las páginas estáticas y el sitemap dejan el contenido listo pa
 - Wails v1.4.0: instalador silencioso correcto; el ejecutable instalado coincide en SHA-256 con el portable; UIAutomation abrió «Diccionario», buscó «agua» y encontró «вода́», invocó el audio y mostró «ezdavai · v1.4» en Ajustes.
 - Release https://github.com/darkscatstudios/ezdavai/releases/tag/v1.4.0: tres assets cargados (22.567.424 bytes el ejecutable; 14.994.727 bytes el instalador; 172 bytes `SHA256SUMS.txt`).
 - Estado en Google en el momento de cerrar: la web ya es rastreable y está en el sitemap, pero las consultas de búsqueda realizadas ese día aún no mostraban la propiedad. No se ha podido enviar desde Search Console porque falta verificar la propiedad con una cuenta de Google. Google no ofrece una API pública general para forzar la indexación; el envío del sitemap y la solicitud de inspección son pasos manuales de la cuenta propietaria.
+
+## Acciones de visibilidad del 26-12-2026 (noche)
+
+- Se retiró la palabra «demo» de la presentación del README y se actualizó el título/descripción de la web a **«Curso completo de ruso desde cero (A1–A2) con diccionario»**. La web sirve la app completa, no una maqueta.
+- Búsqueda real desde Edge en la PC: `site:darkscatstudios.github.io/ezdavai` → «La búsqueda … no obtuvo ningún resultado». El perfil de Edge no tenía sesión de Google; Opera GX sí tiene la cuenta del usuario, pero el permiso de Computer Use caducó sin respuesta y no se pudo usar para Search Console.
+- `https://www.google.com/ping?sitemap=…` respondió **404: Sitemaps ping is deprecated**. Es el comportamiento actual documentado por Google; no sirve para enviar el sitemap.
+- **IndexNow**: clave pública `d787cac9c6314047bcecc6c1dcf9114c`, publicada en `https://darkscatstudios.github.io/ezdavai/d787cac9c6314047bcecc6c1dcf9114c.txt` (200, contenido correcto). Se enviaron la portada y las dos páginas del diccionario:
+  - `https://api.indexnow.org/indexnow` → **202 Accepted**.
+  - `https://www.bing.com/indexnow` → **200 OK**.
+  IndexNow comparte el aviso con buscadores participantes (Bing, Yandex, Seznam, Naver, etc.); **Google no participa en IndexNow**.
+- PageSpeed Insights respondió 429 a las consultas sin clave y la prueba de Rich Results Test mostró «Se ha producido un error / Inicia sesión e inténtalo de nuevo». No se presentan esas métricas como verificadas.
+- Sigue pendiente la verificación de la propiedad en Google Search Console y el envío manual del sitemap desde una cuenta con acceso. Es el único paso que puede acelerar la indexación en Google y requiere que la persona propietaria acepte el permiso o inicie sesión.
