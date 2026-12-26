@@ -111,23 +111,24 @@ export function OnboardingPage() {
               </p>
             </div>
           ) : (
-            <form className="onboarding-form" onSubmit={handleSubmit}>
+            <form className="onboarding-form" onSubmit={handleSubmit} autoComplete="off">
               <div className="eyebrow">Tu ruta</div>
               <h2>Vamos a tu ritmo.</h2>
               <p className="lead-text">Dos detalles y tu primera lección te espera.</p>
 
               <label className="field-label" htmlFor="onboarding-name">
-                ¿Cómo te llamas? <span>Opcional</span>
+                ¿Cómo quieres que te llamemos? <span>Opcional · solo en este navegador</span>
               </label>
               <input
                 id="onboarding-name"
-                name="name"
+                name="nickname"
                 type="text"
                 className="text-input"
-                placeholder="Tu nombre"
+                placeholder="Un apodo (opcional)"
                 value={name}
                 maxLength={40}
-                autoComplete="given-name"
+                autoComplete="off"
+                spellCheck={false}
                 onChange={(event) => setName(event.target.value)}
               />
 

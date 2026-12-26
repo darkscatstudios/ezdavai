@@ -1,6 +1,6 @@
 # Diccionario bilingüe y visibilidad en buscadores
 
-Fecha: 26 de diciembre de 2026 · versión 1.4.0.
+Fecha: 26 de diciembre de 2026 · versión 1.4.0; mantenimiento 1.4.1 (privacidad del autocompletado).
 
 ## Diccionario
 

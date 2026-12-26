@@ -38,7 +38,7 @@ test("accesibilidad: onboarding, páginas, ajustes, lección y repaso sin violac
   await page.locator("#onboarding-name").waitFor();
   await page.waitForTimeout(350);
   await audit(page, "onboarding, paso 2");
-  await page.locator("#onboarding-name").fill("Francisco");
+  await page.locator("#onboarding-name").fill("Alex");
   await page.getByRole("button", { name: /Crear mi ruta/ }).click();
   await expect(page.locator(".home-page")).toBeVisible();
   await page.waitForTimeout(500);

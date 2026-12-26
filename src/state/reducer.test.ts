@@ -19,7 +19,7 @@ const T0 = new Date(2026, 11, 25, 10, 0, 0, 0).getTime();
 const T1 = T0 + DAY_MS;
 
 function onboarded() {
-  return reducer(createInitialState(T0), { type: "onboard", name: "  Francisco  ", dailyGoal: 50, now: T0 });
+  return reducer(createInitialState(T0), { type: "onboard", name: "  Alex  ", dailyGoal: 50, now: T0 });
 }
 
 function completeWeek(state = onboarded(), weekId = 1, correct = 8, now = T0) {
@@ -39,7 +39,7 @@ describe("estado y progreso", () => {
   it("el onboarding guarda nombre, meta y mazo inicial sin duplicar tarjetas", () => {
     const state = onboarded();
     expect(state.profile.onboarded).toBe(true);
-    expect(state.profile.name).toBe("Francisco");
+    expect(state.profile.name).toBe("Alex");
     expect(state.profile.dailyGoal).toBe(50);
     expect(Object.keys(state.progress.cards)).toHaveLength(STARTER_WORDS.length);
     const again = reducer(state, { type: "onboard", name: "Otra", dailyGoal: 20, now: T1 });

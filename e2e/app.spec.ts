@@ -47,7 +47,7 @@ async function settle(page: Page) {
   await page.waitForTimeout(520);
 }
 
-async function onboard(page: Page, name = "Francisco") {
+async function onboard(page: Page, name = "Alex") {
   await page.goto("/");
   await page.getByRole("button", { name: /Empezar/ }).click();
   await page.locator("#onboarding-name").fill(name);
@@ -125,15 +125,17 @@ test("onboarding, inicio, ruta de 48 semanas (A1 y A2) y semana 1", async ({ pag
   await expect(page.getByRole("heading", { name: "El ruso cabe en tu día." })).toBeVisible();
   await page.getByRole("button", { name: /Empezar/ }).click();
   await expect(page.locator("#onboarding-name")).toBeVisible();
+  await expect(page.locator("#onboarding-name")).toHaveAttribute("autocomplete", "off");
+  await expect(page.locator("#onboarding-name")).toHaveAttribute("name", "nickname");
   await expect(page.getByRole("radio")).toHaveCount(4);
-  await page.locator("#onboarding-name").fill("Francisco");
+  await page.locator("#onboarding-name").fill("Alex");
   await page.getByRole("button", { name: /Crear mi ruta/ }).click();
-  await expect(page.locator(".home-greeting")).toContainText("Francisco");
+  await expect(page.locator(".home-greeting")).toContainText("Alex");
   await expect(page.locator(".hero-card h2")).toHaveText("El alfabeto que no da miedo");
 
   const initial = await readState(page);
   expect(initial.profile.onboarded).toBe(true);
-  expect(initial.profile.name).toBe("Francisco");
+  expect(initial.profile.name).toBe("Alex");
   expect(Object.keys(initial.progress.cards)).toHaveLength(12);
 
   await page.locator('.side-link[data-nav="path"]').click();
@@ -377,6 +379,8 @@ test("ajustes: cambia nombre y meta, y el reinicio pide confirmación", async ({
   await page.locator(".side-profile").click();
   const dialog = page.locator("dialog.modal");
   await expect(dialog).toBeVisible();
+  await expect(dialog.locator("#settings-name")).toHaveAttribute("autocomplete", "off");
+  await expect(dialog.locator("#settings-name")).toHaveAttribute("name", "nickname");
   await dialog.locator("#settings-name").fill("Fran");
   await dialog.locator(".settings-goal").first().click();
   await expect(dialog.locator('.settings-goal input[value="20"]')).toBeChecked();
@@ -402,7 +406,7 @@ test.describe("móvil", () => {
   test.use({ viewport: { width: 390, height: 844 } });
 
   test("onboarding, navegación inferior y páginas sin desbordamiento horizontal", async ({ page }) => {
-    await onboard(page, "Francisco");
+    await onboard(page, "Alex");
     await expect(page.locator(".mobile-header")).toBeVisible();
     await expect(page.locator(".mobile-nav")).toBeVisible();
     await expect(page.locator(".sidebar")).toBeHidden();

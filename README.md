@@ -10,6 +10,8 @@ App para aprender ruso desde cero, de español a ruso, con una ruta completa **A
 
 **Novedades de la v1.4.0:** **diccionario bilingüe español ↔ ruso** de las 1300 entradas del curso, con búsqueda, audio y mazo; páginas estáticas del diccionario, `robots.txt`, `sitemap.xml`, Open Graph, JSON-LD y portada rastreable sin JavaScript.
 
+**Novedades de la v1.4.1:** los campos de nombre dejan de pedir autocompletado personal (`autocomplete="off"`, `name="nickname"`) y pasan a presentarse como apodo opcional. El nombre nunca se envía a un servidor.
+
 ## Descargar para Windows
 
 - **Instalador recomendado:** [ezdavai-amd64-installer.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai-amd64-installer.exe) (14,30 MB). Para Windows 10/11 x64. Se instala por usuario en `%LOCALAPPDATA%\Programs\ezdavai`, crea accesos directos en Inicio y Escritorio, añade un desinstalador y muestra la licencia antes de instalar. La app se instala por usuario (sin administrador); si falta WebView2, el instalador lanza su bootstrapper oficial.
@@ -107,6 +109,13 @@ Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inic
 - **SEO**: `robots.txt`, `sitemap.xml`, canonical, Open Graph/Twitter con imagen 1200×630, JSON-LD y portada semántica visible antes de montar React. El detalle y lo que queda pendiente en Search Console están en [diccionario y SEO](docs/diccionario-y-seo.md).
 - **Accesibilidad**: contraste AA en textos y botones, foco visible en radios personalizados, landmarks únicos, nombres accesibles coherentes y regiones desplazables enfocables.
 
+## Privacidad del nombre y autocompletado
+
+- No hay backend, cuentas ni analítica: el nombre/apodo y el progreso viven solo en `localStorage` de cada navegador. La app no envía el nombre en peticiones, URL ni HTML.
+- Desde la v1.4.1 los campos de nombre usan `autocomplete="off"`, `name="nickname"` y se presentan como **apodo opcional**. Antes usaban `autocomplete="given-name"`, que invita al navegador a ofrecer el nombre guardado en su perfil de autocompletado.
+- Si el navegador sigue mostrando un nombre en una sugerencia, esa sugerencia procede de sus propios datos guardados (o de un perfil sincronizado de Chrome/Edge); no se ha recibido desde ezdavai. Se puede borrar en la configuración de autocompletado/formularios del navegador. En un equipo compartido conviene usar un perfil de navegador separado o un apodo.
+- Las capturas públicas, la imagen social y los datos de prueba usan el nombre genérico «Alex», no un nombre real.
+
 ## Contenido y criterio
 
 - **48 semanas / 12 fases**; **426 retos** en total (234 de A1 y 192 de A2; 8–11 por semana), no solo ítems de reconocimiento: también escucha, orden y emparejamiento. El tramo A2 añade tres retos léxicos con audio por semana y tres retos propios de gramática, orden o lectura.
@@ -150,7 +159,7 @@ Stack: Vite 8, React 19, TypeScript 7 estricto, Vitest 5, Playwright 1.66, axe-c
 - Diccionario: 1300 entradas en cada una de las dos direcciones; búsqueda sin tildes por ruso y español, iniciales de ambos alfabetos, audio ruso para cada entrada y alta en el mazo comprobados con Vitest y E2E. Páginas estáticas `/diccionario/` y `/diccionario/ruso-espanol/`: 1300 artículos en el HTML inicial, búsqueda local y canonical; `robots.txt` y sitemap de 3 URL comprobados con peticiones HTTP reales.
 - Curso A2: 24 semanas, 192 retos, 1300 palabras, fases 7–12, autoevaluación A2 y pruebas específicas de datos; las fuentes y las tres pasadas de investigación/análisis/verificación están en [docs/investigacion-a2.md](docs/investigacion-a2.md).
 - Audio ruso incluido: 1323 MP3 válidos para las 1300 entradas y los textos de escucha; comprobado en Edge headless que los botones de vocabulario y escucha solicitan y reproducen el MP3 incluido y que el service worker los precachea. La app ya no depende de voces rusas del sistema.
-- Escritorio Wails v1.4.0: `npm run desktop:installer` correcto; .exe de **21,52 MB** e instalador de **14,30 MB**; instalación silenciosa correcta, hash del .exe instalado igual al portable, arranque y UIAutomation sobre la ventana real (enlace «Diccionario» abierto, búsqueda «agua» → «вода́» comprobada y ajustes con v1.4).
+- Escritorio Wails v1.4.1: `npm run desktop:installer` correcto; .exe de **21,52 MB** e instalador de **14,30 MB**; instalación silenciosa correcta, hash del .exe instalado igual al portable, arranque y UIAutomation sobre la ventana real (ajustes con v1.4.1). El diccionario ya se había comprobado por UIAutomation en v1.4.0 y sigue cubierto por las pruebas E2E.
 - Instalador NSIS 3.13 (ámbito de usuario): instalación silenciosa comprobada, accesos directos en Inicio y Escritorio, entrada de desinstalación en el Registro y arranque correcto del .exe instalado.
 - Pasada adicional de diciembre de 2026:
 - recorrido automático real del tramo A1 (**24 semanas y 234 retos**) al 100 %, con 2820 XP, 163 tarjetas, logro A1 desbloqueado, 0 errores de página/consola; barrido de **12 anchos entre 320 y 1440 px** sin desbordamiento horizontal y con nombre de 35 caracteres; verificación de foco visible con teclado. El guion de la travesía completa es `scripts/verify-full-course.mjs` (necesita `npm run preview` en 4173).

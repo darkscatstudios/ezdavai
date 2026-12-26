@@ -35,14 +35,14 @@ test("PWA: manifest válido, service worker activo y app disponible sin red", as
   expect(sw.cacheHasMp3).toBe(true);
 
   await page.getByRole("button", { name: /Empezar/ }).click();
-  await page.locator("#onboarding-name").fill("Francisco");
+  await page.locator("#onboarding-name").fill("Alex");
   await page.getByRole("button", { name: /Crear mi ruta/ }).click();
   await expect(page.locator(".home-page")).toBeVisible();
 
   await context.setOffline(true);
   await page.reload({ waitUntil: "domcontentloaded" });
   await expect(page.locator(".home-page")).toBeVisible();
-  await expect(page.locator(".home-greeting")).toContainText("Francisco");
+  await expect(page.locator(".home-greeting")).toContainText("Alex");
   expect(await page.evaluate(() => navigator.serviceWorker.controller !== null)).toBe(true);
 
   const uncachedFetch = await page.evaluate(() =>

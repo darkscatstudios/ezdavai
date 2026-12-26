@@ -40,18 +40,20 @@ export function SettingsDialog({ open, onClose }: SettingsDialogProps) {
 
   return (
     <Modal open={open} onClose={onClose} title="Tu perfil y ajustes" eyebrow="A tu manera">
-      <form className="settings-form" onSubmit={handleSubmit}>
+      <form className="settings-form" onSubmit={handleSubmit} autoComplete="off">
         <label className="field-label" htmlFor="settings-name">
-          ¿Cómo te llamas? <span>Opcional</span>
+          ¿Cómo quieres que te llamemos? <span>Opcional · solo en este navegador</span>
         </label>
         <input
           id="settings-name"
+          name="nickname"
           type="text"
           className="text-input"
-          placeholder="Tu nombre"
+          placeholder="Un apodo (opcional)"
           value={name}
           maxLength={40}
-          autoComplete="given-name"
+          autoComplete="off"
+          spellCheck={false}
           onChange={(event) => setName(event.target.value)}
         />
 
@@ -127,7 +129,7 @@ export function SettingsDialog({ open, onClose }: SettingsDialogProps) {
           </>
         )}
       </div>
-          <p className="settings-foot">ezdavai · v1.4 · Darks Cat Studios · Tus datos se quedan en este navegador. No hay cuentas ni servidor.</p>
+          <p className="settings-foot">ezdavai · v1.4.1 · Darks Cat Studios · Tus datos se quedan en este navegador. No hay cuentas ni servidor.</p>
     </Modal>
   );
 }
