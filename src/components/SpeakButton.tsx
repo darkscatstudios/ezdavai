@@ -20,9 +20,9 @@ export function SpeakButton({ text, label = "Escuchar", size = "md", showLabel =
     };
   }, []);
 
-  function handleClick(event: React.MouseEvent<HTMLButtonElement>) {
+  async function handleClick(event: React.MouseEvent<HTMLButtonElement>) {
     event.stopPropagation();
-    const result = speakRussian(text);
+    const result = await speakRussian(text);
     if (timerRef.current !== null) window.clearTimeout(timerRef.current);
     if (result.spoken) {
       setState("playing");
@@ -40,14 +40,14 @@ export function SpeakButton({ text, label = "Escuchar", size = "md", showLabel =
         className={`speak-btn speak-${size}${state === "playing" ? " is-playing" : ""}${state === "no-voice" ? " is-muted" : ""}`}
         onClick={handleClick}
         aria-label={`${label}: ${text}`}
-        title={state === "no-voice" ? "Este navegador no tiene una voz rusa instalada" : `${label}: ${text}`}
+        title={state === "no-voice" ? "No hay audio en ruso disponible para este texto" : `${label}: ${text}`}
       >
         <Volume2 size={size === "lg" ? 32 : size === "sm" ? 15 : 21} strokeWidth={2.3} aria-hidden="true" />
-        {showLabel && <span>{state === "no-voice" ? "Sin voz rusa" : label}</span>}
+        {showLabel && <span>{state === "no-voice" ? "Sin audio" : label}</span>}
       </button>
       {state === "no-voice" && (
         <span className="speak-hint" role="status">
-          Sin voz rusa en este navegador
+          No se pudo reproducir el audio en ruso
         </span>
       )}
     </span>

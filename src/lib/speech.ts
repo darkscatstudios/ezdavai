@@ -1,7 +1,22 @@
-/** Pronunciación con la voz rusa del navegador (Web Speech API). */
+/** Pronunciación con audio ruso incluido y, como respaldo, con la voz del navegador. */
+
+import audioManifest from "../data/audio-manifest.json";
 
 export function stripStress(text: string): string {
   return text.normalize("NFD").replace(/\u0301/g, "").normalize("NFC");
+}
+
+export function normalizeSpeechText(text: string): string {
+  return stripStress(text).replace(/\s*\/\s*/g, ", ").replace(/\s+/g, " ").trim();
+}
+
+export function getBundledAudioUrl(text: string): string | null {
+  const file = (audioManifest as Record<string, string>)[normalizeSpeechText(text)];
+  return file ? new URL(file, document.baseURI).href : null;
+}
+
+export function hasBundledAudio(text: string): boolean {
+  return normalizeSpeechText(text) in audioManifest;
 }
 
 export function getRussianVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
@@ -33,19 +48,37 @@ export interface SpeakResult {
   usedRussianVoice: boolean;
 }
 
+let activeAudio: HTMLAudioElement | null = null;
+
 /**
- * Habla solo si el navegador ofrece una voz rusa. Si no, devuelve spoken:false
- * para que la interfaz muestre una alternativa en lugar de leer cirílico con
- * una voz española.
+ * Reproduce el MP3 incluido para el texto. Si no existe, usa una voz rusa del
+ * navegador. Nunca lee cirílico con una voz de otro idioma.
  */
-export function speakRussian(text: string, rate = 0.86): SpeakResult {
-  if (!hasSpeechSynthesis()) return { spoken: false, usedRussianVoice: false };
+export async function speakRussian(text: string, rate = 0.86): Promise<SpeakResult> {
   if (typeof text !== "string" || !text.trim()) return { spoken: false, usedRussianVoice: false };
+  stopSpeaking();
+
+  const bundledUrl = getBundledAudioUrl(text);
+  if (bundledUrl) {
+    const audio = new Audio(bundledUrl);
+    activeAudio = audio;
+    audio.playbackRate = rate;
+    audio.addEventListener("ended", () => {
+      if (activeAudio === audio) activeAudio = null;
+    }, { once: true });
+    try {
+      await audio.play();
+      return { spoken: true, usedRussianVoice: true };
+    } catch {
+      if (activeAudio === audio) activeAudio = null;
+    }
+  }
+
+  if (!hasSpeechSynthesis()) return { spoken: false, usedRussianVoice: false };
   const synth = window.speechSynthesis;
   const voice = getRussianVoice(synth.getVoices());
   if (!voice) return { spoken: false, usedRussianVoice: false };
   try {
-    synth.cancel();
     const utterance = new SpeechSynthesisUtterance(stripStress(text));
     utterance.lang = voice.lang || "ru-RU";
     utterance.voice = voice;
@@ -59,5 +92,10 @@ export function speakRussian(text: string, rate = 0.86): SpeakResult {
 }
 
 export function stopSpeaking() {
+  if (activeAudio) {
+    activeAudio.pause();
+    activeAudio.currentTime = 0;
+    activeAudio = null;
+  }
   if (hasSpeechSynthesis()) window.speechSynthesis.cancel();
 }

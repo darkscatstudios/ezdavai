@@ -226,7 +226,7 @@ export function GuidePage() {
             <ul className="guide-audit-list">
               <li><strong>No está mal; está incompleto.</strong> El manual trae {MANUAL_VOCAB.length} entradas; con la ampliación A1 ({EXPANSION_VOCAB.length} fichas extra) la app llega a {VOCAB.length} palabras y añade además las de cada lección.</li>
               <li><strong>Pocos ejercicios.</strong> El capítulo 8 tiene 29 ítems. Aquí tienes {totalExercises} retos para practicar de verdad.</li>
-              <li><strong>Sin audio.</strong> Las transcripciones del manual son ayudas; la app usa la voz rusa de tu navegador cuando está disponible y te ofrece la frase escrita si no.</li>
+              <li><strong>Sin audio.</strong> Las transcripciones del manual son ayudas; la app incluye audio ruso propio para las 780 palabras y los ejercicios de escucha, y te ofrece la frase escrita si no se puede reproducir.</li>
             </ul>
           </section>
 

@@ -18,17 +18,21 @@ test("PWA: manifest válido, service worker activo y app disponible sin red", as
         window.setTimeout(resolve, 4000);
       });
     }
+    const cacheKeys = await caches.keys();
+    const cachedUrls = cacheKeys.length > 0
+      ? (await (await caches.open(cacheKeys[0])).keys()).map((entry) => entry.url)
+      : [];
     return {
       active: Boolean(registration.active),
       controlling: Boolean(navigator.serviceWorker.controller),
-      cacheHasPdf: (await caches.keys()).length > 0
-        ? (await (await caches.open((await caches.keys())[0])).keys()).some((entry) => entry.url.includes(".pdf"))
-        : false,
+      cacheHasPdf: cachedUrls.some((url) => url.includes(".pdf")),
+      cacheHasMp3: cachedUrls.some((url) => url.includes("/audio/ru/") && url.includes(".mp3")),
     };
   });
   expect(sw.active).toBe(true);
   expect(sw.controlling).toBe(true);
   expect(sw.cacheHasPdf).toBe(true);
+  expect(sw.cacheHasMp3).toBe(true);
 
   await page.getByRole("button", { name: /Empezar/ }).click();
   await page.locator("#onboarding-name").fill("Francisco");

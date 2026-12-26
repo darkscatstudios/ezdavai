@@ -136,11 +136,10 @@ function LessonSession({ week, exercises, sessionSeed, onComplete, onExit }: Les
   const [matchHadError, setMatchHadError] = useState(false);
   const [wrongPair, setWrongPair] = useState<string | null>(null);
 
-  const voiceAvailable = useRussianVoiceAvailable();
-  const [fallbackOpen, setFallbackOpen] = useState(false);
-
   const current = exercises[index];
   const total = exercises.length;
+  const voiceAvailable = useRussianVoiceAvailable(current.type === "listen" ? current.speak : undefined);
+  const [fallbackOpen, setFallbackOpen] = useState(false);
   const isLast = index === total - 1;
   const isChoice = current.type === "choice" || current.type === "listen";
   const isOrder = current.type === "order";
@@ -499,7 +498,7 @@ function ListenStage({
           <SpeakButton text={exercise.speak} label="Escuchar frase" size="lg" />
         </div>
         <p className="listen-caption">
-          {voiceAvailable ? "Toca el altavoz para oír la frase en ruso." : "Este navegador no tiene voz rusa. Puedes leer la frase y seguir practicando."}
+          {voiceAvailable ? "Toca el altavoz para oír la frase en ruso." : "No hay audio en ruso disponible. Puedes leer la frase y seguir practicando."}
         </p>
         {!voiceAvailable && (
           <div className="listen-fallback is-open" lang="ru">

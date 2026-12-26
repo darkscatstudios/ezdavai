@@ -1,14 +1,14 @@
 import { useEffect, useState } from "react";
-import { getRussianVoices } from "./speech";
+import { getRussianVoices, hasBundledAudio } from "./speech";
 
-/** La lista de voces carga de forma asíncrona en Chrome/Edge. */
-export function useRussianVoiceAvailable(): boolean {
-  const [available, setAvailable] = useState(false);
+/** El audio incluido está disponible al instante; las voces del sistema cargan de forma asíncrona. */
+export function useRussianVoiceAvailable(text?: string): boolean {
+  const [available, setAvailable] = useState(() => hasBundledAudio(text ?? "") || getRussianVoices().length > 0);
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const update = () => setAvailable(getRussianVoices().length > 0);
+    const update = () => setAvailable(hasBundledAudio(text ?? "") || getRussianVoices().length > 0);
     update();
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
     const synth = window.speechSynthesis;
     synth.addEventListener?.("voiceschanged", update);
     const timer = window.setTimeout(update, 500);
@@ -18,7 +18,7 @@ export function useRussianVoiceAvailable(): boolean {
       window.clearTimeout(timer);
       window.clearTimeout(timer2);
     };
-  }, []);
+  }, [text]);
 
   return available;
 }
