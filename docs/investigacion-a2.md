@@ -83,3 +83,12 @@ Ver la sección «Verificación» del README para los resultados exactos de la �
 - El repaso de la semana 47 es de vocabulario y gramática; **no es un simulacro completo del TBU**. Un examen oficial incluye lectura, audición, escritura y producción oral que la app no administra.
 - La selección de 520 palabras A2 es propia. Incluye unas pocas unidades abstractas o institucionales de borde A2/B1 (por ejemplo `государство`, `общество`, `суд`, `налог`, `аренда`, `страховка`) que aparecen en textos informativos y formularios; se tratan como vocabulario de reconocimiento, no como léxico que deba producirse de memoria. El siguiente tramo debería revisar su calibración al B1.
 - La pronunciación se validó técnicamente (MP3 decodificables, manifiesto completo, reproducción en web y escritorio), no con una evaluación auditiva humana nativa.
+
+### Cierre comprobado de la pasada 3 (26-12-2026)
+
+- `npm test`: **51/51** pruebas en 5 archivos; incluye 520 entradas A2, 24 semanas A2, acentos, respuestas y cobertura de los 1323 audios.
+- `npm run test:all`: build de producción correcto y **14/14** E2E, incluidas una lección A2 completa (semana 25), una comprobación específica de audio A2 con respuesta `206` y estado `is-playing`, auditoría axe sin violaciones y PWA offline.
+- Comprobación de estados: con 24 semanas completas, el inicio muestra la semana 25 de 48 (fase 7); con 48, muestra «¡Llegaste a A2!», `48/48` y `100%`; sin errores de página.
+- Wails v1.3.0: ejecutable de 21.217.280 bytes e instalador de 14.727.717 bytes; instalación silenciosa con código 0; SHA-256 del ejecutable instalado idéntico al portable; ventana real inspeccionada con UIAutomation (botón de audio invocado y ajustes con «v1.3»).
+- Web pública https://darkscatstudios.github.io/ezdavai/: índice actualizado a `assets/index-DR8nh49E.js`, ruta de la semana 25 con 10 palabras y 3 notas, lección con audio A2 (respuesta `206` e `is-playing`), MP3 público de `жизнь` con respuesta 200.
+- Release https://github.com/darkscatstudios/ezdavai/releases/tag/v1.3.0: tres assets cargados y con tamaños correctos (`ezdavai.exe` 21.212.280 bytes; instalador 14.727.717 bytes; `SHA256SUMS.txt` 172 bytes).
