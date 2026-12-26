@@ -5,4 +5,5 @@ playwright-report/
 scripts/.auth-state.json
 *.log
 build/bin/
+build/windows/installer/tmp/
 wailsjs/

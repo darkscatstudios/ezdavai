@@ -6,6 +6,13 @@ App para aprender ruso desde cero, de español a ruso. Toma el dinamismo de las 
 
 **Repositorio:** https://github.com/darkscatstudios/ezdavai
 
+## Descargar para Windows
+
+- **Instalador recomendado:** [ezdavai-amd64-installer.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai-amd64-installer.exe). Para Windows 10/11 x64. Se instala por usuario en `%LOCALAPPDATA%\Programs\ezdavai`, crea accesos directos en Inicio y Escritorio, añade un desinstalador y muestra la licencia antes de instalar. La app se instala por usuario (sin administrador); si falta WebView2, el instalador lanza su bootstrapper oficial.
+- **Versión portable:** [ezdavai.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai.exe). Es el mismo ejecutable sin instalador. Cópialo a una carpeta local y ábrelo.
+
+Ni el ejecutable ni el instalador están firmados digitalmente: Windows puede mostrar un aviso de SmartScreen. Para ejecutarlo, elige «Más información» → «Ejecutar de todas formas».
+
 > La app es el gimnasio. Las playlists y el manual son tu clase y tu libro.
 
 ![Onboarding de ezdavai](screenshots/01-onboarding.png)
@@ -54,19 +61,21 @@ Abre **http://127.0.0.1:4173** en Edge, pulsa el icono de instalar de la barra d
 
 Implementada con **Wails v2.17.4** (Go + WebView2). No lleva Electron ni Chromium: el ejecutable pesa **12,17 MB** y usa la WebView2 Runtime 159 que ya tiene Windows.
 
-En el equipo de desarrollo quedó instalada y probada en:
+El instalador deja la app en:
 
 - Ejecutable: `%LOCALAPPDATA%\Programs\ezdavai\ezdavai.exe`
-- Acceso directo: menú Inicio → **ezdavai - Ruso desde cero**
+- Accesos directos: menú Inicio y Escritorio → **ezdavai · Ruso desde cero**
+- Desinstalador: `%LOCALAPPDATA%\Programs\ezdavai\uninstall.exe` y entrada en Aplicaciones instaladas.
 - El frontend es el mismo `dist/` de Vite, incrustado en el binario con `go:embed all:dist`.
 - `wails.json` apunta `frontend:dir` a esta misma carpeta para no duplicar proyecto; `wails build` ejecuta `npm run build` y compila.
 - `main.go`: ventana de 1280×900, tamaño mínimo 360×640, título «ezdavai · Ruso desde cero».
 - `app.go`: punto de inicio mínimo; toda la lógica sigue en TypeScript.
 - `npm run desktop:build`: `wails build -skipbindings -clean` + `scripts/install-desktop.mjs` (copia el .exe a LocalAppData y crea el acceso directo de Inicio).
+- `npm run desktop:installer`: `wails build -nsis -skipbindings -clean -installscope user`; requiere NSIS 3.13 (`makensis`) en el PATH y genera `build/bin/ezdavai-amd64-installer.exe`. El instalador está en español y muestra la licencia CC BY-NC-ND 4.0.
 
-Para compilarla en Windows: Go 1.23+, el CLI de Wails (`go install github.com/wailsapp/wails/v2/cmd/wails@latest`) y WebView2 Runtime. El binario no se versiona en este repositorio (`build/bin/` está ignorado); se genera con `npm run desktop:build`.
+Para compilarla en Windows: Go 1.23+, el CLI de Wails (`go install github.com/wailsapp/wails/v2/cmd/wails@latest`) y WebView2 Runtime. El binario no se versiona en este repositorio (`build/bin/` está ignorado); las compilaciones se publican como assets en GitHub Releases.
 
-**Nota de WebView2:** en el equipo de pruebas, abrir el .exe desde la carpeta del proyecto dentro de Documentos devolvía `8000ffff: Catastrophic failure`; el mismo binario copiado a `%LOCALAPPDATA%\Programs\ezdavai` arranca correctamente. Por eso el flujo instala allí el ejecutable y el de `build/bin` no debe lanzarse directamente. No se ha creado instalador NSIS ni firmado el ejecutable; en otro equipo Windows puede mostrar un aviso de SmartScreen.
+**Nota de WebView2:** en el equipo de pruebas, abrir el .exe desde la carpeta del proyecto dentro de Documentos devolvía `8000ffff: Catastrophic failure`; el mismo binario copiado a `%LOCALAPPDATA%\Programs\ezdavai` arranca correctamente. Por eso el flujo instala allí el ejecutable y el de `build/bin` no debe lanzarse directamente. Ni el ejecutable ni el instalador están firmados; en otro equipo Windows puede mostrar un aviso de SmartScreen.
 
 Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inicio`, reconoce el puente `window.chrome.webview`, usa **Microsoft Irina** en la palabra del día y en el ejercicio de escucha (eventos `start`/`end`, sin fallback), conserva el progreso al recargar y no muestra errores de página/consola. El registro del service worker se omite en `wails.localhost` porque WebView2 no lo admite; los assets ya van incrustados. La prueba detallada por CDP se hizo con un binario temporal de diagnóstico; el binario final no lleva ese gancho.
 
@@ -127,6 +136,7 @@ Stack: Vite 8, React 19, TypeScript 7 estricto, Vitest 5, Playwright 1.66, axe-c
 - Comprobación visual: capturas en `screenshots/` y revisión de las mismas.
 - El barajado de opciones usa semilla de sesión: la respuesta correcta no queda fija en la primera casilla.
 - Escritorio Wails: `npm run desktop:build` correcto; .exe de **12,17 MB**; arranque, voz rusa, persistencia y ausencia de errores de página comprobados sobre la app instalada (con un binario temporal con puerto CDP); el binario final se reinstaló sin ese gancho.
+- Instalador NSIS 3.13 (ámbito de usuario): instalación silenciosa comprobada, accesos directos en Inicio y Escritorio, entrada de desinstalación en el Registro y arranque correcto del .exe instalado.
 - Pasada adicional de diciembre de 2026:
   - recorrido automático real de las **24 semanas y 234 retos** al 100 %, con 2820 XP, 163 tarjetas, logro A1 desbloqueado, 0 errores de página/consola; barrido de **12 anchos entre 320 y 1440 px** sin desbordamiento horizontal y con nombre de 35 caracteres; verificación de fallback sin voz rusa y de foco visible con teclado. El guion de la travesía completa es `scripts/verify-full-course.mjs` (necesita `npm run preview` en 4173).
   - revisión independiente de las 24 semanas de ruso: 5 imprecisiones corregidas (acento de шокола́д, regla de plurales, una explicación de adjetivos en prepositivo, un ejercicio de aspecto ambiguo y una errata de pronunciación).

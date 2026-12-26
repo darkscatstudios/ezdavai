@@ -22,7 +22,7 @@ console.log(`App instalada en ${dest}`);
 try {
   const { APPDATA } = process.env;
   if (APPDATA) {
-    const shortcut = join(APPDATA, "Microsoft", "Windows", "Start Menu", "Programs", "ezdavai - Ruso desde cero.lnk");
+    const shortcut = join(APPDATA, "Microsoft", "Windows", "Start Menu", "Programs", "ezdavai · Ruso desde cero.lnk");
     const quote = (value) => `'${value.replace(/'/g, "''")}'`;
     const script = [
       "$shell = New-Object -ComObject WScript.Shell",
