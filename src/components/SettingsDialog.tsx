@@ -127,7 +127,7 @@ export function SettingsDialog({ open, onClose }: SettingsDialogProps) {
           </>
         )}
       </div>
-      <p className="settings-foot">ezdavai · v1.0 · Darks Cat Studios · Tus datos se quedan en este navegador. No hay cuentas ni servidor.</p>
+      <p className="settings-foot">ezdavai · v1.1 · Darks Cat Studios · Tus datos se quedan en este navegador. No hay cuentas ni servidor.</p>
     </Modal>
   );
 }

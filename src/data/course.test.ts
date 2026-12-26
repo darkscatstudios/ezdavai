@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { WEEKS, STARTER_WORDS } from "./course";
-import { VOCAB, VOCAB_BY_RU, getVocab } from "./vocab";
+import { EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB, VOCAB_BY_RU, getVocab } from "./vocab";
 
 const CYR = /[А-Яа-яЁё]/;
 const LATIN = /[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]/;
@@ -48,17 +48,36 @@ function collectRussianContent(): string[] {
   return out;
 }
 
-describe("vocabulario extraído del manual", () => {
+describe("vocabulario: manual y ampliación A1", () => {
   it("contiene 568 entradas con id único y ruso no vacío", () => {
-    expect(VOCAB).toHaveLength(568);
-    expect(new Set(VOCAB.map((entry) => entry.id)).size).toBe(568);
-    expect(new Set(VOCAB.map((entry) => entry.ru)).size).toBe(568);
-    for (const entry of VOCAB) {
+    expect(MANUAL_VOCAB).toHaveLength(568);
+    expect(new Set(MANUAL_VOCAB.map((entry) => entry.id)).size).toBe(568);
+    expect(new Set(MANUAL_VOCAB.map((entry) => entry.ru)).size).toBe(568);
+    for (const entry of MANUAL_VOCAB) {
       expect(entry.ru.trim()).toBe(entry.ru);
       expect(entry.ru.length).toBeGreaterThan(0);
       expect(entry.es.length).toBeGreaterThan(0);
       expect(entry.topic.length).toBeGreaterThan(0);
       expect(CYR.test(entry.ru)).toBe(true);
+    }
+  });
+
+  it("añade 212 fichas A1 en los 15 temas y suma 780 entradas únicas", () => {
+    expect(EXPANSION_VOCAB).toHaveLength(212);
+    expect(VOCAB).toHaveLength(780);
+    expect(new Set(VOCAB.map((entry) => entry.id)).size).toBe(780);
+    expect(new Set(VOCAB.map((entry) => entry.ru)).size).toBe(780);
+    expect(new Set(VOCAB.map((entry) => entry.topic)).size).toBe(15);
+    expect(EXPANSION_VOCAB[0].id).toBe("w0569");
+    expect(EXPANSION_VOCAB.at(-1)?.id).toBe("w0780");
+
+    const manualTopics = new Map(MANUAL_VOCAB.map((entry) => [entry.topic, entry.topicSlug]));
+    for (const entry of EXPANSION_VOCAB) {
+      expect(entry.ru.trim()).toBe(entry.ru);
+      expect(entry.es.length).toBeGreaterThan(0);
+      expect(CYR.test(entry.ru)).toBe(true);
+      expect(manualTopics.get(entry.topic)).toBe(entry.topicSlug);
+      expect(VOCAB_BY_RU.get(entry.ru)).toBe(entry);
     }
   });
 

@@ -15,7 +15,7 @@ import {
   Volume2,
 } from "lucide-react";
 import { WEEKS } from "../data/course";
-import { VOCAB } from "../data/vocab";
+import { EXPANSION_VOCAB, MANUAL_VOCAB, VOCAB } from "../data/vocab";
 
 const LINKS = {
   anna: "https://www.youtube.com/playlist?list=PLvH29JFqNW_wTslJZO8n1HXwnzXLSroBt",
@@ -69,7 +69,7 @@ const PRINCIPLES = [
   {
     id: "07",
     title: "Vocabulario frecuente en contexto",
-    body: "Mejor 600 palabras que uses que 5.000 que reconoces a duras penas. Las 568 entradas del manual son tu base.",
+    body: `Mejor 600 palabras que uses que 5.000 que reconoces a duras penas. Las ${MANUAL_VOCAB.length} del manual y las ${EXPANSION_VOCAB.length} de la ampliación A1 son tu base.`,
     source: "Mínimo léxico TORFL A1: 780 unidades",
   },
   {
@@ -224,7 +224,7 @@ export function GuidePage() {
               </div>
             </div>
             <ul className="guide-audit-list">
-              <li><strong>No está mal; está incompleto.</strong> 568 entradas frente a las 780 unidades del A1 oficial. La app te da las 568 y añade las palabras de cada lección.</li>
+              <li><strong>No está mal; está incompleto.</strong> El manual trae {MANUAL_VOCAB.length} entradas; con la ampliación A1 ({EXPANSION_VOCAB.length} fichas extra) la app llega a {VOCAB.length} palabras y añade además las de cada lección.</li>
               <li><strong>Pocos ejercicios.</strong> El capítulo 8 tiene 29 ítems. Aquí tienes {totalExercises} retos para practicar de verdad.</li>
               <li><strong>Sin audio.</strong> Las transcripciones del manual son ayudas; la app usa la voz rusa de tu navegador cuando está disponible y te ofrece la frase escrita si no.</li>
             </ul>

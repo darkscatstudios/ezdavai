@@ -35,7 +35,7 @@ Abrir **http://127.0.0.1:5173**. La primera vez pide nombre y meta diaria; no ha
 | `npm run dev` | Servidor de desarrollo en `127.0.0.1:5173` |
 | `npm run build` | TypeScript estricto + build de producción en `dist/` |
 | `npm run preview` | Sirve `dist/` en `127.0.0.1:4173` |
-| `npm test` | 47 pruebas unitarias con Vitest |
+| `npm test` | 48 pruebas unitarias con Vitest |
 | `npm run test:e2e` | Build + fixture + 13 pruebas E2E con Playwright (usa el Edge instalado) |
 | `npm run test:all` | Unitarias y después E2E |
 | `npm run desktop:build` | Compila Wails y reinstala el .exe en `%LOCALAPPDATA%\Programs\ezdavai` |
@@ -59,7 +59,7 @@ Abre **http://127.0.0.1:4173** en Edge, pulsa el icono de instalar de la barra d
 
 ## App de escritorio con Wails (Windows)
 
-Implementada con **Wails v2.17.4** (Go + WebView2). No lleva Electron ni Chromium: el ejecutable pesa **12,17 MB** y usa la WebView2 Runtime 159 que ya tiene Windows.
+Implementada con **Wails v2.17.4** (Go + WebView2). No lleva Electron ni Chromium: el ejecutable pesa **12,19 MB** y usa la WebView2 Runtime 159 que ya tiene Windows.
 
 El instalador deja la app en:
 
@@ -92,7 +92,7 @@ Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inic
   - emparejar ruso y español.
   - Feedback inmediato con explicación, sonido opcional, resumen con XP/precisión/mejor combo, repetición y salida con confirmación.
 - **Repaso espaciado (SRS)** con tarjetas ruso → español: «Otra vez», «Bien» y «Fácil» ajustan intervalo y facilidad. Cola diaria de hasta 12 tarjetas.
-- **Vocabulario**: las 568 entradas del manual, buscables en ruso o español sin escribir las tildes de acento, filtros por los 15 temas, audio y alta/baja en el mazo.
+- **Vocabulario**: **780 entradas** (568 del manual + 212 de ampliación A1), buscables en ruso o español sin escribir las tildes de acento, filtros por los 15 temas, audio y alta/baja en el mazo.
 - **Progreso**: nivel, gráfico de los últimos 7 días, 10 logros, bitácora de errores con explicaciones y autoevaluación A1 de 8 «puedo hacerlo».
 - **Guía**: método en tarjetas, 8 principios con fuente, semana ideal de 45 min al día, biblioteca de enlaces y PDF de la guía en la propia app.
 - **Ajustes**: nombre, meta diaria, sonido y borrado completo con confirmación.
@@ -102,15 +102,16 @@ Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inic
 ## Contenido y criterio
 
 - **24 semanas / 6 fases**; **234 retos** en total (8–11 por semana), no solo ítems de reconocimiento: también escucha, orden y emparejamiento.
-- **568 entradas léxicas** extraídas del manual `Ruso_desde_cero.pdf` con `scripts/extract_vocab.py` y repartidas entre las semanas. El acento tónico se conserva con U+0301; las búsquedas lo normalizan.
+- **568 entradas léxicas del manual** extraídas de `Ruso_desde_cero.pdf` con `scripts/extract_vocab.py` y repartidas entre las semanas. El acento tónico se conserva con U+0301; las búsquedas lo normalizan.
+- **212 entradas A1 nuevas** en `src/data/vocab-a1-expansion.json` (ids `w0569`–`w0780`), repartidas en los 15 temas existentes: números, comida, casa, ciudad, países, naturaleza, salud, ropa, estudios, adjetivos, verbos y conectores. No modifican las 234 lecciones ni los ids originales; entran en el buscador y en el mazo SRS.
 - Cada semana enlaza su bloque del manual, el refuerzo sugerido y, cuando procede, Clases con Anna. La guía de 24 semanas está incluida en `public/guia_ruso_24_semanas.pdf` y se abre desde la propia app.
-- **Lo que la app no arregla sola**: el manual tiene 568 entradas frente a las ~780 unidades del mínimo A1 de referencia y no trae audio. La app convierte esas 568 palabras en tarjetas SRS y añade práctica y feedback, pero sigue necesitando input real, producción y las playlists. El repaso y la pronunciación con voz rusa dependen de las voces instaladas en el navegador; si no hay, se muestra la frase escrita.
+- **Lo que la app no arregla sola**: el manual original tiene 568 entradas; con la ampliación A1 el vocabulario de la app llega a 780, la misma cifra que el mínimo de referencia TORFL A1. La ampliación es una selección propia de vocabulario frecuente, no una copia de la lista oficial. Sigue necesitando input real, producción y las playlists. El repaso y la pronunciación con voz rusa dependen de las voces instaladas en el navegador; si no hay, se muestra la frase escrita.
 
 ## Estructura
 
 ```
 src/
-  data/        curso de 24 semanas, tipos, vocabulario normalizado, fases, rúbrica
+  data/        curso de 24 semanas, tipos, vocabulario normalizado y ampliación A1, fases, rúbrica
   lib/         SRS, estadísticas, barajado determinista, router hash, voz, sonido, fechas
   state/       reducer tipado, persistencia en localStorage (clave histórica davai:ruso-desde-cero:v1)
   pages/       Onboarding, Hoy, Ruta, Semana, Lección, Repaso, Vocabulario, Progreso, Guía
@@ -131,11 +132,12 @@ Stack: Vite 8, React 19, TypeScript 7 estricto, Vitest 5, Playwright 1.66, axe-c
 ## Verificación
 
 - `npm run build`: TypeScript + Vite correctos.
-- `npm test`: **47/47** pruebas en 4 archivos (curso y vocabulario, SRS, reducer, barajado/respuestas).
+- `npm test`: **48/48** pruebas en 4 archivos (curso y vocabulario, SRS, reducer, barajado/respuestas).
 - `npm run test:e2e`: **13/13** pruebas en Edge: onboarding, ruta, semana 1 completa con 8 retos y 100 XP, fallo y bitácora, repaso SRS, búsqueda/alta en vocabulario, guía y PDF, ajustes/reinicio, móvil 390 px, nombre largo, recarga, cambio de lección por URL sin arrastrar estado, **auditoría axe-core sin violaciones en 14 estados** (onboarding, 7 páginas, ajustes, lección y repaso) y **PWA**: manifest, service worker activo, PDF precacheado y recarga sin red conservando el nombre.
 - Comprobación visual: capturas en `screenshots/` y revisión de las mismas.
 - El barajado de opciones usa semilla de sesión: la respuesta correcta no queda fija en la primera casilla.
-- Escritorio Wails: `npm run desktop:build` correcto; .exe de **12,17 MB**; arranque, voz rusa, persistencia y ausencia de errores de página comprobados sobre la app instalada (con un binario temporal con puerto CDP); el binario final se reinstaló sin ese gancho.
+- Ampliación de vocabulario: 780 entradas únicas (568 del manual + 212 A1) repartidas en los 15 temas; validados ids, temas, duplicados y acentos; búsquedas de palabras nuevas comprobadas en la interfaz web y la instalada.
+- Escritorio Wails: `npm run desktop:build` correcto; .exe de **12,19 MB**; arranque, voz rusa, persistencia y ausencia de errores de página comprobados sobre la app instalada (con un binario temporal con puerto CDP); el binario final se reinstaló sin ese gancho.
 - Instalador NSIS 3.13 (ámbito de usuario): instalación silenciosa comprobada, accesos directos en Inicio y Escritorio, entrada de desinstalación en el Registro y arranque correcto del .exe instalado.
 - Pasada adicional de diciembre de 2026:
   - recorrido automático real de las **24 semanas y 234 retos** al 100 %, con 2820 XP, 163 tarjetas, logro A1 desbloqueado, 0 errores de página/consola; barrido de **12 anchos entre 320 y 1440 px** sin desbordamiento horizontal y con nombre de 35 caracteres; verificación de fallback sin voz rusa y de foco visible con teclado. El guion de la travesía completa es `scripts/verify-full-course.mjs` (necesita `npm run preview` en 4173).

@@ -1,0 +1,1486 @@
+[
+  {
+    "ru": "до встре́чи",
+    "es": "hasta luego",
+    "topic": "Saludos y cortesía",
+    "id": "w0569",
+    "topicSlug": "saludos"
+  },
+  {
+    "ru": "добро́ пожа́ловать",
+    "es": "bienvenido/a",
+    "topic": "Saludos y cortesía",
+    "id": "w0570",
+    "topicSlug": "saludos"
+  },
+  {
+    "ru": "прия́тного аппети́та",
+    "es": "buen provecho",
+    "topic": "Saludos y cortesía",
+    "id": "w0571",
+    "topicSlug": "saludos"
+  },
+  {
+    "ru": "с днём рожде́ния",
+    "es": "feliz cumpleaños",
+    "topic": "Saludos y cortesía",
+    "id": "w0572",
+    "topicSlug": "saludos"
+  },
+  {
+    "ru": "уда́чи",
+    "es": "buena suerte",
+    "topic": "Saludos y cortesía",
+    "id": "w0573",
+    "topicSlug": "saludos"
+  },
+  {
+    "ru": "его́",
+    "es": "su (de él)",
+    "topic": "Pronombres y preguntas",
+    "id": "w0574",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "её",
+    "es": "su (de ella)",
+    "topic": "Pronombres y preguntas",
+    "id": "w0575",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "их",
+    "es": "su (de ellos)",
+    "topic": "Pronombres y preguntas",
+    "id": "w0576",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "э́то",
+    "es": "esto; es",
+    "topic": "Pronombres y preguntas",
+    "id": "w0577",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "тако́й",
+    "es": "tal, así",
+    "topic": "Pronombres y preguntas",
+    "id": "w0578",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "са́мый",
+    "es": "el más; mismo",
+    "topic": "Pronombres y preguntas",
+    "id": "w0579",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "себя́",
+    "es": "se, sí mismo",
+    "topic": "Pronombres y preguntas",
+    "id": "w0580",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "кото́рый",
+    "es": "que, cual; quién",
+    "topic": "Pronombres y preguntas",
+    "id": "w0581",
+    "topicSlug": "pronombres"
+  },
+  {
+    "ru": "де́ти",
+    "es": "niños, hijos",
+    "topic": "Familia y personas",
+    "id": "w0582",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "лю́ди",
+    "es": "gente, personas",
+    "topic": "Familia y personas",
+    "id": "w0583",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "друзья́",
+    "es": "amigos",
+    "topic": "Familia y personas",
+    "id": "w0584",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "сосе́дка",
+    "es": "vecina",
+    "topic": "Familia y personas",
+    "id": "w0585",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "го́стья",
+    "es": "invitada (mujer)",
+    "topic": "Familia y personas",
+    "id": "w0586",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "знако́мый",
+    "es": "conocido (persona)",
+    "topic": "Familia y personas",
+    "id": "w0587",
+    "topicSlug": "familia"
+  },
+  {
+    "ru": "бутербро́д",
+    "es": "sándwich",
+    "topic": "Comida y bebida",
+    "id": "w0588",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "колбаса́",
+    "es": "salchichón, embutido",
+    "topic": "Comida y bebida",
+    "id": "w0589",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "макаро́ны",
+    "es": "macarrones, pasta",
+    "topic": "Comida y bebida",
+    "id": "w0590",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "конфе́та",
+    "es": "caramelo",
+    "topic": "Comida y bebida",
+    "id": "w0591",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "пече́нье",
+    "es": "galleta",
+    "topic": "Comida y bebida",
+    "id": "w0592",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "морко́вь",
+    "es": "zanahoria (f)",
+    "topic": "Comida y bebida",
+    "id": "w0593",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "виногра́д",
+    "es": "uvas",
+    "topic": "Comida y bebida",
+    "id": "w0594",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "гру́ша",
+    "es": "pera",
+    "topic": "Comida y bebida",
+    "id": "w0595",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "буты́лка",
+    "es": "botella",
+    "topic": "Comida y bebida",
+    "id": "w0596",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "за́втракать",
+    "es": "desayunar",
+    "topic": "Comida y bebida",
+    "id": "w0597",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "обе́дать",
+    "es": "comer (al mediodía)",
+    "topic": "Comida y bebida",
+    "id": "w0598",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "у́жинать",
+    "es": "cenar",
+    "topic": "Comida y bebida",
+    "id": "w0599",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "сла́дкий",
+    "es": "dulce",
+    "topic": "Comida y bebida",
+    "id": "w0600",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "солёный",
+    "es": "salado",
+    "topic": "Comida y bebida",
+    "id": "w0601",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "голо́дный",
+    "es": "hambriento",
+    "topic": "Comida y bebida",
+    "id": "w0602",
+    "topicSlug": "comida"
+  },
+  {
+    "ru": "кре́сло",
+    "es": "sillón",
+    "topic": "Casa y objetos",
+    "id": "w0603",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "поду́шка",
+    "es": "almohada",
+    "topic": "Casa y objetos",
+    "id": "w0604",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "одея́ло",
+    "es": "manta",
+    "topic": "Casa y objetos",
+    "id": "w0605",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "эта́ж",
+    "es": "piso, planta",
+    "topic": "Casa y objetos",
+    "id": "w0606",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "лифт",
+    "es": "ascensor",
+    "topic": "Casa y objetos",
+    "id": "w0607",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "балко́н",
+    "es": "balcón",
+    "topic": "Casa y objetos",
+    "id": "w0608",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "кры́ша",
+    "es": "tejado",
+    "topic": "Casa y objetos",
+    "id": "w0609",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "ме́бель",
+    "es": "muebles (f)",
+    "topic": "Casa y objetos",
+    "id": "w0610",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "полоте́нце",
+    "es": "toalla",
+    "topic": "Casa y objetos",
+    "id": "w0611",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "мы́ло",
+    "es": "jabón",
+    "topic": "Casa y objetos",
+    "id": "w0612",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "душ",
+    "es": "ducha",
+    "topic": "Casa y objetos",
+    "id": "w0613",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "ра́ковина",
+    "es": "lavabo, fregadero",
+    "topic": "Casa y objetos",
+    "id": "w0614",
+    "topicSlug": "casa"
+  },
+  {
+    "ru": "пешко́м",
+    "es": "a pie",
+    "topic": "Ciudad y viajes",
+    "id": "w0615",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "туда́",
+    "es": "allá, para allá",
+    "topic": "Ciudad y viajes",
+    "id": "w0616",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "сюда́",
+    "es": "acá, para acá",
+    "topic": "Ciudad y viajes",
+    "id": "w0617",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "путеше́ствие",
+    "es": "viaje, viaje largo",
+    "topic": "Ciudad y viajes",
+    "id": "w0618",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "пое́здка",
+    "es": "viaje, excursión",
+    "topic": "Ciudad y viajes",
+    "id": "w0619",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "путеше́ствовать",
+    "es": "viajar",
+    "topic": "Ciudad y viajes",
+    "id": "w0620",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "тури́ст",
+    "es": "turista (hombre)",
+    "topic": "Ciudad y viajes",
+    "id": "w0621",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "тури́стка",
+    "es": "turista (mujer)",
+    "topic": "Ciudad y viajes",
+    "id": "w0622",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "светофо́р",
+    "es": "semáforo",
+    "topic": "Ciudad y viajes",
+    "id": "w0623",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "перекрёсток",
+    "es": "cruce",
+    "topic": "Ciudad y viajes",
+    "id": "w0624",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "тротуа́р",
+    "es": "acera",
+    "topic": "Ciudad y viajes",
+    "id": "w0625",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "зда́ние",
+    "es": "edificio",
+    "topic": "Ciudad y viajes",
+    "id": "w0626",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "ка́сса",
+    "es": "taquilla, caja",
+    "topic": "Ciudad y viajes",
+    "id": "w0627",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "платфо́рма",
+    "es": "andén, plataforma",
+    "topic": "Ciudad y viajes",
+    "id": "w0628",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "ваго́н",
+    "es": "vagón",
+    "topic": "Ciudad y viajes",
+    "id": "w0629",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "расписа́ние",
+    "es": "horario",
+    "topic": "Ciudad y viajes",
+    "id": "w0630",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "зоопа́рк",
+    "es": "zoo",
+    "topic": "Ciudad y viajes",
+    "id": "w0631",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "стадио́н",
+    "es": "estadio",
+    "topic": "Ciudad y viajes",
+    "id": "w0632",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "бассе́йн",
+    "es": "piscina",
+    "topic": "Ciudad y viajes",
+    "id": "w0633",
+    "topicSlug": "ciudad"
+  },
+  {
+    "ru": "А́нглия",
+    "es": "Inglaterra",
+    "topic": "Países e idiomas",
+    "id": "w0634",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Фра́нция",
+    "es": "Francia",
+    "topic": "Países e idiomas",
+    "id": "w0635",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Герма́ния",
+    "es": "Alemania",
+    "topic": "Países e idiomas",
+    "id": "w0636",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Ита́лия",
+    "es": "Italia",
+    "topic": "Países e idiomas",
+    "id": "w0637",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Кита́й",
+    "es": "China",
+    "topic": "Países e idiomas",
+    "id": "w0638",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Япо́ния",
+    "es": "Japón",
+    "topic": "Países e idiomas",
+    "id": "w0639",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Кана́да",
+    "es": "Canadá",
+    "topic": "Países e idiomas",
+    "id": "w0640",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "Брази́лия",
+    "es": "Brasil",
+    "topic": "Países e idiomas",
+    "id": "w0641",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "францу́зский",
+    "es": "francés (idioma)",
+    "topic": "Países e idiomas",
+    "id": "w0642",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "неме́цкий",
+    "es": "alemán (idioma)",
+    "topic": "Países e idiomas",
+    "id": "w0643",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "италья́нский",
+    "es": "italiano (idioma)",
+    "topic": "Países e idiomas",
+    "id": "w0644",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "кита́йский",
+    "es": "chino (idioma)",
+    "topic": "Países e idiomas",
+    "id": "w0645",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "япо́нский",
+    "es": "japonés (idioma)",
+    "topic": "Países e idiomas",
+    "id": "w0646",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "францу́з",
+    "es": "francés (hombre)",
+    "topic": "Países e idiomas",
+    "id": "w0647",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "францу́женка",
+    "es": "francesa",
+    "topic": "Países e idiomas",
+    "id": "w0648",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "не́мец",
+    "es": "alemán (hombre)",
+    "topic": "Países e idiomas",
+    "id": "w0649",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "не́мка",
+    "es": "alemana",
+    "topic": "Países e idiomas",
+    "id": "w0650",
+    "topicSlug": "países"
+  },
+  {
+    "ru": "ноль",
+    "es": "cero",
+    "topic": "Tiempo y calendario",
+    "id": "w0651",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "оди́н",
+    "es": "uno",
+    "topic": "Tiempo y calendario",
+    "id": "w0652",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "два",
+    "es": "dos",
+    "topic": "Tiempo y calendario",
+    "id": "w0653",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "три",
+    "es": "tres",
+    "topic": "Tiempo y calendario",
+    "id": "w0654",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "четы́ре",
+    "es": "cuatro",
+    "topic": "Tiempo y calendario",
+    "id": "w0655",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "пять",
+    "es": "cinco",
+    "topic": "Tiempo y calendario",
+    "id": "w0656",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "шесть",
+    "es": "seis",
+    "topic": "Tiempo y calendario",
+    "id": "w0657",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "семь",
+    "es": "siete",
+    "topic": "Tiempo y calendario",
+    "id": "w0658",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "во́семь",
+    "es": "ocho",
+    "topic": "Tiempo y calendario",
+    "id": "w0659",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "де́вять",
+    "es": "nueve",
+    "topic": "Tiempo y calendario",
+    "id": "w0660",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "де́сять",
+    "es": "diez",
+    "topic": "Tiempo y calendario",
+    "id": "w0661",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "оди́ннадцать",
+    "es": "once",
+    "topic": "Tiempo y calendario",
+    "id": "w0662",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "двена́дцать",
+    "es": "doce",
+    "topic": "Tiempo y calendario",
+    "id": "w0663",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "трина́дцать",
+    "es": "trece",
+    "topic": "Tiempo y calendario",
+    "id": "w0664",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "четы́рнадцать",
+    "es": "catorce",
+    "topic": "Tiempo y calendario",
+    "id": "w0665",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "пятна́дцать",
+    "es": "quince",
+    "topic": "Tiempo y calendario",
+    "id": "w0666",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "шестна́дцать",
+    "es": "dieciséis",
+    "topic": "Tiempo y calendario",
+    "id": "w0667",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "семна́дцать",
+    "es": "diecisiete",
+    "topic": "Tiempo y calendario",
+    "id": "w0668",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "восемна́дцать",
+    "es": "dieciocho",
+    "topic": "Tiempo y calendario",
+    "id": "w0669",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "девятна́дцать",
+    "es": "diecinueve",
+    "topic": "Tiempo y calendario",
+    "id": "w0670",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "два́дцать",
+    "es": "veinte",
+    "topic": "Tiempo y calendario",
+    "id": "w0671",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "три́дцать",
+    "es": "treinta",
+    "topic": "Tiempo y calendario",
+    "id": "w0672",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "со́рок",
+    "es": "cuarenta",
+    "topic": "Tiempo y calendario",
+    "id": "w0673",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "пятьдеся́т",
+    "es": "cincuenta",
+    "topic": "Tiempo y calendario",
+    "id": "w0674",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "шестьдеся́т",
+    "es": "sesenta",
+    "topic": "Tiempo y calendario",
+    "id": "w0675",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "се́мьдесят",
+    "es": "setenta",
+    "topic": "Tiempo y calendario",
+    "id": "w0676",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "во́семьдесят",
+    "es": "ochenta",
+    "topic": "Tiempo y calendario",
+    "id": "w0677",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "девяно́сто",
+    "es": "noventa",
+    "topic": "Tiempo y calendario",
+    "id": "w0678",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "сто",
+    "es": "cien",
+    "topic": "Tiempo y calendario",
+    "id": "w0679",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "ты́сяча",
+    "es": "mil",
+    "topic": "Tiempo y calendario",
+    "id": "w0680",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "у́тром",
+    "es": "por la mañana",
+    "topic": "Tiempo y calendario",
+    "id": "w0681",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "днём",
+    "es": "al mediodía, por la tarde",
+    "topic": "Tiempo y calendario",
+    "id": "w0682",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "ве́чером",
+    "es": "por la tarde-noche",
+    "topic": "Tiempo y calendario",
+    "id": "w0683",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "но́чью",
+    "es": "por la noche",
+    "topic": "Tiempo y calendario",
+    "id": "w0684",
+    "topicSlug": "tiempo"
+  },
+  {
+    "ru": "живо́тное",
+    "es": "animal",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0685",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "лиса́",
+    "es": "zorro, zorra",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0686",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "за́яц",
+    "es": "liebre",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0687",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "мышь",
+    "es": "ratón (f)",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0688",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "слон",
+    "es": "elefante",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0689",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "тигр",
+    "es": "tigre",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0690",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "лев",
+    "es": "león",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0691",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "обезья́на",
+    "es": "mono, mona",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0692",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "змея́",
+    "es": "serpiente",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0693",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "у́тка",
+    "es": "pato, pata",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0694",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "ба́бочка",
+    "es": "mariposa",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0695",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "бе́рег",
+    "es": "orilla, costa",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0696",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "пляж",
+    "es": "playa",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0697",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "ка́мень",
+    "es": "piedra",
+    "topic": "Naturaleza, clima y animales",
+    "id": "w0698",
+    "topicSlug": "naturaleza"
+  },
+  {
+    "ru": "го́рло",
+    "es": "garganta",
+    "topic": "Cuerpo y salud",
+    "id": "w0699",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "щека́",
+    "es": "mejilla",
+    "topic": "Cuerpo y salud",
+    "id": "w0700",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "губа́",
+    "es": "labio",
+    "topic": "Cuerpo y salud",
+    "id": "w0701",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "борода́",
+    "es": "barba",
+    "topic": "Cuerpo y salud",
+    "id": "w0702",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "усы́",
+    "es": "bigote",
+    "topic": "Cuerpo y salud",
+    "id": "w0703",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "коле́но",
+    "es": "rodilla",
+    "topic": "Cuerpo y salud",
+    "id": "w0704",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "температу́ра",
+    "es": "fiebre; temperatura",
+    "topic": "Cuerpo y salud",
+    "id": "w0705",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "табле́тка",
+    "es": "pastilla",
+    "topic": "Cuerpo y salud",
+    "id": "w0706",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "просту́да",
+    "es": "resfriado",
+    "topic": "Cuerpo y salud",
+    "id": "w0707",
+    "topicSlug": "cuerpo"
+  },
+  {
+    "ru": "костю́м",
+    "es": "traje",
+    "topic": "Ropa y colores",
+    "id": "w0708",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "сви́тер",
+    "es": "jersey",
+    "topic": "Ropa y colores",
+    "id": "w0709",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "га́лстук",
+    "es": "corbata",
+    "topic": "Ropa y colores",
+    "id": "w0710",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "ту́фли",
+    "es": "zapatos (de vestir)",
+    "topic": "Ropa y colores",
+    "id": "w0711",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "кроссо́вки",
+    "es": "zapatillas deportivas",
+    "topic": "Ropa y colores",
+    "id": "w0712",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "сапоги́",
+    "es": "botas altas",
+    "topic": "Ropa y colores",
+    "id": "w0713",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "карма́н",
+    "es": "bolsillo",
+    "topic": "Ropa y colores",
+    "id": "w0714",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "разме́р",
+    "es": "talla, tamaño",
+    "topic": "Ropa y colores",
+    "id": "w0715",
+    "topicSlug": "ropa"
+  },
+  {
+    "ru": "профе́ссия",
+    "es": "profesión",
+    "topic": "Trabajo y estudios",
+    "id": "w0716",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "дире́ктор",
+    "es": "director, directora",
+    "topic": "Trabajo y estudios",
+    "id": "w0717",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "медсестра́",
+    "es": "enfermera",
+    "topic": "Trabajo y estudios",
+    "id": "w0718",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "юри́ст",
+    "es": "abogado, abogada",
+    "topic": "Trabajo y estudios",
+    "id": "w0719",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "музыка́нт",
+    "es": "músico, música",
+    "topic": "Trabajo y estudios",
+    "id": "w0720",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "учи́ться",
+    "es": "estudiar, cursar",
+    "topic": "Trabajo y estudios",
+    "id": "w0721",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "занима́ться",
+    "es": "estudiar, dedicarse a",
+    "topic": "Trabajo y estudios",
+    "id": "w0722",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "дома́шнее зада́ние",
+    "es": "deberes, tarea de casa",
+    "topic": "Trabajo y estudios",
+    "id": "w0723",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "па́рта",
+    "es": "pupitre",
+    "topic": "Trabajo y estudios",
+    "id": "w0724",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "переме́на",
+    "es": "recreo (entre clases)",
+    "topic": "Trabajo y estudios",
+    "id": "w0725",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "зарпла́та",
+    "es": "salario, sueldo",
+    "topic": "Trabajo y estudios",
+    "id": "w0726",
+    "topicSlug": "trabajo"
+  },
+  {
+    "ru": "сле́дующий",
+    "es": "siguiente",
+    "topic": "Adjetivos esenciales",
+    "id": "w0727",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "после́дний",
+    "es": "último",
+    "topic": "Adjetivos esenciales",
+    "id": "w0728",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "гла́вный",
+    "es": "principal",
+    "topic": "Adjetivos esenciales",
+    "id": "w0729",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "просто́й",
+    "es": "sencillo, simple",
+    "topic": "Adjetivos esenciales",
+    "id": "w0730",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "сло́жный",
+    "es": "complicado, complejo",
+    "topic": "Adjetivos esenciales",
+    "id": "w0731",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "ра́зный",
+    "es": "diferente, distinto",
+    "topic": "Adjetivos esenciales",
+    "id": "w0732",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "одина́ковый",
+    "es": "igual, idéntico",
+    "topic": "Adjetivos esenciales",
+    "id": "w0733",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "похо́жий",
+    "es": "parecido",
+    "topic": "Adjetivos esenciales",
+    "id": "w0734",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "удо́бный",
+    "es": "cómodo",
+    "topic": "Adjetivos esenciales",
+    "id": "w0735",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "све́жий",
+    "es": "fresco",
+    "topic": "Adjetivos esenciales",
+    "id": "w0736",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "све́тлый",
+    "es": "claro, luminoso",
+    "topic": "Adjetivos esenciales",
+    "id": "w0737",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "тёмный",
+    "es": "oscuro",
+    "topic": "Adjetivos esenciales",
+    "id": "w0738",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "лу́чший",
+    "es": "mejor",
+    "topic": "Adjetivos esenciales",
+    "id": "w0739",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "настоя́щий",
+    "es": "verdadero, auténtico",
+    "topic": "Adjetivos esenciales",
+    "id": "w0740",
+    "topicSlug": "adjetivos"
+  },
+  {
+    "ru": "расска́зывать / рассказа́ть",
+    "es": "contar, narrar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0741",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "пока́зывать / показа́ть",
+    "es": "mostrar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0742",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "объясня́ть / объясни́ть",
+    "es": "explicar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0743",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "повторя́ть / повтори́ть",
+    "es": "repetir",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0744",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "переводи́ть / перевести́",
+    "es": "traducir",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0745",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "возвраща́ться / верну́ться",
+    "es": "volver, regresar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0746",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "просыпа́ться / просну́ться",
+    "es": "despertarse",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0747",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "одева́ться / оде́ться",
+    "es": "vestirse",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0748",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "умыва́ться / умы́ться",
+    "es": "lavarse (la cara)",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0749",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "убира́ть / убра́ть",
+    "es": "ordenar, recoger",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0750",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "мыть / вы́мыть",
+    "es": "lavar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0751",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "зака́зывать / заказа́ть",
+    "es": "pedir, encargar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0752",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "про́бовать / попро́бовать",
+    "es": "probar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0753",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "сто́ить",
+    "es": "costar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0754",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "ве́рить / пове́рить",
+    "es": "creer",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0755",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "реша́ть / реши́ть",
+    "es": "resolver, decidir",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0756",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "выбира́ть / вы́брать",
+    "es": "elegir, escoger",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0757",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "включа́ть / включи́ть",
+    "es": "encender, conectar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0758",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "выключа́ть / вы́ключить",
+    "es": "apagar, desconectar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0759",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "приглаша́ть / пригласи́ть",
+    "es": "invitar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0760",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "дари́ть / подари́ть",
+    "es": "regalar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0761",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "устава́ть / уста́ть",
+    "es": "cansarse",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0762",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "сади́ться / сесть",
+    "es": "sentarse",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0763",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "продолжа́ть / продо́лжить",
+    "es": "continuar",
+    "topic": "Verbos (imperfectivo / perfectivo)",
+    "id": "w0764",
+    "topicSlug": "verbos"
+  },
+  {
+    "ru": "тогда́",
+    "es": "entonces",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0765",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "тепе́рь",
+    "es": "ahora, actualmente",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0766",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "обы́чно",
+    "es": "normalmente, por lo general",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0767",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "сра́зу",
+    "es": "de inmediato",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0768",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "ско́ро",
+    "es": "pronto",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0769",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "давно́",
+    "es": "hace mucho tiempo",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0770",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "неда́вно",
+    "es": "recientemente",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0771",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "опя́ть",
+    "es": "otra vez",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0772",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "наконе́ц",
+    "es": "por fin",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0773",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "снача́ла",
+    "es": "primero, al principio",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0774",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "вдруг",
+    "es": "de repente",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0775",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "да́же",
+    "es": "incluso, hasta",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0776",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "че́рез",
+    "es": "a través de; dentro de",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0777",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "вокру́г",
+    "es": "alrededor",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0778",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "и́з-за",
+    "es": "por, a causa de; desde detrás de",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0779",
+    "topicSlug": "conectores"
+  },
+  {
+    "ru": "среди́",
+    "es": "entre, en medio de",
+    "topic": "Palabras de enlace y adverbios",
+    "id": "w0780",
+    "topicSlug": "conectores"
+  }
+]

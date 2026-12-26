@@ -53,7 +53,7 @@ No se ha implementado ninguna de estas tres cosas en esta pasada: el trabajo fue
 3. **Micro-lab de sonidos rusos**: pares mínimos sacados del propio curso (ы/и, ш/щ, ж/з, sonorización al final, o átona) y palabras con el acento marcado. El acento ya está en los datos.
 4. **Degradación cuidada**: si no hay micrófono o se deniega, seguir con «Escuchar modelo» y la explicación; nunca bloquear la lección de texto.
 
-Esto no da nota automática, pero sí una **interacción de pronunciación real**, aplicable a las 568 palabras, sin cuentas, sin costes recurrentes y sin enviar la voz a terceros.
+Esto no da nota automática, pero sí una **interacción de pronunciación real**, aplicable a las 780 palabras, sin cuentas, sin costes recurrentes y sin enviar la voz a terceros.
 
 ### Ruta gratuita comprobada: Piper local
 
