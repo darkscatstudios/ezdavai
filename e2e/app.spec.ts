@@ -324,6 +324,38 @@ test("vocabulario: la búsqueda ignora tildes y se puede añadir una palabra al 
   await expect(page.locator(".vocab-result-bar")).toContainText("1 palabra encontrada");
 });
 
+test("diccionario: 1300 entradas, búsqueda bidireccional, audio y mazo", async ({ page }) => {
+  const pageErrors: string[] = [];
+  page.on("pageerror", (error) => pageErrors.push(error.message));
+  await onboard(page);
+  await page.goto("/#/diccionario");
+  await expect(page.locator(".dictionary-page")).toBeVisible();
+  await expect(page.locator(".dictionary-page h1")).toHaveText("Diccionario español ↔ ruso");
+  await expect(page.locator(".dictionary-result-bar")).toContainText("1300 entradas encontradas");
+  await page.locator("#dictionary-search").fill("agua");
+  await expect(page.locator(".dictionary-result-bar")).toContainText("1 entrada encontrada para «agua»");
+  await expect(page.locator(".dictionary-entry")).toHaveCount(1);
+  await expect(page.locator(".dictionary-entry .dictionary-headword")).toHaveText("agua");
+  await expect(page.locator(".dictionary-entry .dictionary-translation")).toHaveText("вода́");
+
+  const audioResponse = page.waitForResponse((response) => response.url().includes("/audio/ru/") && response.status() === 206);
+  await page.locator(".dictionary-entry .speak-btn").click();
+  await audioResponse;
+  await expect(page.locator(".dictionary-entry .speak-btn")).toHaveClass(/is-playing/);
+  await page.locator(".dictionary-deck-btn").click();
+  await expect(page.locator(".dictionary-deck-btn")).toContainText("En tu mazo");
+  expect((await readState(page)).progress.cards["w0088"]).toBeDefined();
+
+  await page.getByRole("button", { name: /Русский → Español/ }).click();
+  await expect(page.locator(".dictionary-result-bar")).toContainText("1300 entradas encontradas");
+  await page.locator("#dictionary-search").fill("вода");
+  await expect(page.locator(".dictionary-result-bar")).toContainText("1 entrada encontrada para «вода»");
+  await expect(page.locator(".dictionary-entry .dictionary-headword")).toHaveText("вода́");
+  await expect(page.locator(".dictionary-entry .dictionary-translation")).toHaveText("agua");
+  await page.screenshot({ path: "screenshots/e2e-diccionario.png", fullPage: false });
+  expect(pageErrors).toEqual([]);
+});
+
 test("la guía incluye el PDF de 24 semanas y enlaces a los recursos", async ({ page, request }) => {
   await onboard(page);
   await page.locator('.side-link[data-nav="guide"]').click();
@@ -376,7 +408,7 @@ test.describe("móvil", () => {
     await expect(page.locator(".sidebar")).toBeHidden();
     await page.screenshot({ path: "screenshots/e2e-mobile-home.png", fullPage: true });
 
-    const routes = ["/", "/#/ruta", "/#/semana/1", "/#/repaso", "/#/vocabulario", "/#/progreso", "/#/guia"];
+    const routes = ["/", "/#/ruta", "/#/semana/1", "/#/repaso", "/#/vocabulario", "/#/diccionario", "/#/progreso", "/#/guia"];
     for (const route of routes) {
       await page.goto(route);
       await page.waitForTimeout(600);

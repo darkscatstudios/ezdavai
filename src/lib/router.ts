@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { WEEKS } from "../data/course";
 
-export type RoutePage = "home" | "path" | "week" | "lesson" | "review" | "vocab" | "progress" | "guide";
+export type RoutePage = "home" | "path" | "week" | "lesson" | "review" | "vocab" | "dictionary" | "progress" | "guide";
 
 export interface AppRoute {
   page: RoutePage;
@@ -15,6 +15,7 @@ export function parseRoute(hash: string): AppRoute {
   if (clean === "ruta") return { page: "path", hash };
   if (clean === "repaso") return { page: "review", hash };
   if (clean === "vocabulario") return { page: "vocab", hash };
+  if (clean === "diccionario") return { page: "dictionary", hash };
   if (clean === "progreso") return { page: "progress", hash };
   if (clean === "guia") return { page: "guide", hash };
   const parts = clean.split("/").filter(Boolean);
@@ -41,6 +42,8 @@ export function routeHash(route: AppRoute): string {
       return "#/repaso";
     case "vocab":
       return "#/vocabulario";
+    case "dictionary":
+      return "#/diccionario";
     case "progress":
       return "#/progreso";
     case "guide":

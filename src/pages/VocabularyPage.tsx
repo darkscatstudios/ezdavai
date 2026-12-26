@@ -1,7 +1,7 @@
 import { ArrowRight, Check, Plus, Search, X } from "lucide-react";
 import { useMemo, useState } from "react";
 import { SpeakButton } from "../components/SpeakButton";
-import { EXPANSION_VOCAB, MANUAL_VOCAB, TOPICS, VOCAB } from "../data/vocab";
+import { A2_VOCAB, EXPANSION_VOCAB, MANUAL_VOCAB, TOPICS, VOCAB } from "../data/vocab";
 import { useApp } from "../state/AppStateProvider";
 
 function normalize(text: string): string {
@@ -50,14 +50,15 @@ export function VocabularyPage() {
           <div className="eyebrow">Léxico</div>
           <h1>Vocabulario</h1>
           <p className="page-lead">
-            Las {VOCAB.length} palabras y expresiones: {MANUAL_VOCAB.length} del manual y {EXPANSION_VOCAB.length} de la
-            ampliación A1. Busca, escucha y añade a tu mazo solo lo que necesites.
+            Las {VOCAB.length} palabras y expresiones: {MANUAL_VOCAB.length} del manual, {EXPANSION_VOCAB.length} de la
+            ampliación A1 y {A2_VOCAB.length} de la ampliación A2. Busca, escucha y añade a tu mazo solo lo que necesites.
           </p>
         </div>
         <div className="vocab-head-note">
           <span className="mini-label">Tu mazo de repaso</span>
           <strong>{deckCount} palabras</strong>
           <a className="text-link" href="#/repaso">Ir al repaso <ArrowRight size={15} aria-hidden="true" /></a>
+          <a className="text-link" href="#/diccionario">Abrir diccionario ES ↔ RU <ArrowRight size={15} aria-hidden="true" /></a>
         </div>
       </header>
 

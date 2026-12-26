@@ -8,9 +8,11 @@ App para aprender ruso desde cero, de español a ruso, con una ruta completa **A
 
 **Novedades de la v1.3.0:** ruta completa **A1 + A2** (semanas 25–48), 520 palabras nuevas, 1323 audios rusos incluidos y autoevaluación A2.
 
+**Novedades de la v1.4.0:** **diccionario bilingüe español ↔ ruso** de las 1300 entradas del curso, con búsqueda, audio y mazo; páginas estáticas del diccionario, `robots.txt`, `sitemap.xml`, Open Graph, JSON-LD y portada rastreable sin JavaScript.
+
 ## Descargar para Windows
 
-- **Instalador recomendado:** [ezdavai-amd64-installer.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai-amd64-installer.exe) (14,05 MB). Para Windows 10/11 x64. Se instala por usuario en `%LOCALAPPDATA%\Programs\ezdavai`, crea accesos directos en Inicio y Escritorio, añade un desinstalador y muestra la licencia antes de instalar. La app se instala por usuario (sin administrador); si falta WebView2, el instalador lanza su bootstrapper oficial.
+- **Instalador recomendado:** [ezdavai-amd64-installer.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai-amd64-installer.exe) (14,30 MB). Para Windows 10/11 x64. Se instala por usuario en `%LOCALAPPDATA%\Programs\ezdavai`, crea accesos directos en Inicio y Escritorio, añade un desinstalador y muestra la licencia antes de instalar. La app se instala por usuario (sin administrador); si falta WebView2, el instalador lanza su bootstrapper oficial.
 - **Versión portable:** [ezdavai.exe](https://github.com/darkscatstudios/ezdavai/releases/latest/download/ezdavai.exe). Es el mismo ejecutable sin instalador. Cópialo a una carpeta local y ábrelo.
 
 Ni el ejecutable ni el instalador están firmados digitalmente: Windows puede mostrar un aviso de SmartScreen. Para ejecutarlo, elige «Más información» → «Ejecutar de todas formas».
@@ -18,6 +20,8 @@ Ni el ejecutable ni el instalador están firmados digitalmente: Windows puede mo
 > La app es el gimnasio. Las playlists y el manual son tu clase y tu libro.
 
 ![Onboarding de ezdavai](screenshots/01-onboarding.png)
+
+![Diccionario español ↔ ruso de ezdavai](screenshots/11-diccionario.png)
 
 ## Probarla en local
 
@@ -37,8 +41,8 @@ Abrir **http://127.0.0.1:5173**. La primera vez pide nombre y meta diaria; no ha
 | `npm run dev` | Servidor de desarrollo en `127.0.0.1:5173` |
 | `npm run build` | TypeScript estricto + build de producción en `dist/` |
 | `npm run preview` | Sirve `dist/` en `127.0.0.1:4173` |
-| `npm test` | 51 pruebas unitarias con Vitest |
-| `npm run test:e2e` | Build + fixture + 14 pruebas E2E con Playwright (usa el Edge instalado) |
+| `npm test` | 55 pruebas unitarias con Vitest |
+| `npm run test:e2e` | Build + fixture + 16 pruebas E2E con Playwright (usa el Edge instalado) |
 | `npm run test:all` | Unitarias y después E2E |
 | `npm run desktop:build` | Compila Wails y reinstala el .exe en `%LOCALAPPDATA%\Programs\ezdavai` |
 | `npm run desktop:install` | Copia el .exe ya compilado y actualiza el acceso directo de Inicio |
@@ -54,14 +58,14 @@ npm run preview
 
 Abre **http://127.0.0.1:4173** en Edge, pulsa el icono de instalar de la barra de direcciones (o menú → Aplicaciones → Instalar este sitio como aplicación). Se crea una entrada en el menú Inicio y una ventana propia sin barra del navegador.
 
-- El service worker precachea todos los recursos de la app, incluidos los **1323 MP3 de voz** (1347 entradas, unos 9,3 MB, con el PDF de la guía). Una vez cargada, funciona **sin red y con el servidor de preview detenido**; el progreso sigue en `localStorage` de ese navegador.
+- El service worker precachea todos los recursos de la app, incluidos los **1323 MP3 de voz** (1348 entradas, unos 9,4 MB, con el PDF de la guía y la imagen social). Una vez cargada, funciona **sin red y con el servidor de preview detenido**; el progreso sigue en `localStorage` de ese navegador. Las páginas estáticas del diccionario se generan después y están disponibles en línea; la app incluye su propio diccionario sin conexión en `#/diccionario`.
 - Para actualizarla cuando haya cambios: levanta de nuevo `npm run preview`, carga la app y deja que el service worker se actualice.
 - **El audio ruso va incluido en la app**: 1323 clips MP3 (7,6 MB) para las 1300 palabras y los textos de escucha. Se generaron con Piper y la voz `ru_RU-dmitri-medium` (CC0), así que no hace falta instalar voces rusas en Windows ni depender de las voces del navegador. Si algún texto futuro no tiene clip, se intenta usar una voz rusa del navegador y, si no hay, aparece la frase escrita.
 - **La PWA no es un .exe redistribuible**: depende de Edge (Chromium está presente en Windows 11). Para un ejecutable nativo está la versión Wails de abajo.
 
 ## App de escritorio con Wails (Windows)
 
-Implementada con **Wails v2.17.4** (Go + WebView2). No lleva Electron ni Chromium: el ejecutable pesa **20,23 MB** (incluye los 1323 audios) y usa la WebView2 Runtime 159 que ya tiene Windows.
+Implementada con **Wails v2.17.4** (Go + WebView2). No lleva Electron ni Chromium: el ejecutable pesa **21,52 MB** (incluye los 1323 audios y el diccionario) y usa la WebView2 Runtime 159 que ya tiene Windows.
 
 El instalador deja la app en:
 
@@ -95,10 +99,12 @@ Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inic
   - Feedback inmediato con explicación, sonido opcional, resumen con XP/precisión/mejor combo, repetición y salida con confirmación.
 - **Repaso espaciado (SRS)** con tarjetas ruso → español: «Otra vez», «Bien» y «Fácil» ajustan intervalo y facilidad. Cola diaria de hasta 12 tarjetas.
 - **Vocabulario**: **1300 entradas** (568 del manual + 212 de ampliación A1 + 520 de ampliación A2), buscables en ruso o español sin escribir las tildes de acento, filtros por los 20 temas, audio y alta/baja en el mazo.
+- **Diccionario bilingüe**: página propia `#/diccionario` con las 1300 entradas en **español → ruso** y **ruso → español**, búsqueda sin tildes, filtro por letra inicial, audio y alta/baja en el mazo. Es el diccionario completo del curso, no un diccionario integral de la lengua rusa. También hay páginas estáticas rastreables en `/diccionario/` y `/diccionario/ruso-espanol/`.
 - **Progreso**: nivel, gráfico de los últimos 7 días, 11 logros, bitácora de errores con explicaciones y autoevaluaciones A1 y A2 de 8 «puedo hacerlo» cada una.
 - **Guía**: método en tarjetas, 8 principios con fuente, semana ideal de 45 min al día, biblioteca de enlaces y PDF de la guía en la propia app.
 - **Ajustes**: nombre, meta diaria, sonido y borrado completo con confirmación.
-- **Móvil**: navegación inferior, cabecera compacta y tarjetas adaptadas a 390 px. Respeta `prefers-reduced-motion` y usa foco visible, roles ARIA y `aria-live` en el feedback.
+- **Móvil**: navegación inferior de seis secciones (etiquetas cortas a 320 px), cabecera compacta y tarjetas adaptadas. Respeta `prefers-reduced-motion` y usa foco visible, roles ARIA y `aria-live` en el feedback.
+- **SEO**: `robots.txt`, `sitemap.xml`, canonical, Open Graph/Twitter con imagen 1200×630, JSON-LD y portada semántica visible antes de montar React. El detalle y lo que queda pendiente en Search Console están en [diccionario y SEO](docs/diccionario-y-seo.md).
 - **Accesibilidad**: contraste AA en textos y botones, foco visible en radios personalizados, landmarks únicos, nombres accesibles coherentes y regiones desplazables enfocables.
 
 ## Contenido y criterio
@@ -115,15 +121,15 @@ Verificación realizada sobre la app Wails: carga `http://wails.localhost/#/inic
 ```
 src/
   data/        curso de 48 semanas (A1+A2), tipos, vocabulario normalizado y ampliaciones, fases, rúbrica
-  lib/         SRS, estadísticas, barajado determinista, router hash, voz, sonido, fechas
+  lib/         SRS, estadísticas, diccionario, barajado determinista, router hash, voz, sonido, fechas
   state/       reducer tipado, persistencia en localStorage (clave histórica davai:ruso-desde-cero:v1)
-  pages/       Onboarding, Hoy, Ruta, Semana, Lección, Repaso, Vocabulario, Progreso, Guía
+  pages/       Onboarding, Hoy, Ruta, Semana, Lección, Repaso, Vocabulario, Diccionario, Progreso, Guía
   components/  AppShell, Brand, ProgressRing, SpeakButton, Modal, Confetti, SettingsDialog
   styles.css   sistema visual propio (sin Tailwind en la app real)
-docs/         investigación de pronunciación e investigación/verificación del nivel A2
-e2e/          14 pruebas Playwright (incl. auditoría axe y PWA offline) + fixture del curso real
+docs/         pronunciación, investigación/verificación A2 y diccionario/SEO
+e2e/          16 pruebas Playwright (incl. auditoría axe, PWA offline y SEO) + fixture del curso real
 public/audio/ 1323 MP3 de voz rusa para vocabulario y ejercicios de escucha
-scripts/      extract_vocab.py, export-e2e-data.mjs, verify-full-course.mjs, install-desktop.mjs
+scripts/      extract_vocab.py, export-e2e-data.mjs, generate-dictionary-seo.mjs, verify-full-course.mjs, install-desktop.mjs
 main.go        entrada Wails, ventana y assets incrustados
 app.go         startup nativo mínimo de Wails
 wails.json    configuración del proyecto Wails
@@ -136,14 +142,15 @@ Stack: Vite 8, React 19, TypeScript 7 estricto, Vitest 5, Playwright 1.66, axe-c
 ## Verificación
 
 - `npm run build`: TypeScript + Vite correctos.
-- `npm test`: **51/51** pruebas en 5 archivos (curso/vocabulario, audio, SRS, reducer, barajado/respuestas).
-- `npm run test:e2e`: **14/14** pruebas en Edge: onboarding, ruta de 48 semanas, semana A2 25 completa con sus 8 retos, semana 1 completa con 8 retos y 100 XP, fallo y bitácora, repaso SRS, búsqueda/alta en vocabulario, guía y PDF, ajustes/reinicio, móvil 390 px, nombre largo, recarga, cambio de lección por URL sin arrastrar estado, **auditoría axe-core sin violaciones en 14 estados** (onboarding, 7 páginas, ajustes, lección y repaso) y **PWA**: manifest, service worker activo, PDF y MP3 precacheados y recarga sin red conservando el nombre.
+- `npm test`: **55/55** pruebas en 6 archivos (curso/vocabulario, audio, diccionario, SRS, reducer, barajado/respuestas).
+- `npm run test:e2e`: **16/16** pruebas en Edge: onboarding, ruta de 48 semanas, semana A2 25 completa con sus 8 retos, semana 1 completa con 8 retos y 100 XP, fallo y bitácora, repaso SRS, búsqueda/alta en vocabulario, diccionario bidireccional con audio y mazo, guía y PDF, ajustes/reinicio, móvil 390 px, nombre largo, recarga, cambio de lección por URL sin arrastrar estado, **auditoría axe-core sin violaciones en 15 estados** (onboarding, 7 páginas, ajustes, lección y repaso), **PWA** (manifest, service worker activo, PDF/MP3/og-image precacheados y recarga sin red) y **SEO** (robots, sitemap y las dos páginas estáticas de 1300 entradas con búsqueda).
 - Comprobación visual: capturas en `screenshots/` y revisión de las mismas.
 - El barajado de opciones usa semilla de sesión: la respuesta correcta no queda fija en la primera casilla.
 - Ampliación de vocabulario: 1300 entradas únicas (568 del manual + 212 A1 + 520 A2) repartidas en 20 temas; validados ids, temas, duplicados y acentos; búsquedas de palabras nuevas comprobadas en la interfaz web y la instalada.
+- Diccionario: 1300 entradas en cada una de las dos direcciones; búsqueda sin tildes por ruso y español, iniciales de ambos alfabetos, audio ruso para cada entrada y alta en el mazo comprobados con Vitest y E2E. Páginas estáticas `/diccionario/` y `/diccionario/ruso-espanol/`: 1300 artículos en el HTML inicial, búsqueda local y canonical; `robots.txt` y sitemap de 3 URL comprobados con peticiones HTTP reales.
 - Curso A2: 24 semanas, 192 retos, 1300 palabras, fases 7–12, autoevaluación A2 y pruebas específicas de datos; las fuentes y las tres pasadas de investigación/análisis/verificación están en [docs/investigacion-a2.md](docs/investigacion-a2.md).
 - Audio ruso incluido: 1323 MP3 válidos para las 1300 entradas y los textos de escucha; comprobado en Edge headless que los botones de vocabulario y escucha solicitan y reproducen el MP3 incluido y que el service worker los precachea. La app ya no depende de voces rusas del sistema.
-- Escritorio Wails v1.3.0: `npm run desktop:installer` correcto; .exe de **20,23 MB** e instalador de **14,05 MB**; instalación silenciosa correcta, hash del .exe instalado igual al portable, arranque y UIAutomation sobre la ventana real (botón de palabra del día con audio invocado sin error, ajustes muestran v1.3).
+- Escritorio Wails v1.4.0: `npm run desktop:installer` correcto; .exe de **21,52 MB** e instalador de **14,30 MB**; instalación silenciosa correcta, hash del .exe instalado igual al portable, arranque y UIAutomation sobre la ventana real (enlace «Diccionario» abierto, búsqueda «agua» → «вода́» comprobada y ajustes con v1.4).
 - Instalador NSIS 3.13 (ámbito de usuario): instalación silenciosa comprobada, accesos directos en Inicio y Escritorio, entrada de desinstalación en el Registro y arranque correcto del .exe instalado.
 - Pasada adicional de diciembre de 2026:
 - recorrido automático real del tramo A1 (**24 semanas y 234 retos**) al 100 %, con 2820 XP, 163 tarjetas, logro A1 desbloqueado, 0 errores de página/consola; barrido de **12 anchos entre 320 y 1440 px** sin desbordamiento horizontal y con nombre de 35 caracteres; verificación de foco visible con teclado. El guion de la travesía completa es `scripts/verify-full-course.mjs` (necesita `npm run preview` en 4173).

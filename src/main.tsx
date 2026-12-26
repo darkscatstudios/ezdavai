@@ -17,6 +17,8 @@ if (import.meta.env.PROD && "serviceWorker" in navigator) {
   }
 }
 
+document.getElementById("seo-landing")?.remove();
+
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <AppStateProvider>

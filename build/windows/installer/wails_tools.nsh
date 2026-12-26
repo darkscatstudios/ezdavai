@@ -14,7 +14,7 @@
     !define INFO_PRODUCTNAME "ezdavai · Ruso desde cero"
 !endif
 !ifndef INFO_PRODUCTVERSION
-    !define INFO_PRODUCTVERSION "1.3.0"
+    !define INFO_PRODUCTVERSION "1.4.0"
 !endif
 !ifndef INFO_COPYRIGHT
     !define INFO_COPYRIGHT "Copyright © 2026 Darks Cat Studios"

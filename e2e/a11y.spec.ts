@@ -49,6 +49,7 @@ test("accesibilidad: onboarding, páginas, ajustes, lección y repaso sin violac
     ["#/semana/1", ".week-page", "Semana 1"],
     ["#/repaso", ".review-page", "Repaso"],
     ["#/vocabulario", ".vocab-page", "Vocabulario"],
+    ["#/diccionario", ".dictionary-page", "Diccionario"],
     ["#/progreso", ".progress-page", "Progreso"],
     ["#/guia", ".guide-page", "Guía"],
   ];

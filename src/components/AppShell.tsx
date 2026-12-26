@@ -1,4 +1,5 @@
 import {
+  BookA,
   BookOpen,
   ChartNoAxesColumn,
   Compass,
@@ -18,12 +19,13 @@ import { Brand } from "./Brand";
 import { ProgressRing } from "./ProgressRing";
 
 const NAV = [
-  { key: "home", label: "Hoy", href: "#/inicio", icon: House },
-  { key: "path", label: "Ruta", href: "#/ruta", icon: Map },
-  { key: "review", label: "Repaso", href: "#/repaso", icon: RefreshCw },
-  { key: "vocab", label: "Vocabulario", href: "#/vocabulario", icon: BookOpen },
-  { key: "progress", label: "Progreso", href: "#/progreso", icon: ChartNoAxesColumn },
-  { key: "guide", label: "Guía", href: "#/guia", icon: Compass },
+  { key: "home", label: "Hoy", shortLabel: "Hoy", href: "#/inicio", icon: House },
+  { key: "path", label: "Ruta", shortLabel: "Ruta", href: "#/ruta", icon: Map },
+  { key: "review", label: "Repaso", shortLabel: "Repaso", href: "#/repaso", icon: RefreshCw },
+  { key: "vocab", label: "Vocabulario", shortLabel: "Vocab.", href: "#/vocabulario", icon: BookOpen },
+  { key: "dictionary", label: "Diccionario", shortLabel: "Diccion.", href: "#/diccionario", icon: BookA },
+  { key: "progress", label: "Progreso", shortLabel: "Progreso", href: "#/progreso", icon: ChartNoAxesColumn },
+  { key: "guide", label: "Guía", shortLabel: "Guía", href: "#/guia", icon: Compass },
 ] as const;
 
 function activeNavKey(route: AppRoute): string {
@@ -157,7 +159,7 @@ export function AppShell({ route, onOpenSettings, children }: ShellProps) {
       </main>
 
       <nav className="mobile-nav" aria-label="Navegación principal">
-        {NAV.slice(0, 5).map((item) => {
+        {NAV.slice(0, 6).map((item) => {
           const Icon = item.icon;
           const isActive = active === item.key;
           return (
@@ -166,13 +168,15 @@ export function AppShell({ route, onOpenSettings, children }: ShellProps) {
               href={item.href}
               className={`mobile-link${isActive ? " is-active" : ""}`}
               aria-current={isActive ? "page" : undefined}
+              aria-label={item.label}
               data-nav-mobile={item.key}
             >
               <span className="mobile-icon-wrap">
                 <Icon size={21} strokeWidth={2.2} aria-hidden="true" />
                 {item.key === "review" && due > 0 && <span className="mobile-dot" aria-hidden="true" />}
               </span>
-              <span>{item.label}</span>
+              <span className="mobile-label-full" aria-hidden="true">{item.label}</span>
+              <span className="mobile-label-short" aria-hidden="true">{item.shortLabel}</span>
             </a>
           );
         })}

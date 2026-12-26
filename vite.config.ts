@@ -12,7 +12,7 @@ export default defineConfig({
       manifest: {
         name: "ezdavai · Ruso desde cero",
         short_name: "ezdavai",
-        description: "Aprende ruso desde cero: 24 semanas, micro-lecciones y repaso espaciado.",
+        description: "Aprende ruso desde cero: 48 semanas A1 y A2, diccionario bilingüe, micro-lecciones y repaso espaciado.",
         lang: "es",
         start_url: "./",
         scope: "./",
@@ -20,6 +20,9 @@ export default defineConfig({
         background_color: "#f4eee2",
         theme_color: "#102b40",
         categories: ["education", "productivity"],
+        shortcuts: [
+          { name: "Diccionario español-ruso", short_name: "Diccionario", url: "./#/diccionario" },
+        ],
         icons: [
           { src: "icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
           { src: "icons/icon-512.png", sizes: "512x512", type: "image/png", purpose: "any" },

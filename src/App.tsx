@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { AppShell } from "./components/AppShell";
 import { SettingsDialog } from "./components/SettingsDialog";
+import { DictionaryPage } from "./pages/DictionaryPage";
 import { GuidePage } from "./pages/GuidePage";
 import { HomePage } from "./pages/HomePage";
 import { LessonPage } from "./pages/LessonPage";
@@ -25,6 +26,7 @@ export function App() {
       path: "La ruta",
       review: "Repaso",
       vocab: "Vocabulario",
+      dictionary: "Diccionario",
       progress: "Progreso",
       guide: "Cómo estudiar",
       week: route.page === "week" && route.weekId ? `Semana ${route.weekId}` : "Ruta",
@@ -56,6 +58,9 @@ export function App() {
       break;
     case "vocab":
       content = <VocabularyPage />;
+      break;
+    case "dictionary":
+      content = <DictionaryPage />;
       break;
     case "progress":
       content = <ProgressPage />;

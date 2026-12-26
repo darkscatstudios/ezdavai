@@ -1,0 +1,48 @@
+# Diccionario bilingüe y visibilidad en buscadores
+
+Fecha: 26 de diciembre de 2026 · versión 1.4.0.
+
+## Diccionario
+
+La página `#/diccionario` es una sección propia de la app. Usa como fuente única `src/data/vocab.json`, `src/data/vocab-a1-expansion.json` y `src/data/vocab-a2-expansion.json`: las mismas 1300 entradas del curso, sin añadir ni copiar contenido de terceros.
+
+- Dos direcciones: **Español → Ruso** y **Русский → Español**.
+- Búsqueda sin distinguir mayúsculas, tildes ni `ё`; busca por la palabra de entrada, la traducción o el tema.
+- Navegación por letra inicial, grupos alfabéticos y carga progresiva (80 entradas por tanda).
+- Cada entrada muestra la palabra de entrada, la traducción, el tema, botón de audio ruso y alta/baja en el mazo SRS.
+- La lógica compartida y comprobada está en `src/lib/dictionary.ts`, con pruebas en `src/lib/dictionary.test.ts`.
+- Se añadió a la navegación lateral y a la barra inferior móvil (seis secciones; a 320 px se usan etiquetas cortas para evitar solapamientos).
+
+**Alcance:** es el diccionario completo de las 1300 entradas del curso, no un diccionario integral de la lengua rusa. No se descargaron diccionarios externos; los términos y traducciones son los del material didáctico de ezdavai.
+
+## Páginas estáticas para buscadores
+
+El router de la app es de hash (`#/diccionario`). Los rastreadores no necesitan ejecutar la SPA para encontrar el diccionario porque `npm run build` ejecuta `scripts/generate-dictionary-seo.mjs` después de Vite y genera dos páginas HTML autocontenidas con todo el contenido:
+
+- `dist/diccionario/index.html` — Español → Ruso.
+- `dist/diccionario/ruso-espanol/index.html` — Русский → Español.
+
+Cada una incluye las 1300 entradas en el HTML inicial, búsqueda y filtro por letra con JavaScript progresivo, enlace directo a los MP3 y CTA a la app. Si no hay JavaScript, las entradas siguen siendo consultables.
+
+## SEO técnico
+
+- `index.html`: título y descripción actualizados (A1–A2 + diccionario), `robots` index/follow, canonical, Open Graph y Twitter Cards con imagen 1200×630 (`public/og-image.png`), JSON-LD de `WebSite`, `SoftwareApplication` y `DefinedTermSet`.
+- Tarjeta de enlace rica en las páginas estáticas con canonical propio y JSON-LD de `CollectionPage` + `BreadcrumbList`.
+- `public/robots.txt` permite el rastreo y apunta al sitemap.
+- `dist/sitemap.xml` se genera en cada build con la portada y las dos páginas de diccionario.
+- El `index.html` incluye una portada semántica visible si todavía no ha cargado el JavaScript; `src/main.tsx` la retira al montar la app para que no duplique contenido.
+- La PWA precachea la app y la imagen social; las páginas estáticas extra se generan después del build de Vite y no forman parte del precache de la app.
+- Se actualizó la descripción del `manifest.webmanifest` y se añadió un atajo de la PWA al diccionario.
+
+## Qué falta y qué no se puede garantizar
+
+Google decide qué rastrea, indexa y muestra; ningún cambio técnico garantiza una posición. Para pedir la indexación de la propiedad se necesita una cuenta de Google Search Console y verificar el dominio (por ejemplo con un registro DNS o el archivo HTML que proporciona Google). Esta entrega no tiene acceso a esa cuenta ni a ese código de verificación, así que **no se ha registrado la propiedad en Search Console**.
+
+Pasos recomendados tras publicar la versión 1.4.0:
+
+1. Abrir <https://search.google.com/search-console> y añadir la propiedad de prefijo de URL `https://darkscatstudios.github.io/ezdavai/`.
+2. Verificarla con una cuenta de Google propietaria del proyecto.
+3. En «Sitemaps», enviar `sitemap.xml` (la URL absoluta está en `robots.txt`).
+4. Usar «Inspección de URL» en la portada y en `/diccionario/` y solicitar la indexación.
+
+Mientras tanto, las páginas estáticas y el sitemap dejan el contenido listo para que cualquier rastreador que llegue al sitio lo pueda leer sin ejecutar React.
