@@ -2,7 +2,9 @@
 
 App para aprender ruso desde cero, de español a ruso, con una ruta completa **A1 + A2**. Toma el dinamismo de las apps de idiomas (micro-lecciones, feedback inmediato, racha, XP, confeti) pero con identidad propia de cuaderno de viaje: papel cálido, tinta azul, rojo constructivista, letras cirílicas y tipografía editorial. Está disponible como web/PWA instalable y como app de escritorio Windows con **Wails + WebView2**.
 
-**Demo online:** https://darkscatstudios.github.io/ezdavai/
+**App web completa:** https://darkscatstudios.github.io/ezdavai/
+
+La web es el proyecto completo, no una demo: incluye onboarding, ruta A1–A2, lecciones, repaso SRS, diccionario, progreso, audio y PWA, con los mismos datos que la versión de escritorio.
 
 **Repositorio:** https://github.com/darkscatstudios/ezdavai
 
