@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>давай · Lección</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: "Manrope", system-ui, sans-serif; background-image: radial-gradient(rgba(24,35,45,.05) 0.8px, transparent 0.8px); background-size: 15px 15px; }
+    .font-display { font-family: "Unbounded", system-ui, sans-serif; }
+  </style>
+</head>
+<body>
+  <div class="flex min-h-screen flex-col bg-transparent text-[#18232d] antialiased">
+    <!-- Cabecera de la sesión -->
+    <header class="mx-auto flex w-full max-w-[960px] items-center gap-[14px] px-[22px] pt-5">
+      <button type="button" aria-label="Salir de la lección" class="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] shadow-[0_2px_0_rgba(24,35,45,.08)]">
+        <iconify-icon icon="lucide:x" width="22" height="22"></iconify-icon>
+      </button>
+      <div class="h-[13px] flex-1 overflow-hidden rounded-full border border-[#18232d]/10 bg-[#ebe2d2]" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="8" aria-label="Progreso de la lección">
+        <span class="block h-full w-[12.5%] rounded-full bg-[#e3563e]"></span>
+      </div>
+      <span class="min-w-[50px] text-right text-[0.78rem] font-extrabold text-[#3c4b55]">1 / 8</span>
+      <span class="inline-flex min-w-[47px] items-center justify-center gap-[3px] rounded-full bg-[#ebe2d2] px-[7px] py-[5px] text-[0.72rem] font-extrabold text-[#6d756f]">
+        <iconify-icon icon="lucide:flame" width="16" height="16"></iconify-icon> —
+      </span>
+    </header>
+
+    <!-- Escenario del ejercicio -->
+    <main class="mx-auto flex w-full max-w-[800px] flex-1 items-center px-[22px] pb-[40px] pt-[30px]">
+      <div class="w-full">
+        <div class="mb-[22px] flex flex-wrap items-center gap-[9px] text-[0.82rem] font-extrabold uppercase tracking-[0.07em] text-[#3c4b55]">
+          <span class="font-display inline-grid h-[26px] min-w-[31px] place-items-center rounded-lg bg-[#102b40] px-[7px] text-[0.65rem] font-semibold text-[#f2c44f]">01</span>
+          <span>Elige la opción correcta</span>
+        </div>
+
+        <h1 class="mb-[25px] max-w-[26ch] text-[2.35rem] font-extrabold leading-[1.28] tracking-[-0.025em]">¿Qué letra rusa suena como una «s» con zumbido?</h1>
+
+        <div class="grid grid-cols-2 gap-[11px]" role="group" aria-label="Opciones">
+          <button type="button" class="flex min-h-[65px] items-center gap-[11px] rounded-[17px] border-[1.7px] border-[#d9cdb9] bg-[#fffdf8] px-[14px] py-3 text-left text-[0.96rem] font-bold shadow-[0_4px_0_rgba(24,35,45,.09)]">
+            <span class="grid h-[27px] w-[27px] shrink-0 place-items-center rounded-[9px] bg-[#f4eee2] text-[0.7rem] font-extrabold text-[#6d756f]">A</span>
+            <span class="flex-1">Ц</span>
+          </button>
+          <button type="button" class="flex min-h-[65px] items-center gap-[11px] rounded-[17px] border-[1.7px] border-[#d9cdb9] bg-[#fffdf8] px-[14px] py-3 text-left text-[0.96rem] font-bold shadow-[0_4px_0_rgba(24,35,45,.09)]">
+            <span class="grid h-[27px] w-[27px] shrink-0 place-items-center rounded-[9px] bg-[#f4eee2] text-[0.7rem] font-extrabold text-[#6d756f]">B</span>
+            <span class="flex-1">Ж</span>
+          </button>
+          <button type="button" class="flex min-h-[65px] items-center gap-[11px] rounded-[17px] border-[1.7px] border-[#d9cdb9] bg-[#fffdf8] px-[14px] py-3 text-left text-[0.96rem] font-bold shadow-[0_4px_0_rgba(24,35,45,.09)]">
+            <span class="grid h-[27px] w-[27px] shrink-0 place-items-center rounded-[9px] bg-[#f4eee2] text-[0.7rem] font-extrabold text-[#6d756f]">C</span>
+            <span class="flex-1">С</span>
+          </button>
+          <button type="button" aria-pressed="true" class="flex min-h-[65px] items-center gap-[11px] rounded-[17px] border-[1.7px] border-[#0f6b55] bg-[#dbefe6] px-[14px] py-3 text-left text-[0.96rem] font-bold text-[#0f6b55] shadow-[0_4px_0_rgba(15,107,85,.28)]">
+            <span class="grid h-[27px] w-[27px] shrink-0 place-items-center rounded-[9px] bg-[#1c8b70] text-[0.7rem] font-extrabold text-white">D</span>
+            <span class="flex-1">З</span>
+            <iconify-icon icon="lucide:check" width="19" height="19" stroke-width="2.8"></iconify-icon>
+          </button>
+        </div>
+
+        <p class="mt-8 text-center text-[0.83rem] font-semibold text-[#6d756f]">La З se pronuncia como la «s» de «mismo»: con las cuerdas vocales vibrando.</p>
+      </div>
+    </main>
+
+    <!-- Barra inferior: feedback -->
+    <footer class="border-t-[1.5px] border-[#1c8b70]/30 bg-[#eff8f1] px-[22px] py-[15px]">
+      <div class="mx-auto flex w-full max-w-[960px] flex-wrap items-center justify-between gap-[15px]">
+        <div class="min-w-0 flex-1">
+          <div class="font-display flex items-center gap-2 text-[1.35rem] font-semibold tracking-[-0.02em] text-[#0f6b55]">
+            <span class="grid h-[30px] w-[30px] shrink-0 place-items-center rounded-full bg-[#1c8b70] text-white"><iconify-icon icon="lucide:check" width="20" height="20"></iconify-icon></span>
+            ¡Lo tienes!
+          </div>
+          <p class="mt-[3px] text-[0.83rem] leading-[1.47] text-[#3c4b55]">З se pronuncia como la s sonora de «zumbido»; С es la s sorda de «sopa».</p>
+        </div>
+        <button type="button" class="inline-flex min-h-[52px] shrink-0 items-center gap-2 rounded-full bg-[#e3563e] px-[26px] py-[14px] text-[0.98rem] font-extrabold text-white shadow-[0_4px_0_#b43b2b]">
+          Continuar <iconify-icon icon="lucide:arrow-right" width="19" height="19"></iconify-icon>
+        </button>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

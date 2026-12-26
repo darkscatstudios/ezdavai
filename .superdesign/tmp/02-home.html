@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>давай · Hoy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: "Manrope", system-ui, sans-serif; background-image: radial-gradient(rgba(24,35,45,.055) 0.8px, transparent 0.8px); background-size: 15px 15px; }
+    .font-display { font-family: "Unbounded", system-ui, sans-serif; }
+    .eyebrow { font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="flex min-h-screen bg-[#f4eee2] text-[#18232d] antialiased">
+    <!-- Barra lateral -->
+    <aside class="relative flex w-[270px] shrink-0 flex-col overflow-hidden bg-[#102b40] px-[18px] pb-[18px] pt-7 text-white">
+      <div class="pointer-events-none absolute -right-[120px] -top-[90px] h-[230px] w-[230px] rounded-full border border-[#f2c44f]/20"></div>
+      <a id="brand-home" href="#inicio" class="relative z-10 mx-2 mb-6 inline-flex items-center gap-[10px] text-white no-underline">
+        <span class="grid h-[38px] w-[38px] -rotate-[5deg] place-items-center rounded-xl bg-[#f2c44f] text-[#102b40] shadow-[0_3px_0_rgba(0,0,0,.16)]"><iconify-icon icon="lucide:sparkles" width="17" height="17"></iconify-icon></span>
+        <span>
+          <span class="font-display block text-[1.42rem] font-semibold leading-none tracking-[-0.045em]">дава́й</span>
+          <small class="mt-[5px] block text-[0.6rem] font-extrabold uppercase tracking-[0.16em] opacity-60">ruso desde cero</small>
+        </span>
+      </a>
+
+      <nav class="relative z-10 flex flex-col gap-[5px]" aria-label="Navegación principal">
+        <a id="side-hoy" href="#inicio" class="flex items-center gap-3 rounded-[15px] bg-[#fffdf8] px-[14px] py-[11px] text-[0.9rem] font-bold text-[#18232d] no-underline shadow-[0_4px_0_rgba(0,0,0,.18)]"><iconify-icon icon="lucide:house" width="19" height="19" class="text-[#e3563e]"></iconify-icon> Hoy</a>
+        <a id="side-ruta" href="#ruta" class="flex items-center gap-3 rounded-[15px] px-[14px] py-[11px] text-[0.9rem] font-bold text-white/70 no-underline"><iconify-icon icon="lucide:map" width="19" height="19"></iconify-icon> Ruta</a>
+        <a id="side-repaso" href="#repaso" class="flex items-center gap-3 rounded-[15px] px-[14px] py-[11px] text-[0.9rem] font-bold text-white/70 no-underline"><iconify-icon icon="lucide:refresh-cw" width="19" height="19"></iconify-icon> Repaso <span class="ml-auto rounded-full bg-[#e3563e] px-2 py-[2px] text-[0.68rem] font-extrabold leading-[1.45]">12</span></a>
+        <a id="side-vocabulario" href="#vocabulario" class="flex items-center gap-3 rounded-[15px] px-[14px] py-[11px] text-[0.9rem] font-bold text-white/70 no-underline"><iconify-icon icon="lucide:book-open" width="19" height="19"></iconify-icon> Vocabulario</a>
+        <a id="side-progreso" href="#progreso" class="flex items-center gap-3 rounded-[15px] px-[14px] py-[11px] text-[0.9rem] font-bold text-white/70 no-underline"><iconify-icon icon="lucide:chart-no-axes-column" width="19" height="19"></iconify-icon> Progreso</a>
+        <a id="side-guia" href="#guia" class="flex items-center gap-3 rounded-[15px] px-[14px] py-[11px] text-[0.9rem] font-bold text-white/70 no-underline"><iconify-icon icon="lucide:compass" width="19" height="19"></iconify-icon> Guía</a>
+      </nav>
+
+      <div class="relative z-10 mt-auto pb-3 pt-8">
+        <div class="mb-3 flex items-center gap-3 rounded-[20px] border border-white/10 bg-white/[0.07] p-[14px]">
+          <span class="grid h-12 w-12 shrink-0 place-items-center rounded-full border-[5px] border-white/15"><iconify-icon icon="lucide:flame" width="19" height="19" class="text-[#f2c44f]"></iconify-icon></span>
+          <span class="flex flex-col">
+            <span class="text-[0.64rem] font-extrabold uppercase tracking-[0.13em] text-white/60">Meta de hoy</span>
+            <strong class="text-base font-extrabold">0 <span class="text-[0.78rem] font-medium text-white/55">/ 50 XP</span></strong>
+            <span class="text-[0.7rem] text-white/55">30 min · Constante</span>
+          </span>
+        </div>
+        <button type="button" class="flex w-full items-center gap-[10px] rounded-2xl px-3 py-[10px] text-left text-white">
+          <span class="font-display grid h-[38px] w-[38px] shrink-0 place-items-center rounded-full bg-[#e3563e] text-[0.86rem] font-semibold shadow-[0_2px_0_rgba(0,0,0,.2)]">F</span>
+          <span class="flex min-w-0 flex-1 flex-col"><strong class="truncate text-[0.84rem] font-extrabold">Francisco</strong><span class="truncate text-[0.66rem] text-white/55">Nivel 1 · Primer paso</span></span>
+          <iconify-icon icon="lucide:settings" width="17" height="17" class="text-white/55"></iconify-icon>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Contenido -->
+    <main class="min-w-0 flex-1 px-10 pb-[72px] pt-[34px]">
+      <div class="mx-auto w-full max-w-[1100px]">
+        <header class="mb-[23px] flex items-end justify-between gap-6">
+          <div>
+            <p class="eyebrow mb-[10px] text-[#b43b2b]">Viernes, 25 de diciembre</p>
+            <h1 class="font-display mb-[9px] text-[4.1rem] font-semibold leading-none tracking-[-0.03em]">Buenos días,<br>Francisco.</h1>
+            <p class="max-w-[56ch] text-[1rem] leading-[1.55] text-[#3c4b55]">Una lección corta, un repaso a tiempo y sigues avanzando. Дава́й.</p>
+          </div>
+          <div class="flex shrink-0 items-center gap-3 rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] p-[11px_15px_11px_11px] shadow-[0_4px_0_rgba(24,35,45,.1),0_20px_40px_-32px_rgba(24,35,45,.35)]">
+            <span class="font-display grid h-[70px] w-[70px] place-items-center rounded-full border-[7px] border-[#18232d]/10 text-[1.1rem] font-semibold">0</span>
+            <span class="flex flex-col gap-[1px]">
+              <span class="text-[0.67rem] font-extrabold uppercase tracking-[0.11em] text-[#6d756f]">Meta de hoy</span>
+              <strong class="text-[0.95rem] font-extrabold">0 <span class="text-[0.73rem] font-semibold text-[#6d756f]">/ 50 XP</span></strong>
+              <span class="text-[0.78rem] text-[#6d756f]">50 XP por delante</span>
+            </span>
+          </div>
+        </header>
+
+        <!-- Héroe: semana 1 -->
+        <section class="relative mb-6 grid min-h-[318px] grid-cols-[1.18fr_0.82fr] gap-[22px] overflow-hidden rounded-[30px] bg-[#102b40] px-10 py-[38px] text-white shadow-[0_7px_0_rgba(11,34,51,.3)]">
+          <div class="pointer-events-none absolute -top-[155px] right-[-12%] h-[420px] w-[420px] rounded-full border border-[#f2c44f]/40"></div>
+          <div class="relative z-10 flex flex-col items-start">
+            <div class="mb-[17px] flex flex-wrap items-center gap-[10px] text-[0.74rem] font-bold text-white/65">
+              <span class="rounded-full bg-[#f2c44f] px-[11px] py-[6px] text-[0.69rem] font-extrabold uppercase tracking-[0.045em] text-[#18232d]">Semana 1 de 24</span>
+              <span class="border-l border-white/20 pl-[10px]">Fase 1 · Cimientos</span>
+            </div>
+            <h2 class="font-display mb-[11px] max-w-[18ch] text-[2.7rem] font-semibold leading-[1.1] tracking-[-0.025em] text-white">El alfabeto que no da miedo</h2>
+            <p class="mb-[23px] max-w-[50ch] text-[0.98rem] leading-[1.53] text-white/75">Leer en voz alta palabras rusas sencillas y reconocer las letras que cambian de sonido.</p>
+            <div class="mt-auto flex flex-wrap items-center gap-[10px]">
+              <a id="hero-start-link" href="#leccion-1" class="inline-flex min-h-[52px] items-center gap-2 rounded-full bg-[#e3563e] px-[26px] py-[14px] text-[0.98rem] font-extrabold text-white no-underline shadow-[0_4px_0_#b43b2b]">Empezar lección <iconify-icon icon="lucide:arrow-right" width="19" height="19"></iconify-icon></a>
+              <a id="hero-topic-link" href="#semana-1" class="inline-flex min-h-[44px] items-center rounded-full border border-white/30 px-5 py-[11px] text-[0.9rem] font-extrabold text-white no-underline">Ver tema</a>
+            </div>
+            <div class="mt-[20px] flex flex-wrap gap-[15px] text-[0.73rem] font-semibold text-white/55">
+              <span class="inline-flex items-center gap-[5px]"><iconify-icon icon="lucide:clock" width="15" height="15"></iconify-icon> ≈ 10 min</span>
+              <span class="inline-flex items-center gap-[5px]"><iconify-icon icon="lucide:zap" width="15" height="15"></iconify-icon> hasta 100 XP</span>
+              <span class="inline-flex items-center gap-[5px]"><iconify-icon icon="lucide:list-checks" width="15" height="15"></iconify-icon> 8 retos</span>
+            </div>
+          </div>
+
+          <div class="relative z-10 min-h-[230px]" aria-hidden="true">
+            <div class="absolute left-[7%] top-[14px] flex h-[105px] w-[91px] -rotate-8 flex-col items-center justify-center rounded-[22px] bg-[#f2c44f] text-[#18232d] shadow-[0_6px_0_rgba(0,0,0,.19)]"><span class="font-display text-[2.85rem] font-semibold leading-none">А</span><small class="mt-[5px] text-[0.67rem] font-extrabold uppercase tracking-[0.08em] opacity-55">a</small></div>
+            <div class="absolute right-[5%] top-[5px] flex h-[105px] w-[91px] rotate-6 flex-col items-center justify-center rounded-[22px] bg-[#fff3d7] text-[#18232d] shadow-[0_6px_0_rgba(0,0,0,.19)]"><span class="font-display text-[2.85rem] font-semibold leading-none">Б</span><small class="mt-[5px] text-[0.67rem] font-extrabold uppercase tracking-[0.08em] opacity-55">b</small></div>
+            <div class="absolute bottom-[-6px] left-[31%] z-10 flex h-[105px] w-[91px] rotate-3 flex-col items-center justify-center rounded-[22px] bg-[#e3563e] text-white shadow-[0_6px_0_rgba(0,0,0,.19)]"><span class="font-display text-[2.85rem] font-semibold leading-none">Я</span><small class="mt-[5px] text-[0.67rem] font-extrabold uppercase tracking-[0.08em] opacity-55">ya</small></div>
+            <div class="absolute bottom-[2px] right-0 flex h-[86px] w-[78px] -rotate-4 flex-col items-center justify-center rounded-[22px] bg-[#72bfab] text-[#18232d] shadow-[0_6px_0_rgba(0,0,0,.19)]"><span class="font-display text-[2.25rem] font-semibold leading-none">Ё</span><small class="mt-[5px] text-[0.67rem] font-extrabold uppercase tracking-[0.08em] opacity-55">yo</small></div>
+            <span class="font-display absolute left-[5%] top-[44%] z-20 -rotate-10 rounded-lg border-[1.5px] border-[#f2c44f] bg-[#102b40] px-3 py-2 text-[0.77rem] font-semibold tracking-[0.06em] text-[#f2c44f]">УРОК 01</span>
+          </div>
+        </section>
+
+        <!-- Rutina y palabra del día -->
+        <div class="mb-5 grid grid-cols-[1.05fr_0.95fr] gap-5">
+          <section class="rounded-3xl border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] p-6 shadow-[0_4px_0_rgba(24,35,45,.1),0_20px_40px_-32px_rgba(24,35,45,.35)]">
+            <div class="mb-[13px] flex items-start justify-between gap-4">
+              <div><p class="eyebrow mb-1 text-[#3c4b55]">Rutina de hoy</p><h3 class="font-display text-[1.45rem] font-semibold">Tu sesión</h3></div>
+              <span class="rounded-full bg-[#ebe2d2] px-[11px] py-[6px] text-[0.73rem] font-extrabold text-[#3c4b55]">0 / 3</span>
+            </div>
+            <ul>
+              <li class="flex items-center gap-3 border-b border-dashed border-[#d9cdb9] py-[10px]">
+                <span class="grid h-[26px] w-[26px] shrink-0 place-items-center rounded-full border-[1.5px] border-[#b7a88f] bg-[#fffdf8]"><span class="h-[7px] w-[7px] rounded-full bg-[#ebe2d2]"></span></span>
+                <span class="flex min-w-0 flex-1 flex-col"><strong class="text-[0.87rem] font-extrabold">Lección de la semana</strong><small class="text-[0.73rem] leading-[1.35] text-[#6d756f]">Empieza por donde lo dejaste</small></span>
+                <a id="task-lesson-link" href="#leccion-1" aria-label="Ir a la lección" class="grid h-[33px] w-[33px] place-items-center rounded-full bg-[#f4eee2] text-[#3c4b55] no-underline"><iconify-icon icon="lucide:arrow-up-right" width="17" height="17"></iconify-icon></a>
+              </li>
+              <li class="flex items-center gap-3 border-b border-dashed border-[#d9cdb9] py-[10px]">
+                <span class="grid h-[26px] w-[26px] shrink-0 place-items-center rounded-full border-[1.5px] border-[#b7a88f] bg-[#fffdf8]"><span class="h-[7px] w-[7px] rounded-full bg-[#ebe2d2]"></span></span>
+                <span class="flex min-w-0 flex-1 flex-col"><strong class="text-[0.87rem] font-extrabold">Repaso de tarjetas</strong><small class="text-[0.73rem] leading-[1.35] text-[#6d756f]">Activa tu memoria</small></span>
+                <a id="task-review-link" href="#repaso" aria-label="Ir al repaso" class="grid h-[33px] w-[33px] place-items-center rounded-full bg-[#f4eee2] text-[#3c4b55] no-underline"><iconify-icon icon="lucide:arrow-up-right" width="17" height="17"></iconify-icon></a>
+              </li>
+              <li class="flex items-center gap-3 py-[10px]">
+                <span class="grid h-[26px] w-[26px] shrink-0 place-items-center rounded-full border-[1.5px] border-[#b7a88f] bg-[#fffdf8]"><span class="h-[7px] w-[7px] rounded-full bg-[#ebe2d2]"></span></span>
+                <span class="flex min-w-0 flex-1 flex-col"><strong class="text-[0.87rem] font-extrabold">Meta diaria: 50 XP</strong><small class="text-[0.73rem] leading-[1.35] text-[#6d756f]">0 XP hoy</small></span>
+              </li>
+            </ul>
+            <div class="mt-[14px] flex flex-wrap items-center justify-between gap-[10px] border-t border-dashed border-[#d9cdb9] pt-[14px]">
+              <span class="text-[0.79rem] leading-[1.45] text-[#6d756f]">Mínimo para no perder la racha: una actividad al día.</span>
+              <a id="panel-review-link" href="#repaso" class="inline-flex items-center gap-[6px] text-[0.83rem] font-extrabold text-[#b43b2b] no-underline">Repasar 12 tarjetas <iconify-icon icon="lucide:arrow-right" width="15" height="15"></iconify-icon></a>
+            </div>
+          </section>
+
+          <section class="flex flex-col rounded-3xl border-[1.5px] border-[#d9cdb9] bg-gradient-to-br from-[#fffdf8] to-[#fbf3df] p-6 shadow-[0_4px_0_rgba(24,35,45,.1),0_20px_40px_-32px_rgba(24,35,45,.35)]">
+            <div class="mb-[13px] flex items-start justify-between gap-4">
+              <div><p class="eyebrow mb-1 text-[#3c4b55]">Para llevar</p><h3 class="font-display text-[1.45rem] font-semibold">Palabra del día</h3></div>
+              <span class="inline-flex items-center gap-[6px] rounded-full bg-[#faeabd] px-[11px] py-[6px] text-[0.69rem] font-extrabold uppercase tracking-[0.045em] text-[#8d6717]"><iconify-icon icon="lucide:star" width="13" height="13"></iconify-icon> слово</span>
+            </div>
+            <div class="mt-1 flex items-center justify-between gap-3">
+              <span class="text-[2.7rem] font-extrabold leading-[1.15]">па́па</span>
+              <span class="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] shadow-[0_2px_0_rgba(24,35,45,.08)]"><iconify-icon icon="lucide:volume-2" width="21" height="21"></iconify-icon></span>
+            </div>
+            <p class="mt-[2px] text-[1.04rem] text-[#3c4b55]">papá</p>
+            <div class="mt-auto flex flex-wrap items-center justify-between gap-2 pt-4">
+              <span class="text-[0.72rem] text-[#6d756f]">Familia y personas</span>
+              <button type="button" class="rounded-full border border-[#d9cdb9] bg-[#fffdf8] px-3 py-[6px] text-[0.73rem] font-extrabold">Añadir a repaso</button>
+            </div>
+          </section>
+        </div>
+
+        <!-- Números -->
+        <section class="mb-5 grid grid-cols-4 gap-[14px]" aria-label="Tus números">
+          <div class="flex flex-col gap-[3px] rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] px-4 pb-[15px] pt-4 shadow-[0_4px_0_rgba(24,35,45,.1)]">
+            <span class="mb-[7px] grid h-[34px] w-[34px] place-items-center rounded-xl bg-[#f9e1da] text-[#b43b2b]"><iconify-icon icon="lucide:flame" width="20" height="20"></iconify-icon></span>
+            <div class="flex flex-wrap items-baseline gap-[6px]"><strong class="font-display text-[1.65rem] font-semibold leading-none">0</strong><span class="text-[0.74rem] font-bold text-[#6d756f]">días de racha</span></div>
+            <small class="mt-[2px] text-[0.72rem] leading-[1.35] text-[#6d756f]">Empieza con tu primera lección.</small>
+          </div>
+          <div class="flex flex-col gap-[3px] rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] px-4 pb-[15px] pt-4 shadow-[0_4px_0_rgba(24,35,45,.1)]">
+            <span class="mb-[7px] grid h-[34px] w-[34px] place-items-center rounded-xl bg-[#faeabd] text-[#8d6717]"><iconify-icon icon="lucide:zap" width="20" height="20"></iconify-icon></span>
+            <div class="flex flex-wrap items-baseline gap-[6px]"><strong class="font-display text-[1.65rem] font-semibold leading-none">0</strong><span class="text-[0.74rem] font-bold text-[#6d756f]">XP total</span></div>
+            <small class="mt-[2px] text-[0.72rem] leading-[1.35] text-[#6d756f]">Nivel 1 · Primer paso</small>
+          </div>
+          <div class="flex flex-col gap-[3px] rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] px-4 pb-[15px] pt-4 shadow-[0_4px_0_rgba(24,35,45,.1)]">
+            <span class="mb-[7px] grid h-[34px] w-[34px] place-items-center rounded-xl bg-[#dbefe6] text-[#0f6b55]"><iconify-icon icon="lucide:book-marked" width="20" height="20"></iconify-icon></span>
+            <div class="flex flex-wrap items-baseline gap-[6px]"><strong class="font-display text-[1.65rem] font-semibold leading-none">12</strong><span class="text-[0.74rem] font-bold text-[#6d756f]">palabras en tu mazo</span></div>
+            <small class="mt-[2px] text-[0.72rem] leading-[1.35] text-[#6d756f]">12 te esperan hoy</small>
+          </div>
+          <div class="flex flex-col gap-[3px] rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fffdf8] px-4 pb-[15px] pt-4 shadow-[0_4px_0_rgba(24,35,45,.1)]">
+            <span class="mb-[7px] grid h-[34px] w-[34px] place-items-center rounded-xl bg-[#e2eaf7] text-[#23477a]"><iconify-icon icon="lucide:sparkles" width="20" height="20"></iconify-icon></span>
+            <div class="flex flex-wrap items-baseline gap-[6px]"><strong class="font-display text-[1.65rem] font-semibold leading-none">0<span class="text-[0.9rem] font-medium text-[#6d756f]">/24</span></strong><span class="text-[0.74rem] font-bold text-[#6d756f]">lecciones hechas</span></div>
+            <small class="mt-[2px] text-[0.72rem] leading-[1.35] text-[#6d756f]">0% de la ruta</small>
+          </div>
+        </section>
+
+        <!-- Tira de método -->
+        <section class="flex items-center gap-[14px] rounded-[22px] border-[1.5px] border-[#d9cdb9] bg-[#fbf6eb] px-[18px] py-[15px]">
+          <span class="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-full bg-[#102b40] text-[#f2c44f]"><iconify-icon icon="lucide:compass" width="22" height="22"></iconify-icon></span>
+          <div class="flex min-w-0 flex-1 flex-col gap-[2px]">
+            <strong class="text-[0.86rem] font-extrabold">¿Sabes por qué funciona?</strong>
+            <span class="text-[0.79rem] leading-[1.4] text-[#6d756f]">Repaso espaciado, input comprensible y mini-sesiones. Mira el método en 2 minutos.</span>
+          </div>
+          <a id="guide-strip-link" href="#guia" class="inline-flex min-h-[36px] items-center whitespace-nowrap rounded-full bg-[#102b40] px-[15px] py-2 text-[0.8rem] font-extrabold text-white no-underline shadow-[0_4px_0_#0b2233]">Cómo estudiar</a>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

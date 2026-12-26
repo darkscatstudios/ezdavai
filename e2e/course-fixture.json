@@ -1,0 +1,5611 @@
+{
+  "weeks": [
+    {
+      "id": 1,
+      "title": "El alfabeto que no da miedo",
+      "vocab": [
+        "такси́",
+        "метро́",
+        "банк",
+        "кафе́",
+        "рестора́н",
+        "телефо́н",
+        "шокола́д",
+        "аэропо́рт"
+      ],
+      "exercises": [
+        {
+          "id": "w01-e1",
+          "type": "choice",
+          "correctText": "З",
+          "options": [
+            "З",
+            "С",
+            "Ц",
+            "Ж"
+          ]
+        },
+        {
+          "id": "w01-e2",
+          "type": "choice",
+          "correctText": "Restaurante",
+          "options": [
+            "Restaurante",
+            "Parque",
+            "Museo",
+            "Televisor"
+          ]
+        },
+        {
+          "id": "w01-e3",
+          "type": "choice",
+          "correctText": "Pan",
+          "options": [
+            "Pan",
+            "Agua",
+            "Leche",
+            "Té"
+          ]
+        },
+        {
+          "id": "w01-e4",
+          "type": "choice",
+          "correctText": "Н",
+          "options": [
+            "Н",
+            "И",
+            "Й",
+            "М"
+          ]
+        },
+        {
+          "id": "w01-e5",
+          "type": "listen",
+          "correctText": "Metro",
+          "options": [
+            "Metro",
+            "Museo",
+            "Café",
+            "Parque"
+          ]
+        },
+        {
+          "id": "w01-e6",
+          "type": "choice",
+          "correctText": "шокола́д",
+          "options": [
+            "шокола́д",
+            "чай",
+            "центр",
+            "я́блоко"
+          ]
+        },
+        {
+          "id": "w01-e7",
+          "type": "choice",
+          "correctText": "такси́",
+          "options": [
+            "такси́",
+            "телефо́н",
+            "рестора́н",
+            "шокола́д"
+          ]
+        },
+        {
+          "id": "w01-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "такси́",
+              "right": "taxi (n)"
+            },
+            {
+              "left": "метро́",
+              "right": "metro (n)"
+            },
+            {
+              "left": "банк",
+              "right": "banco"
+            },
+            {
+              "left": "кафе́",
+              "right": "cafetería (n)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Приве́т, ¿quién eres?",
+      "vocab": [
+        "приве́т",
+        "здра́вствуйте",
+        "спаси́бо",
+        "пожа́луйста",
+        "до свида́ния",
+        "ма́ма",
+        "па́па",
+        "сестра́"
+      ],
+      "exercises": [
+        {
+          "id": "w02-e1",
+          "type": "choice",
+          "correctText": "Приве́т",
+          "options": [
+            "Приве́т",
+            "Здра́вствуйте",
+            "До свида́ния",
+            "Спаси́бо"
+          ]
+        },
+        {
+          "id": "w02-e2",
+          "type": "choice",
+          "correctText": "Как тебя́ зову́т?",
+          "options": [
+            "Как тебя́ зову́т?",
+            "Как вас зову́т?",
+            "Где ты?",
+            "Кто э́то?"
+          ]
+        },
+        {
+          "id": "w02-e3",
+          "type": "choice",
+          "correctText": "зову́т",
+          "options": [
+            "зову́т",
+            "зову́",
+            "зовёт",
+            "звать"
+          ]
+        },
+        {
+          "id": "w02-e4",
+          "type": "choice",
+          "correctText": "Femenino (она́)",
+          "options": [
+            "Femenino (она́)",
+            "Masculino (он)",
+            "Neutro (оно́)",
+            "Depende del contexto"
+          ]
+        },
+        {
+          "id": "w02-e5",
+          "type": "choice",
+          "correctText": "Па́па",
+          "options": [
+            "Па́па",
+            "Ма́ма",
+            "Бра́т",
+            "Сестра́"
+          ]
+        },
+        {
+          "id": "w02-e6",
+          "type": "choice",
+          "correctText": "Я студе́нт.",
+          "options": [
+            "Я студе́нт.",
+            "Я студе́нтка.",
+            "Он студе́нт.",
+            "Я студе́нты."
+          ]
+        },
+        {
+          "id": "w02-e7",
+          "type": "choice",
+          "correctText": "Soy de España.",
+          "options": [
+            "Soy de España.",
+            "Vivo en España.",
+            "Hablo español.",
+            "Voy a España."
+          ]
+        },
+        {
+          "id": "w02-e8",
+          "type": "listen",
+          "correctText": "Hola / buenos días (formal)",
+          "options": [
+            "Hola / buenos días (formal)",
+            "Adiós",
+            "Gracias",
+            "Por favor"
+          ]
+        },
+        {
+          "id": "w02-e9",
+          "type": "order",
+          "answer": [
+            "Я",
+            "из",
+            "Испа́нии."
+          ],
+          "bank": [
+            "Испа́нии.",
+            "Я",
+            "из"
+          ]
+        },
+        {
+          "id": "w02-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "приве́т",
+              "right": "hola (informal)"
+            },
+            {
+              "left": "спаси́бо",
+              "right": "gracias"
+            },
+            {
+              "left": "пожа́луйста",
+              "right": "por favor; de nada"
+            },
+            {
+              "left": "до свида́ния",
+              "right": "adiós"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Presente: la máquina de conjugar",
+      "vocab": [
+        "чита́ть / прочита́ть",
+        "говори́ть / сказа́ть",
+        "рабо́тать",
+        "жить",
+        "врач",
+        "студе́нт",
+        "учи́тель",
+        "инжене́р"
+      ],
+      "exercises": [
+        {
+          "id": "w03-e1",
+          "type": "choice",
+          "correctText": "чита́ю",
+          "options": [
+            "чита́ю",
+            "чита́ешь",
+            "чита́ет",
+            "чита́ют"
+          ]
+        },
+        {
+          "id": "w03-e2",
+          "type": "choice",
+          "correctText": "говори́шь",
+          "options": [
+            "говори́шь",
+            "говорю́",
+            "говори́т",
+            "говоря́т"
+          ]
+        },
+        {
+          "id": "w03-e3",
+          "type": "choice",
+          "correctText": "живу́т",
+          "options": [
+            "живу́т",
+            "живёт",
+            "живёшь",
+            "живём"
+          ]
+        },
+        {
+          "id": "w03-e4",
+          "type": "choice",
+          "correctText": "Я студе́нтка.",
+          "options": [
+            "Я студе́нтка.",
+            "Я студе́нт.",
+            "Он студе́нтка.",
+            "Я студе́нты."
+          ]
+        },
+        {
+          "id": "w03-e5",
+          "type": "choice",
+          "correctText": "Él es médico.",
+          "options": [
+            "Él es médico.",
+            "Él trabaja de médico.",
+            "Ella es médica.",
+            "Ellos son médicos."
+          ]
+        },
+        {
+          "id": "w03-e6",
+          "type": "choice",
+          "correctText": "говори́те",
+          "options": [
+            "говори́те",
+            "говори́шь",
+            "говори́м",
+            "говорю́"
+          ]
+        },
+        {
+          "id": "w03-e7",
+          "type": "order",
+          "answer": [
+            "Я",
+            "говорю́",
+            "по-ру́сски."
+          ],
+          "bank": [
+            "по-ру́сски.",
+            "говорю́",
+            "Я"
+          ]
+        },
+        {
+          "id": "w03-e8",
+          "type": "listen",
+          "correctText": "Él trabaja en Moscú.",
+          "options": [
+            "Él trabaja en Moscú.",
+            "Él vive en España.",
+            "Yo trabajo en Moscú.",
+            "Ellos trabajan en Rusia."
+          ]
+        },
+        {
+          "id": "w03-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "врач",
+              "right": "médico"
+            },
+            {
+              "left": "студе́нт",
+              "right": "estudiante"
+            },
+            {
+              "left": "учи́тель",
+              "right": "profesor (m)"
+            },
+            {
+              "left": "инжене́р",
+              "right": "ingeniero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Plurales, pronombres y adverbios",
+      "vocab": [
+        "стол",
+        "стул",
+        "кни́га",
+        "окно́",
+        "хорошо́",
+        "пло́хо",
+        "норма́льно",
+        "знать"
+      ],
+      "exercises": [
+        {
+          "id": "w04-e1",
+          "type": "choice",
+          "correctText": "столы́",
+          "options": [
+            "столы́",
+            "стола́",
+            "столе́",
+            "сто́лы"
+          ]
+        },
+        {
+          "id": "w04-e2",
+          "type": "choice",
+          "correctText": "кни́ги",
+          "options": [
+            "кни́ги",
+            "кни́гы",
+            "кни́гой",
+            "кни́гу"
+          ]
+        },
+        {
+          "id": "w04-e3",
+          "type": "choice",
+          "correctText": "о́кна",
+          "options": [
+            "о́кна",
+            "окно́",
+            "окна́",
+            "о́кны"
+          ]
+        },
+        {
+          "id": "w04-e4",
+          "type": "choice",
+          "correctText": "Te veo.",
+          "options": [
+            "Te veo.",
+            "Te hablo.",
+            "Me ves.",
+            "Lo veo."
+          ]
+        },
+        {
+          "id": "w04-e5",
+          "type": "choice",
+          "correctText": "её",
+          "options": [
+            "её",
+            "она́",
+            "ей",
+            "его́"
+          ]
+        },
+        {
+          "id": "w04-e6",
+          "type": "choice",
+          "correctText": "их",
+          "options": [
+            "их",
+            "его́",
+            "её",
+            "нам"
+          ]
+        },
+        {
+          "id": "w04-e7",
+          "type": "choice",
+          "correctText": "пло́хо",
+          "options": [
+            "пло́хо",
+            "хорошо́",
+            "норма́льно",
+            "вку́сно"
+          ]
+        },
+        {
+          "id": "w04-e8",
+          "type": "order",
+          "answer": [
+            "Мы",
+            "живём",
+            "хорошо́."
+          ],
+          "bank": [
+            "хорошо́.",
+            "живём",
+            "Мы"
+          ]
+        },
+        {
+          "id": "w04-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "стол",
+              "right": "mesa"
+            },
+            {
+              "left": "стул",
+              "right": "silla"
+            },
+            {
+              "left": "кни́га",
+              "right": "libro"
+            },
+            {
+              "left": "окно́",
+              "right": "ventana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Dónde vives: prepositivo y «у меня́ есть»",
+      "vocab": [
+        "го́род",
+        "у́лица",
+        "шко́ла",
+        "магази́н",
+        "кварти́ра",
+        "дверь",
+        "вопро́с",
+        "по́чта"
+      ],
+      "exercises": [
+        {
+          "id": "w05-e1",
+          "type": "choice",
+          "correctText": "в",
+          "options": [
+            "в",
+            "на",
+            "о",
+            "из"
+          ]
+        },
+        {
+          "id": "w05-e2",
+          "type": "choice",
+          "correctText": "на",
+          "options": [
+            "на",
+            "в",
+            "о",
+            "у"
+          ]
+        },
+        {
+          "id": "w05-e3",
+          "type": "choice",
+          "correctText": "Москве́",
+          "options": [
+            "Москве́",
+            "Москва́",
+            "Москву́",
+            "Москвы́"
+          ]
+        },
+        {
+          "id": "w05-e4",
+          "type": "choice",
+          "correctText": "У тебя́ есть вопро́с.",
+          "options": [
+            "У тебя́ есть вопро́с.",
+            "У тебя́ есть вопро́са.",
+            "Ты есть вопро́с.",
+            "У тебя́ нет вопро́са."
+          ]
+        },
+        {
+          "id": "w05-e5",
+          "type": "choice",
+          "correctText": "Él tiene un perro.",
+          "options": [
+            "Él tiene un perro.",
+            "Él es un perro.",
+            "El perro está aquí.",
+            "Ella tiene un perro."
+          ]
+        },
+        {
+          "id": "w05-e6",
+          "type": "order",
+          "answer": [
+            "Я",
+            "живу́",
+            "в",
+            "Каза́ни."
+          ],
+          "bank": [
+            "Каза́ни.",
+            "в",
+            "Я",
+            "живу́"
+          ]
+        },
+        {
+          "id": "w05-e7",
+          "type": "choice",
+          "correctText": "En la escuela",
+          "options": [
+            "En la escuela",
+            "A la escuela",
+            "De la escuela",
+            "Sobre la escuela"
+          ]
+        },
+        {
+          "id": "w05-e8",
+          "type": "choice",
+          "correctText": "У меня́ есть кот.",
+          "options": [
+            "У меня́ есть кот.",
+            "У меня́ есть кота́.",
+            "Я есть кот.",
+            "Меня́ есть кот."
+          ]
+        },
+        {
+          "id": "w05-e9",
+          "type": "listen",
+          "correctText": "Vivo en Moscú.",
+          "options": [
+            "Vivo en Moscú.",
+            "Vivo en España.",
+            "Trabajo en Moscú.",
+            "Voy a Moscú."
+          ]
+        },
+        {
+          "id": "w05-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "го́род",
+              "right": "ciudad"
+            },
+            {
+              "left": "у́лица",
+              "right": "calle"
+            },
+            {
+              "left": "шко́ла",
+              "right": "escuela"
+            },
+            {
+              "left": "магази́н",
+              "right": "tienda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Ayer: el pasado",
+      "vocab": [
+        "сего́дня",
+        "вчера́",
+        "за́втра",
+        "сейча́с",
+        "у́тро",
+        "ве́чер",
+        "спать",
+        "быть"
+      ],
+      "exercises": [
+        {
+          "id": "w06-e1",
+          "type": "choice",
+          "correctText": "чита́ла",
+          "options": [
+            "чита́ла",
+            "чита́л",
+            "чита́ли",
+            "чита́ет"
+          ]
+        },
+        {
+          "id": "w06-e2",
+          "type": "choice",
+          "correctText": "бы́ли",
+          "options": [
+            "бы́ли",
+            "бы́ло",
+            "была́",
+            "был"
+          ]
+        },
+        {
+          "id": "w06-e3",
+          "type": "choice",
+          "correctText": "Вчера́ я рабо́тала.",
+          "options": [
+            "Вчера́ я рабо́тала.",
+            "Вчера́ я рабо́тал.",
+            "Вчера́ я рабо́тали.",
+            "Вчера́ я рабо́таю."
+          ]
+        },
+        {
+          "id": "w06-e4",
+          "type": "choice",
+          "correctText": "Él estaba en casa.",
+          "options": [
+            "Él estaba en casa.",
+            "Él está en casa.",
+            "Él iba a casa.",
+            "Él tiene casa."
+          ]
+        },
+        {
+          "id": "w06-e5",
+          "type": "choice",
+          "correctText": "En la ciudad hay un museo.",
+          "options": [
+            "En la ciudad hay un museo.",
+            "En la ciudad hay una tienda.",
+            "La ciudad tiene un museo antiguo.",
+            "El museo está en la ciudad."
+          ]
+        },
+        {
+          "id": "w06-e6",
+          "type": "choice",
+          "correctText": "есть",
+          "options": [
+            "есть",
+            "нет",
+            "бы́ли",
+            "был"
+          ]
+        },
+        {
+          "id": "w06-e7",
+          "type": "order",
+          "answer": [
+            "Вчера́",
+            "она́",
+            "была́",
+            "до́ма."
+          ],
+          "bank": [
+            "до́ма.",
+            "была́",
+            "Вчера́",
+            "она́"
+          ]
+        },
+        {
+          "id": "w06-e8",
+          "type": "listen",
+          "correctText": "Ayer leí un libro (hablante masculino).",
+          "options": [
+            "Ayer leí un libro (hablante masculino).",
+            "Ayer leí una carta.",
+            "Hoy leo un libro.",
+            "Ayer escribí un libro."
+          ]
+        },
+        {
+          "id": "w06-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "сего́дня",
+              "right": "hoy"
+            },
+            {
+              "left": "вчера́",
+              "right": "ayer"
+            },
+            {
+              "left": "за́втра",
+              "right": "mañana"
+            },
+            {
+              "left": "сейча́с",
+              "right": "ahora"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Gustos, acusativo y futuro",
+      "vocab": [
+        "люби́ть",
+        "нра́виться / понра́виться",
+        "музе́й",
+        "теа́тр",
+        "кино́",
+        "кни́га"
+      ],
+      "exercises": [
+        {
+          "id": "w07-e1",
+          "type": "choice",
+          "correctText": "кни́гу",
+          "options": [
+            "кни́гу",
+            "кни́га",
+            "кни́ге",
+            "кни́гой"
+          ]
+        },
+        {
+          "id": "w07-e2",
+          "type": "choice",
+          "correctText": "стол",
+          "options": [
+            "стол",
+            "стола́",
+            "столу́",
+            "столе́"
+          ]
+        },
+        {
+          "id": "w07-e3",
+          "type": "choice",
+          "correctText": "ма́му",
+          "options": [
+            "ма́му",
+            "ма́ма",
+            "ма́ме",
+            "ма́мой"
+          ]
+        },
+        {
+          "id": "w07-e4",
+          "type": "choice",
+          "correctText": "Мне нра́вится му́зыка.",
+          "options": [
+            "Мне нра́вится му́зыка.",
+            "Мне нра́вятся му́зыка.",
+            "Мне нра́вится кни́ги.",
+            "Мне нра́виться му́зыка."
+          ]
+        },
+        {
+          "id": "w07-e5",
+          "type": "choice",
+          "correctText": "нра́вятся",
+          "options": [
+            "нра́вятся",
+            "нра́вится",
+            "нра́виться",
+            "нра́вимся"
+          ]
+        },
+        {
+          "id": "w07-e6",
+          "type": "choice",
+          "correctText": "За́втра я бу́ду чита́ть.",
+          "options": [
+            "За́втра я бу́ду чита́ть.",
+            "За́втра я чита́ю.",
+            "За́втра я чита́л.",
+            "За́втра я бу́ду прочита́ть."
+          ]
+        },
+        {
+          "id": "w07-e7",
+          "type": "choice",
+          "correctText": "бу́дем",
+          "options": [
+            "бу́дем",
+            "бу́дет",
+            "бу́ду",
+            "бу́дете"
+          ]
+        },
+        {
+          "id": "w07-e8",
+          "type": "order",
+          "answer": [
+            "Мне",
+            "нра́вится",
+            "му́зыка."
+          ],
+          "bank": [
+            "му́зыка.",
+            "нра́вится",
+            "Мне"
+          ]
+        },
+        {
+          "id": "w07-e9",
+          "type": "listen",
+          "correctText": "Me encanta leer.",
+          "options": [
+            "Me encanta leer.",
+            "Me gusta la música.",
+            "Leo un libro.",
+            "Quiero leer."
+          ]
+        },
+        {
+          "id": "w07-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "музе́й",
+              "right": "museo"
+            },
+            {
+              "left": "теа́тр",
+              "right": "teatro"
+            },
+            {
+              "left": "кино́",
+              "right": "cine (n)"
+            },
+            {
+              "left": "кни́га",
+              "right": "libro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Números, precios y café",
+      "vocab": [
+        "хлеб",
+        "молоко́",
+        "ко́фе",
+        "чай",
+        "вода́",
+        "са́хар",
+        "счёт",
+        "обе́д"
+      ],
+      "exercises": [
+        {
+          "id": "w08-e1",
+          "type": "choice",
+          "correctText": "пять",
+          "options": [
+            "пять",
+            "четы́ре",
+            "шесть",
+            "семь"
+          ]
+        },
+        {
+          "id": "w08-e2",
+          "type": "choice",
+          "correctText": "40",
+          "options": [
+            "40",
+            "4",
+            "14",
+            "90"
+          ]
+        },
+        {
+          "id": "w08-e3",
+          "type": "choice",
+          "correctText": "сто",
+          "options": [
+            "сто",
+            "де́сять",
+            "ты́сяча",
+            "пятьсо́т"
+          ]
+        },
+        {
+          "id": "w08-e4",
+          "type": "choice",
+          "correctText": "Ско́лько сто́ит?",
+          "options": [
+            "Ско́лько сто́ит?",
+            "Где туале́т?",
+            "Как дела́?",
+            "Кто э́то?"
+          ]
+        },
+        {
+          "id": "w08-e5",
+          "type": "choice",
+          "correctText": "Мне, пожа́луйста, ко́фе.",
+          "options": [
+            "Мне, пожа́луйста, ко́фе.",
+            "Дай ко́фе.",
+            "Я хочу́ ко́фе, бы́стро.",
+            "Ко́фе есть?"
+          ]
+        },
+        {
+          "id": "w08-e6",
+          "type": "choice",
+          "correctText": "¿Cuánto le debo?",
+          "options": [
+            "¿Cuánto le debo?",
+            "¿Cuánto cuesta el café?",
+            "¿Me trae la cuenta?",
+            "¿Tiene cambio?"
+          ]
+        },
+        {
+          "id": "w08-e7",
+          "type": "choice",
+          "correctText": "Tengo veinte años.",
+          "options": [
+            "Tengo veinte años.",
+            "Tengo veinte libros.",
+            "Tengo veinticinco años.",
+            "Cumplo treinta años."
+          ]
+        },
+        {
+          "id": "w08-e8",
+          "type": "order",
+          "answer": [
+            "Мне,",
+            "пожа́луйста,",
+            "ко́фе",
+            "с",
+            "молоко́м."
+          ],
+          "bank": [
+            "с",
+            "Мне,",
+            "молоко́м.",
+            "ко́фе",
+            "пожа́луйста,"
+          ]
+        },
+        {
+          "id": "w08-e9",
+          "type": "listen",
+          "correctText": "¿Cuánto cuesta esto?",
+          "options": [
+            "¿Cuánto cuesta esto?",
+            "¿Cuánto es todo?",
+            "¿Dónde está el café?",
+            "¿Qué es esto?"
+          ]
+        },
+        {
+          "id": "w08-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "хлеб",
+              "right": "pan"
+            },
+            {
+              "left": "молоко́",
+              "right": "leche"
+            },
+            {
+              "left": "ко́фе",
+              "right": "café (m, invariable)"
+            },
+            {
+              "left": "чай",
+              "right": "té"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Posesivos, adjetivos y percepción",
+      "vocab": [
+        "большо́й",
+        "ма́ленький",
+        "но́вый",
+        "ста́рый",
+        "краси́вый",
+        "ру́сский",
+        "слу́шать / послу́шать",
+        "слы́шать / услы́шать",
+        "смотре́ть / посмотре́ть",
+        "ви́деть / уви́деть"
+      ],
+      "exercises": [
+        {
+          "id": "w09-e1",
+          "type": "choice",
+          "correctText": "Моя́",
+          "options": [
+            "Моя́",
+            "Мой",
+            "Моё",
+            "Мои́"
+          ]
+        },
+        {
+          "id": "w09-e2",
+          "type": "choice",
+          "correctText": "Твой",
+          "options": [
+            "Твой",
+            "Твоя́",
+            "Твоё",
+            "Твои́"
+          ]
+        },
+        {
+          "id": "w09-e3",
+          "type": "choice",
+          "correctText": "На́ше",
+          "options": [
+            "На́ше",
+            "Наш",
+            "На́ша",
+            "На́ши"
+          ]
+        },
+        {
+          "id": "w09-e4",
+          "type": "choice",
+          "correctText": "Мои́",
+          "options": [
+            "Мои́",
+            "Моя́",
+            "Мой",
+            "Моё"
+          ]
+        },
+        {
+          "id": "w09-e5",
+          "type": "choice",
+          "correctText": "ий",
+          "options": [
+            "ий",
+            "ая",
+            "ое",
+            "ие"
+          ]
+        },
+        {
+          "id": "w09-e6",
+          "type": "choice",
+          "correctText": "Te escucho.",
+          "options": [
+            "Te escucho.",
+            "Te oigo.",
+            "Te miro.",
+            "Te veo."
+          ]
+        },
+        {
+          "id": "w09-e7",
+          "type": "choice",
+          "correctText": "Я ви́жу дом.",
+          "options": [
+            "Я ви́жу дом.",
+            "Я слы́шу дом.",
+            "Я смотрю́ дом.",
+            "Я ви́жу до́ма."
+          ]
+        },
+        {
+          "id": "w09-e8",
+          "type": "order",
+          "answer": [
+            "Моя́",
+            "сестра́",
+            "рабо́тает",
+            "в",
+            "шко́ле."
+          ],
+          "bank": [
+            "в",
+            "Моя́",
+            "шко́ле.",
+            "рабо́тает",
+            "сестра́"
+          ]
+        },
+        {
+          "id": "w09-e9",
+          "type": "listen",
+          "correctText": "Veo una casa grande.",
+          "options": [
+            "Veo una casa grande.",
+            "Veo una casa pequeña.",
+            "Tengo una casa grande.",
+            "Miro la casa."
+          ]
+        },
+        {
+          "id": "w09-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "большо́й",
+              "right": "grande"
+            },
+            {
+              "left": "ма́ленький",
+              "right": "pequeño"
+            },
+            {
+              "left": "но́вый",
+              "right": "nuevo"
+            },
+            {
+              "left": "ста́рый",
+              "right": "viejo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "La ciudad en movimiento",
+      "vocab": [
+        "у́лица",
+        "пло́щадь",
+        "мост",
+        "парк",
+        "нале́во",
+        "напра́во",
+        "пря́мо",
+        "далеко́",
+        "бли́зко",
+        "идти́ / пойти́",
+        "е́хать / пое́хать"
+      ],
+      "exercises": [
+        {
+          "id": "w10-e1",
+          "type": "choice",
+          "correctText": "идёшь",
+          "options": [
+            "идёшь",
+            "хо́дишь",
+            "е́дешь",
+            "е́здишь"
+          ]
+        },
+        {
+          "id": "w10-e2",
+          "type": "choice",
+          "correctText": "Voy a Moscú (en transporte).",
+          "options": [
+            "Voy a Moscú (en transporte).",
+            "Voy a Moscú a pie.",
+            "Suelo ir a Moscú.",
+            "Vivo en Moscú."
+          ]
+        },
+        {
+          "id": "w10-e3",
+          "type": "choice",
+          "correctText": "хожу́",
+          "options": [
+            "хожу́",
+            "иду́",
+            "е́ду",
+            "е́зжу"
+          ]
+        },
+        {
+          "id": "w10-e4",
+          "type": "choice",
+          "correctText": "Где метро́?",
+          "options": [
+            "Где метро́?",
+            "Куда́ метро́?",
+            "Отку́да метро́?",
+            "Что метро́?"
+          ]
+        },
+        {
+          "id": "w10-e5",
+          "type": "choice",
+          "correctText": "пря́мо",
+          "options": [
+            "пря́мо",
+            "нале́во",
+            "далеко́",
+            "бли́зко"
+          ]
+        },
+        {
+          "id": "w10-e6",
+          "type": "choice",
+          "correctText": "¿Adónde vas?",
+          "options": [
+            "¿Adónde vas?",
+            "¿De dónde vienes?",
+            "¿Dónde estás?",
+            "¿Cómo vas?"
+          ]
+        },
+        {
+          "id": "w10-e7",
+          "type": "choice",
+          "correctText": "El tren",
+          "options": [
+            "El tren",
+            "El coche",
+            "El autobús",
+            "El avión"
+          ]
+        },
+        {
+          "id": "w10-e8",
+          "type": "order",
+          "answer": [
+            "Я",
+            "иду́",
+            "в",
+            "магази́н."
+          ],
+          "bank": [
+            "магази́н.",
+            "в",
+            "иду́",
+            "Я"
+          ]
+        },
+        {
+          "id": "w10-e9",
+          "type": "listen",
+          "correctText": "Siga recto y luego a la izquierda.",
+          "options": [
+            "Siga recto y luego a la izquierda.",
+            "Siga recto y luego a la derecha.",
+            "Gire a la izquierda y pare.",
+            "Está lejos, a la derecha."
+          ]
+        },
+        {
+          "id": "w10-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "у́лица",
+              "right": "calle"
+            },
+            {
+              "left": "пло́щадь",
+              "right": "plaza (f)"
+            },
+            {
+              "left": "мост",
+              "right": "puente"
+            },
+            {
+              "left": "парк",
+              "right": "parque"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Saber, poder y dativo",
+      "vocab": [
+        "уме́ть",
+        "мочь / смочь",
+        "помога́ть / помо́чь",
+        "звони́ть / позвони́ть",
+        "дя́дя",
+        "тётя",
+        "муж",
+        "жена́"
+      ],
+      "exercises": [
+        {
+          "id": "w11-e1",
+          "type": "choice",
+          "correctText": "уме́ю",
+          "options": [
+            "уме́ю",
+            "могу́",
+            "хочу́",
+            "зна́ю"
+          ]
+        },
+        {
+          "id": "w11-e2",
+          "type": "choice",
+          "correctText": "могу́",
+          "options": [
+            "могу́",
+            "уме́ю",
+            "мо́жешь",
+            "уме́ешь"
+          ]
+        },
+        {
+          "id": "w11-e3",
+          "type": "choice",
+          "correctText": "ма́ме",
+          "options": [
+            "ма́ме",
+            "ма́ма",
+            "ма́му",
+            "ма́мой"
+          ]
+        },
+        {
+          "id": "w11-e4",
+          "type": "choice",
+          "correctText": "лет",
+          "options": [
+            "лет",
+            "год",
+            "го́да",
+            "го́ды"
+          ]
+        },
+        {
+          "id": "w11-e5",
+          "type": "choice",
+          "correctText": "Tengo frío.",
+          "options": [
+            "Tengo frío.",
+            "Hace frío.",
+            "Soy frío.",
+            "Estoy enfermo."
+          ]
+        },
+        {
+          "id": "w11-e6",
+          "type": "choice",
+          "correctText": "нра́вятся",
+          "options": [
+            "нра́вятся",
+            "нра́вится",
+            "нра́виться",
+            "нра́вимся"
+          ]
+        },
+        {
+          "id": "w11-e7",
+          "type": "choice",
+          "correctText": "Я иду́ к врачу́.",
+          "options": [
+            "Я иду́ к врачу́.",
+            "Я иду́ в врача́.",
+            "Я иду́ у врачу́.",
+            "Я иду́ на врача́."
+          ]
+        },
+        {
+          "id": "w11-e8",
+          "type": "choice",
+          "correctText": "бра́ту",
+          "options": [
+            "бра́ту",
+            "брат",
+            "бра́та",
+            "бра́том"
+          ]
+        },
+        {
+          "id": "w11-e9",
+          "type": "order",
+          "answer": [
+            "Мне",
+            "два́дцать",
+            "лет."
+          ],
+          "bank": [
+            "лет.",
+            "два́дцать",
+            "Мне"
+          ]
+        },
+        {
+          "id": "w11-e10",
+          "type": "listen",
+          "correctText": "Hoy no puedo venir.",
+          "options": [
+            "Hoy no puedo venir.",
+            "Hoy no sé venir.",
+            "Hoy no quiero ir.",
+            "Mañana puedo venir."
+          ]
+        },
+        {
+          "id": "w11-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "дя́дя",
+              "right": "tío"
+            },
+            {
+              "left": "тётя",
+              "right": "tía"
+            },
+            {
+              "left": "муж",
+              "right": "marido"
+            },
+            {
+              "left": "жена́",
+              "right": "esposa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Describir y comparar",
+      "vocab": [
+        "холо́дный",
+        "горя́чий",
+        "бы́стрый",
+        "ме́дленный",
+        "тру́дный",
+        "лёгкий",
+        "дешёвый",
+        "дорого́й"
+      ],
+      "exercises": [
+        {
+          "id": "w12-e1",
+          "type": "choice",
+          "correctText": "Э́та",
+          "options": [
+            "Э́та",
+            "Э́тот",
+            "Э́то",
+            "Э́ти"
+          ]
+        },
+        {
+          "id": "w12-e2",
+          "type": "choice",
+          "correctText": "но́вый",
+          "options": [
+            "но́вый",
+            "но́вая",
+            "но́вое",
+            "но́вые"
+          ]
+        },
+        {
+          "id": "w12-e3",
+          "type": "choice",
+          "correctText": "Москва́ бо́льше, чем Каза́нь.",
+          "options": [
+            "Москва́ бо́льше, чем Каза́нь.",
+            "Москва́ больша́я, чем Каза́нь.",
+            "Москва́ са́мая, чем Каза́нь.",
+            "Москва́ бо́льше Каза́ни?"
+          ]
+        },
+        {
+          "id": "w12-e4",
+          "type": "choice",
+          "correctText": "лу́чше",
+          "options": [
+            "лу́чше",
+            "хоро́шее",
+            "са́мый хорошо́",
+            "бо́лее хоро́ший"
+          ]
+        },
+        {
+          "id": "w12-e5",
+          "type": "choice",
+          "correctText": "Мне нра́вятся э́ти кни́ги.",
+          "options": [
+            "Мне нра́вятся э́ти кни́ги.",
+            "Мне нра́вится э́ти кни́ги.",
+            "Мне нра́вятся э́тот кни́га.",
+            "Мне нра́виться э́ти кни́ги."
+          ]
+        },
+        {
+          "id": "w12-e6",
+          "type": "choice",
+          "correctText": "ма́ме",
+          "options": [
+            "ма́ме",
+            "ма́ма",
+            "ма́му",
+            "ма́мой"
+          ]
+        },
+        {
+          "id": "w12-e7",
+          "type": "choice",
+          "correctText": "ма́ленький",
+          "options": [
+            "ма́ленький",
+            "ма́ленькая",
+            "ма́ленькое",
+            "ма́ленькие"
+          ]
+        },
+        {
+          "id": "w12-e8",
+          "type": "order",
+          "answer": [
+            "Э́та",
+            "кни́га",
+            "интере́снее."
+          ],
+          "bank": [
+            "интере́снее.",
+            "кни́га",
+            "Э́та"
+          ]
+        },
+        {
+          "id": "w12-e9",
+          "type": "listen",
+          "correctText": "Esta casa es más grande.",
+          "options": [
+            "Esta casa es más grande.",
+            "Esta casa es la más grande.",
+            "Esa casa es pequeña.",
+            "Este libro es más interesante."
+          ]
+        },
+        {
+          "id": "w12-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "холо́дный",
+              "right": "frío"
+            },
+            {
+              "left": "горя́чий",
+              "right": "caliente"
+            },
+            {
+              "left": "бы́стрый",
+              "right": "rápido"
+            },
+            {
+              "left": "ме́дленный",
+              "right": "lento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "De compras: instrumental, frecuencia y dolor",
+      "vocab": [
+        "ча́сто",
+        "ре́дко",
+        "иногда́",
+        "всегда́",
+        "никогда́",
+        "голова́",
+        "рука́",
+        "нога́",
+        "боле́ть"
+      ],
+      "exercises": [
+        {
+          "id": "w13-e1",
+          "type": "choice",
+          "correctText": "с",
+          "options": [
+            "с",
+            "в",
+            "на",
+            "без"
+          ]
+        },
+        {
+          "id": "w13-e2",
+          "type": "choice",
+          "correctText": "ру́чкой",
+          "options": [
+            "ру́чкой",
+            "ру́чка",
+            "ру́чку",
+            "ру́чке"
+          ]
+        },
+        {
+          "id": "w13-e3",
+          "type": "choice",
+          "correctText": "Я рабо́таю врачо́м.",
+          "options": [
+            "Я рабо́таю врачо́м.",
+            "Я рабо́таю врач.",
+            "Я врач рабо́таю.",
+            "Я рабо́таю врача́."
+          ]
+        },
+        {
+          "id": "w13-e4",
+          "type": "choice",
+          "correctText": "дру́гом",
+          "options": [
+            "дру́гом",
+            "друг",
+            "дру́га",
+            "другу́"
+          ]
+        },
+        {
+          "id": "w13-e5",
+          "type": "choice",
+          "correctText": "Él nunca bebe café.",
+          "options": [
+            "Él nunca bebe café.",
+            "Él siempre bebe café.",
+            "Él a veces bebe café.",
+            "Él no bebe té."
+          ]
+        },
+        {
+          "id": "w13-e6",
+          "type": "choice",
+          "correctText": "боли́т",
+          "options": [
+            "боли́т",
+            "боля́т",
+            "боле́ет",
+            "боле́ть"
+          ]
+        },
+        {
+          "id": "w13-e7",
+          "type": "choice",
+          "correctText": "Rara vez",
+          "options": [
+            "Rara vez",
+            "A menudo",
+            "Siempre",
+            "Nunca"
+          ]
+        },
+        {
+          "id": "w13-e8",
+          "type": "order",
+          "answer": [
+            "Я",
+            "ка́ждый",
+            "день",
+            "пью",
+            "ко́фе",
+            "с",
+            "молоко́м."
+          ],
+          "bank": [
+            "с",
+            "Я",
+            "день",
+            "пью",
+            "ка́ждый",
+            "молоко́м.",
+            "ко́фе"
+          ]
+        },
+        {
+          "id": "w13-e9",
+          "type": "listen",
+          "correctText": "Me duelen los ojos.",
+          "options": [
+            "Me duelen los ojos.",
+            "Me duele la cabeza.",
+            "Tengo los ojos cansados.",
+            "Me duele la garganta."
+          ]
+        },
+        {
+          "id": "w13-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "ча́сто",
+              "right": "a menudo"
+            },
+            {
+              "left": "ре́дко",
+              "right": "rara vez"
+            },
+            {
+              "left": "иногда́",
+              "right": "a veces"
+            },
+            {
+              "left": "всегда́",
+              "right": "siempre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Obligación, falta y posesión: genitivo",
+      "vocab": [
+        "на́до",
+        "мо́жно",
+        "нельзя́",
+        "сын",
+        "дочь",
+        "внук",
+        "вну́чка",
+        "са́хар"
+      ],
+      "exercises": [
+        {
+          "id": "w14-e1",
+          "type": "choice",
+          "correctText": "на́до",
+          "options": [
+            "на́до",
+            "мо́жно",
+            "нельзя́",
+            "нужна́"
+          ]
+        },
+        {
+          "id": "w14-e2",
+          "type": "choice",
+          "correctText": "No puedo tomar café.",
+          "options": [
+            "No puedo tomar café.",
+            "Tengo que tomar café.",
+            "No quiero café.",
+            "Puedo tomar café."
+          ]
+        },
+        {
+          "id": "w14-e3",
+          "type": "choice",
+          "correctText": "бра́та",
+          "options": [
+            "бра́та",
+            "брат",
+            "бра́ту",
+            "бра́том"
+          ]
+        },
+        {
+          "id": "w14-e4",
+          "type": "choice",
+          "correctText": "маши́на отца́",
+          "options": [
+            "маши́на отца́",
+            "маши́на оте́ц",
+            "маши́на отцу́",
+            "маши́на отцо́м"
+          ]
+        },
+        {
+          "id": "w14-e5",
+          "type": "choice",
+          "correctText": "от",
+          "options": [
+            "от",
+            "из",
+            "у",
+            "к"
+          ]
+        },
+        {
+          "id": "w14-e6",
+          "type": "choice",
+          "correctText": "без",
+          "options": [
+            "без",
+            "для",
+            "из",
+            "по́сле"
+          ]
+        },
+        {
+          "id": "w14-e7",
+          "type": "choice",
+          "correctText": "из",
+          "options": [
+            "из",
+            "от",
+            "у",
+            "без"
+          ]
+        },
+        {
+          "id": "w14-e8",
+          "type": "order",
+          "answer": [
+            "У",
+            "меня́",
+            "нет",
+            "вре́мени."
+          ],
+          "bank": [
+            "вре́мени.",
+            "нет",
+            "У",
+            "меня́"
+          ]
+        },
+        {
+          "id": "w14-e9",
+          "type": "listen",
+          "correctText": "Tengo que trabajar.",
+          "options": [
+            "Tengo que trabajar.",
+            "Puedo trabajar.",
+            "Me gusta trabajar.",
+            "No quiero trabajar."
+          ]
+        },
+        {
+          "id": "w14-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "сын",
+              "right": "hijo"
+            },
+            {
+              "left": "дочь",
+              "right": "hija (f)"
+            },
+            {
+              "left": "внук",
+              "right": "nieto"
+            },
+            {
+              "left": "вну́чка",
+              "right": "nieta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "¿De dónde eres? Prepositivo con adjetivos",
+      "vocab": [
+        "Росси́я",
+        "Испа́ния",
+        "Ме́ксика",
+        "Аргенти́на",
+        "Москва́",
+        "язы́к"
+      ],
+      "exercises": [
+        {
+          "id": "w15-e1",
+          "type": "choice",
+          "correctText": "из",
+          "options": [
+            "из",
+            "от",
+            "у",
+            "с"
+          ]
+        },
+        {
+          "id": "w15-e2",
+          "type": "choice",
+          "correctText": "от",
+          "options": [
+            "от",
+            "из",
+            "у",
+            "к"
+          ]
+        },
+        {
+          "id": "w15-e3",
+          "type": "choice",
+          "correctText": "у",
+          "options": [
+            "у",
+            "из",
+            "от",
+            "к"
+          ]
+        },
+        {
+          "id": "w15-e4",
+          "type": "choice",
+          "correctText": "но́вой",
+          "options": [
+            "но́вой",
+            "но́вая",
+            "но́вую",
+            "но́вое"
+          ]
+        },
+        {
+          "id": "w15-e5",
+          "type": "choice",
+          "correctText": "большо́м",
+          "options": [
+            "большо́м",
+            "большо́й",
+            "больша́я",
+            "большо́го"
+          ]
+        },
+        {
+          "id": "w15-e6",
+          "type": "choice",
+          "correctText": "Soy de Moscú.",
+          "options": [
+            "Soy de Moscú.",
+            "Vivo en Moscú.",
+            "Voy a Moscú.",
+            "Vengo de casa de Moscú."
+          ]
+        },
+        {
+          "id": "w15-e7",
+          "type": "choice",
+          "correctText": "Él llegó de Rusia.",
+          "options": [
+            "Él llegó de Rusia.",
+            "Él vive en Rusia.",
+            "Él va a Rusia.",
+            "Él es ruso."
+          ]
+        },
+        {
+          "id": "w15-e8",
+          "type": "order",
+          "answer": [
+            "Я",
+            "живу́",
+            "в",
+            "большо́й",
+            "кварти́ре."
+          ],
+          "bank": [
+            "кварти́ре.",
+            "в",
+            "большо́й",
+            "живу́",
+            "Я"
+          ]
+        },
+        {
+          "id": "w15-e9",
+          "type": "listen",
+          "correctText": "Vivo en una casa nueva.",
+          "options": [
+            "Vivo en una casa nueva.",
+            "Vivo en una casa pequeña.",
+            "Trabajo en una casa nueva.",
+            "Vengo de una casa nueva."
+          ]
+        },
+        {
+          "id": "w15-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "Росси́я",
+              "right": "Rusia"
+            },
+            {
+              "left": "Испа́ния",
+              "right": "España"
+            },
+            {
+              "left": "Ме́ксика",
+              "right": "México"
+            },
+            {
+              "left": "Аргенти́на",
+              "right": "Argentina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Cantidades: 2, 3, 4 y de 5 en adelante",
+      "vocab": [
+        "ско́лько",
+        "мину́та",
+        "час",
+        "день",
+        "неде́ля",
+        "ме́сяц",
+        "год",
+        "вре́мя"
+      ],
+      "exercises": [
+        {
+          "id": "w16-e1",
+          "type": "choice",
+          "correctText": "часа́",
+          "options": [
+            "часа́",
+            "час",
+            "часо́в",
+            "часы́"
+          ]
+        },
+        {
+          "id": "w16-e2",
+          "type": "choice",
+          "correctText": "часо́в",
+          "options": [
+            "часо́в",
+            "часа́",
+            "час",
+            "часы́"
+          ]
+        },
+        {
+          "id": "w16-e3",
+          "type": "choice",
+          "correctText": "кни́ги",
+          "options": [
+            "кни́ги",
+            "кни́га",
+            "книг",
+            "кни́гу"
+          ]
+        },
+        {
+          "id": "w16-e4",
+          "type": "choice",
+          "correctText": "книг",
+          "options": [
+            "книг",
+            "кни́ги",
+            "кни́га",
+            "кни́гу"
+          ]
+        },
+        {
+          "id": "w16-e5",
+          "type": "choice",
+          "correctText": "лет",
+          "options": [
+            "лет",
+            "го́да",
+            "год",
+            "го́ды"
+          ]
+        },
+        {
+          "id": "w16-e6",
+          "type": "choice",
+          "correctText": "рубле́й",
+          "options": [
+            "рубле́й",
+            "рубля́",
+            "рубль",
+            "ру́блей"
+          ]
+        },
+        {
+          "id": "w16-e7",
+          "type": "choice",
+          "correctText": "Ско́лько сто́ит?",
+          "options": [
+            "Ско́лько сто́ит?",
+            "Ско́лько сто́ят?",
+            "Кото́рый час?",
+            "Ско́лько вам лет?"
+          ]
+        },
+        {
+          "id": "w16-e8",
+          "type": "order",
+          "answer": [
+            "Мне",
+            "два́дцать",
+            "пять",
+            "лет."
+          ],
+          "bank": [
+            "пять",
+            "лет.",
+            "Мне",
+            "два́дцать"
+          ]
+        },
+        {
+          "id": "w16-e9",
+          "type": "listen",
+          "correctText": "¿Cuánto cuesta la entrada?",
+          "options": [
+            "¿Cuánto cuesta la entrada?",
+            "¿Cuánto cuestan las entradas?",
+            "¿Dónde está el billete?",
+            "¿Cuánto cuesta el tren?"
+          ]
+        },
+        {
+          "id": "w16-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "мину́та",
+              "right": "minuto"
+            },
+            {
+              "left": "час",
+              "right": "hora"
+            },
+            {
+              "left": "день",
+              "right": "día (m)"
+            },
+            {
+              "left": "неде́ля",
+              "right": "semana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Genitivo plural y primer aspecto",
+      "vocab": [
+        "мно́го",
+        "ма́ло",
+        "немно́го",
+        "уже́",
+        "ещё",
+        "то́лько",
+        "чита́ть / прочита́ть",
+        "писа́ть / написа́ть",
+        "де́лать / сде́лать",
+        "гото́вить / пригото́вить"
+      ],
+      "exercises": [
+        {
+          "id": "w17-e1",
+          "type": "choice",
+          "correctText": "столо́в",
+          "options": [
+            "столо́в",
+            "стола́",
+            "столы́",
+            "сто́лов"
+          ]
+        },
+        {
+          "id": "w17-e2",
+          "type": "choice",
+          "correctText": "книг",
+          "options": [
+            "книг",
+            "кни́ги",
+            "кни́га",
+            "кни́гам"
+          ]
+        },
+        {
+          "id": "w17-e3",
+          "type": "choice",
+          "correctText": "две́ри",
+          "options": [
+            "две́ри",
+            "двере́й",
+            "дверь",
+            "дверя́м"
+          ]
+        },
+        {
+          "id": "w17-e4",
+          "type": "choice",
+          "correctText": "чита́ть / прочита́ть",
+          "options": [
+            "чита́ть / прочита́ть",
+            "чита́ть / чита́л",
+            "прочита́ть / чита́ю",
+            "кни́га / кни́ги"
+          ]
+        },
+        {
+          "id": "w17-e5",
+          "type": "choice",
+          "correctText": "Вчера́ я прочита́л кни́гу.",
+          "options": [
+            "Вчера́ я прочита́л кни́гу.",
+            "Вчера́ я чита́л кни́гу.",
+            "Ка́ждый день я чита́ю.",
+            "Я бу́ду чита́ть."
+          ]
+        },
+        {
+          "id": "w17-e6",
+          "type": "choice",
+          "correctText": "прочита́л",
+          "options": [
+            "прочита́л",
+            "чита́л",
+            "чита́ю",
+            "бу́ду чита́ть"
+          ]
+        },
+        {
+          "id": "w17-e7",
+          "type": "choice",
+          "correctText": "Leeré / voy a leer.",
+          "options": [
+            "Leeré / voy a leer.",
+            "Ya terminé de leer.",
+            "Leo ahora.",
+            "Leí ayer."
+          ]
+        },
+        {
+          "id": "w17-e8",
+          "type": "order",
+          "answer": [
+            "Вчера́",
+            "я",
+            "прочита́л",
+            "кни́гу."
+          ],
+          "bank": [
+            "кни́гу.",
+            "я",
+            "Вчера́",
+            "прочита́л"
+          ]
+        },
+        {
+          "id": "w17-e9",
+          "type": "listen",
+          "correctText": "Todos los días leo un libro.",
+          "options": [
+            "Todos los días leo un libro.",
+            "Ayer leí un libro.",
+            "Voy a leer un libro.",
+            "Ya terminé el libro."
+          ]
+        },
+        {
+          "id": "w17-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "чита́ть / прочита́ть",
+              "right": "leer"
+            },
+            {
+              "left": "писа́ть / написа́ть",
+              "right": "escribir"
+            },
+            {
+              "left": "де́лать / сде́лать",
+              "right": "hacer"
+            },
+            {
+              "left": "гото́вить / пригото́вить",
+              "right": "cocinar, preparar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "El perfectivo: acción terminada",
+      "vocab": [
+        "покупа́ть / купи́ть",
+        "плати́ть / заплати́ть",
+        "пить / вы́пить",
+        "есть / съесть",
+        "уже́",
+        "ещё"
+      ],
+      "exercises": [
+        {
+          "id": "w18-e1",
+          "type": "choice",
+          "correctText": "прочита́ть",
+          "options": [
+            "прочита́ть",
+            "чита́ет",
+            "чита́ла",
+            "прочита́ю"
+          ]
+        },
+        {
+          "id": "w18-e2",
+          "type": "choice",
+          "correctText": "написа́ть",
+          "options": [
+            "написа́ть",
+            "писа́л",
+            "пи́шет",
+            "написа́л"
+          ]
+        },
+        {
+          "id": "w18-e3",
+          "type": "choice",
+          "correctText": "напишу́",
+          "options": [
+            "напишу́",
+            "бу́ду писа́ть",
+            "писа́л",
+            "пишу́"
+          ]
+        },
+        {
+          "id": "w18-e4",
+          "type": "choice",
+          "correctText": "пишу́",
+          "options": [
+            "пишу́",
+            "напишу́",
+            "написа́л",
+            "бу́ду писа́ть"
+          ]
+        },
+        {
+          "id": "w18-e5",
+          "type": "choice",
+          "correctText": "Я уже́ прочита́л кни́гу.",
+          "options": [
+            "Я уже́ прочита́л кни́гу.",
+            "Я чита́л кни́гу весь ве́чер.",
+            "Я бу́ду чита́ть.",
+            "Я ча́сто чита́ю."
+          ]
+        },
+        {
+          "id": "w18-e6",
+          "type": "choice",
+          "correctText": "чита́л",
+          "options": [
+            "чита́л",
+            "прочита́л",
+            "прочита́ю",
+            "чита́ю"
+          ]
+        },
+        {
+          "id": "w18-e7",
+          "type": "choice",
+          "correctText": "прочита́л",
+          "options": [
+            "прочита́л",
+            "чита́л",
+            "чита́ет",
+            "чита́ть"
+          ]
+        },
+        {
+          "id": "w18-e8",
+          "type": "order",
+          "answer": [
+            "За́втра",
+            "я",
+            "прочита́ю",
+            "кни́гу."
+          ],
+          "bank": [
+            "кни́гу.",
+            "я",
+            "прочита́ю",
+            "За́втра"
+          ]
+        },
+        {
+          "id": "w18-e9",
+          "type": "listen",
+          "correctText": "Ya he leído el libro (lo terminé).",
+          "options": [
+            "Ya he leído el libro (lo terminé).",
+            "Leía el libro.",
+            "Voy a leer el libro.",
+            "No leí el libro."
+          ]
+        },
+        {
+          "id": "w18-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "покупа́ть / купи́ть",
+              "right": "comprar"
+            },
+            {
+              "left": "плати́ть / заплати́ть",
+              "right": "pagar"
+            },
+            {
+              "left": "пить / вы́пить",
+              "right": "beber"
+            },
+            {
+              "left": "есть / съесть",
+              "right": "comer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Resultados: cantidad, visibilidad, inicio y fin",
+      "vocab": [
+        "начина́ть / нача́ть",
+        "конча́ть / ко́нчить",
+        "открыва́ть / откры́ть",
+        "закрыва́ть / закры́ть",
+        "уже́",
+        "ещё"
+      ],
+      "exercises": [
+        {
+          "id": "w19-e1",
+          "type": "choice",
+          "correctText": "вы́пил",
+          "options": [
+            "вы́пил",
+            "пил",
+            "пьёт",
+            "пи́л бы"
+          ]
+        },
+        {
+          "id": "w19-e2",
+          "type": "choice",
+          "correctText": "купи́ла",
+          "options": [
+            "купи́ла",
+            "покупа́ла",
+            "покупа́ет",
+            "ку́пит"
+          ]
+        },
+        {
+          "id": "w19-e3",
+          "type": "choice",
+          "correctText": "Empezó a cantar.",
+          "options": [
+            "Empezó a cantar.",
+            "Terminó de cantar.",
+            "Cantó dos canciones.",
+            "Canta siempre."
+          ]
+        },
+        {
+          "id": "w19-e4",
+          "type": "choice",
+          "correctText": "прочита́ла",
+          "options": [
+            "прочита́ла",
+            "чита́ла",
+            "чита́ет",
+            "бу́дет чита́ть"
+          ]
+        },
+        {
+          "id": "w19-e5",
+          "type": "choice",
+          "correctText": "прочита́л",
+          "options": [
+            "прочита́л",
+            "чита́л",
+            "чита́ю",
+            "бу́ду чита́ть"
+          ]
+        },
+        {
+          "id": "w19-e6",
+          "type": "choice",
+          "correctText": "Он вы́пил две ча́шки ко́фе.",
+          "options": [
+            "Он вы́пил две ча́шки ко́фе.",
+            "Он пил ко́фе.",
+            "Он пьёт ко́фе ка́ждый день.",
+            "Он бу́дет пить ко́фе."
+          ]
+        },
+        {
+          "id": "w19-e7",
+          "type": "order",
+          "answer": [
+            "Она́",
+            "купи́ла",
+            "хлеб."
+          ],
+          "bank": [
+            "хлеб.",
+            "купи́ла",
+            "Она́"
+          ]
+        },
+        {
+          "id": "w19-e8",
+          "type": "listen",
+          "correctText": "Ya me he tomado el café.",
+          "options": [
+            "Ya me he tomado el café.",
+            "Todavía no me he tomado el café.",
+            "Siempre tomo café.",
+            "Voy a tomar café."
+          ]
+        },
+        {
+          "id": "w19-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "начина́ть / нача́ть",
+              "right": "empezar"
+            },
+            {
+              "left": "конча́ть / ко́нчить",
+              "right": "terminar"
+            },
+            {
+              "left": "открыва́ть / откры́ть",
+              "right": "abrir"
+            },
+            {
+              "left": "закрыва́ть / закры́ть",
+              "right": "cerrar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Plan, obligación y solución",
+      "vocab": [
+        "мо́жно",
+        "нельзя́",
+        "на́до",
+        "коне́чно",
+        "свобо́дный",
+        "за́нятый",
+        "гото́вый"
+      ],
+      "exercises": [
+        {
+          "id": "w20-e1",
+          "type": "choice",
+          "correctText": "рабо́тать",
+          "options": [
+            "рабо́тать",
+            "порабо́тать",
+            "сде́лать",
+            "срабо́тать"
+          ]
+        },
+        {
+          "id": "w20-e2",
+          "type": "choice",
+          "correctText": "сде́лаю",
+          "options": [
+            "сде́лаю",
+            "бу́ду де́лать",
+            "де́лал",
+            "де́лаю"
+          ]
+        },
+        {
+          "id": "w20-e3",
+          "type": "choice",
+          "correctText": "на́до",
+          "options": [
+            "на́до",
+            "мо́жно",
+            "нельзя́",
+            "хочу́"
+          ]
+        },
+        {
+          "id": "w20-e4",
+          "type": "choice",
+          "correctText": "должна́",
+          "options": [
+            "должна́",
+            "до́лжен",
+            "должны́",
+            "должно́"
+          ]
+        },
+        {
+          "id": "w20-e5",
+          "type": "choice",
+          "correctText": "Я бу́ду чита́ть.",
+          "options": [
+            "Я бу́ду чита́ть.",
+            "Я прочита́ю.",
+            "Я уже́ прочита́л.",
+            "Я прочита́л вчера́."
+          ]
+        },
+        {
+          "id": "w20-e6",
+          "type": "choice",
+          "correctText": "Ya lo he comprado todo.",
+          "options": [
+            "Ya lo he comprado todo.",
+            "Voy a comprarlo todo.",
+            "No compré nada.",
+            "Compraba todo."
+          ]
+        },
+        {
+          "id": "w20-e7",
+          "type": "order",
+          "answer": [
+            "Мне",
+            "на́до",
+            "купи́ть",
+            "хлеб."
+          ],
+          "bank": [
+            "хлеб.",
+            "на́до",
+            "Мне",
+            "купи́ть"
+          ]
+        },
+        {
+          "id": "w20-e8",
+          "type": "listen",
+          "correctText": "Ya lo he comprado todo.",
+          "options": [
+            "Ya lo he comprado todo.",
+            "Voy a comprarlo todo.",
+            "No compré nada.",
+            "Compraba todo."
+          ]
+        },
+        {
+          "id": "w20-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "мо́жно",
+              "right": "se puede"
+            },
+            {
+              "left": "нельзя́",
+              "right": "no se puede"
+            },
+            {
+              "left": "на́до",
+              "right": "hay que"
+            },
+            {
+              "left": "коне́чно",
+              "right": "por supuesto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Futuro perfectivo y aspecto en infinitivo I",
+      "vocab": [
+        "спра́шивать / спроси́ть",
+        "отвеча́ть / отве́тить",
+        "помога́ть / помо́чь",
+        "звони́ть / позвони́ть",
+        "хоте́ть / захоте́ть"
+      ],
+      "exercises": [
+        {
+          "id": "w21-e1",
+          "type": "choice",
+          "correctText": "позвоню́",
+          "options": [
+            "позвоню́",
+            "бу́ду звони́ть",
+            "звоню́",
+            "звони́л"
+          ]
+        },
+        {
+          "id": "w21-e2",
+          "type": "choice",
+          "correctText": "чита́ть",
+          "options": [
+            "чита́ть",
+            "прочита́ть",
+            "прочита́ю",
+            "прочита́л"
+          ]
+        },
+        {
+          "id": "w21-e3",
+          "type": "choice",
+          "correctText": "прочита́ть",
+          "options": [
+            "прочита́ть",
+            "чита́ть",
+            "прочита́ю",
+            "чита́л"
+          ]
+        },
+        {
+          "id": "w21-e4",
+          "type": "choice",
+          "correctText": "Lo haré todo.",
+          "options": [
+            "Lo haré todo.",
+            "Estoy haciendo todo.",
+            "Ya hice todo.",
+            "Haré todo el tiempo."
+          ]
+        },
+        {
+          "id": "w21-e5",
+          "type": "choice",
+          "correctText": "напишу́",
+          "options": [
+            "напишу́",
+            "бу́ду написа́ть",
+            "написа́ю",
+            "напи́сываю"
+          ]
+        },
+        {
+          "id": "w21-e6",
+          "type": "choice",
+          "correctText": "сде́лаем",
+          "options": [
+            "сде́лаем",
+            "де́лаем",
+            "сде́лали",
+            "бу́дем де́лать"
+          ]
+        },
+        {
+          "id": "w21-e7",
+          "type": "order",
+          "answer": [
+            "За́втра",
+            "я",
+            "позвоню́",
+            "тебе́."
+          ],
+          "bank": [
+            "позвоню́",
+            "я",
+            "тебе́.",
+            "За́втра"
+          ]
+        },
+        {
+          "id": "w21-e8",
+          "type": "listen",
+          "correctText": "Pronto lo entenderé todo.",
+          "options": [
+            "Pronto lo entenderé todo.",
+            "Pronto lo entendí todo.",
+            "Ahora entiendo todo.",
+            "No entiendo nada."
+          ]
+        },
+        {
+          "id": "w21-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "спра́шивать / спроси́ть",
+              "right": "preguntar"
+            },
+            {
+              "left": "отвеча́ть / отве́тить",
+              "right": "responder"
+            },
+            {
+              "left": "помога́ть / помо́чь",
+              "right": "ayudar"
+            },
+            {
+              "left": "звони́ть / позвони́ть",
+              "right": "llamar por teléfono"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Aspecto en infinitivo II y resumen",
+      "vocab": [
+        "открыва́ть / откры́ть",
+        "закрыва́ть / закры́ть",
+        "начина́ть / нача́ть",
+        "конча́ть / ко́нчить",
+        "уже́",
+        "ещё"
+      ],
+      "exercises": [
+        {
+          "id": "w22-e1",
+          "type": "choice",
+          "correctText": "чита́ла",
+          "options": [
+            "чита́ла",
+            "прочита́ла",
+            "прочита́ет",
+            "чита́ет"
+          ]
+        },
+        {
+          "id": "w22-e2",
+          "type": "choice",
+          "correctText": "прочита́ла",
+          "options": [
+            "прочита́ла",
+            "чита́ла",
+            "чита́ет",
+            "чита́ть"
+          ]
+        },
+        {
+          "id": "w22-e3",
+          "type": "choice",
+          "correctText": "пью",
+          "options": [
+            "пью",
+            "вы́пью",
+            "вы́пил",
+            "бу́ду пить"
+          ]
+        },
+        {
+          "id": "w22-e4",
+          "type": "choice",
+          "correctText": "вы́пил",
+          "options": [
+            "вы́пил",
+            "пил",
+            "пьёт",
+            "пи́ть"
+          ]
+        },
+        {
+          "id": "w22-e5",
+          "type": "choice",
+          "correctText": "Вчера́ я чита́л весь ве́чер.",
+          "options": [
+            "Вчера́ я чита́л весь ве́чер.",
+            "Вчера́ я прочита́л весь ве́чер.",
+            "Вчера́ я чита́ю весь ве́чер.",
+            "Вчера́ я бу́ду чита́ть весь ве́чер."
+          ]
+        },
+        {
+          "id": "w22-e6",
+          "type": "choice",
+          "correctText": "Я ча́сто чита́ю.",
+          "options": [
+            "Я ча́сто чита́ю.",
+            "Я прочита́л.",
+            "Я прочита́ю.",
+            "Я уже́ прочита́л."
+          ]
+        },
+        {
+          "id": "w22-e7",
+          "type": "order",
+          "answer": [
+            "Я",
+            "уже́",
+            "всё",
+            "сде́лал."
+          ],
+          "bank": [
+            "всё",
+            "сде́лал.",
+            "Я",
+            "уже́"
+          ]
+        },
+        {
+          "id": "w22-e8",
+          "type": "listen",
+          "correctText": "Cuando entré, ella estaba leyendo.",
+          "options": [
+            "Cuando entré, ella estaba leyendo.",
+            "Cuando entré, ella terminó de leer.",
+            "Ella lee siempre.",
+            "Ella leerá cuando entre."
+          ]
+        },
+        {
+          "id": "w22-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "открыва́ть / откры́ть",
+              "right": "abrir"
+            },
+            {
+              "left": "закрыва́ть / закры́ть",
+              "right": "cerrar"
+            },
+            {
+              "left": "начина́ть / нача́ть",
+              "right": "empezar"
+            },
+            {
+              "left": "конча́ть / ко́нчить",
+              "right": "terminar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Repaso intercalado: todo mezclado",
+      "vocab": [
+        "биле́т",
+        "по́езд",
+        "вокза́л",
+        "аэропо́рт",
+        "чемода́н",
+        "грани́ца"
+      ],
+      "exercises": [
+        {
+          "id": "w23-e1",
+          "type": "choice",
+          "correctText": "в",
+          "options": [
+            "в",
+            "на",
+            "о",
+            "из"
+          ]
+        },
+        {
+          "id": "w23-e2",
+          "type": "choice",
+          "correctText": "бы́ли",
+          "options": [
+            "бы́ли",
+            "был",
+            "была́",
+            "бы́ло"
+          ]
+        },
+        {
+          "id": "w23-e3",
+          "type": "choice",
+          "correctText": "сде́лал",
+          "options": [
+            "сде́лал",
+            "де́лал",
+            "де́лаю",
+            "бу́ду де́лать"
+          ]
+        },
+        {
+          "id": "w23-e4",
+          "type": "choice",
+          "correctText": "бра́та",
+          "options": [
+            "бра́та",
+            "брат",
+            "бра́ту",
+            "бра́том"
+          ]
+        },
+        {
+          "id": "w23-e5",
+          "type": "choice",
+          "correctText": "го́да",
+          "options": [
+            "го́да",
+            "лет",
+            "год",
+            "го́ды"
+          ]
+        },
+        {
+          "id": "w23-e6",
+          "type": "choice",
+          "correctText": "молоко́м",
+          "options": [
+            "молоко́м",
+            "молоко́",
+            "молоку́",
+            "молока́"
+          ]
+        },
+        {
+          "id": "w23-e7",
+          "type": "choice",
+          "correctText": "сестры́",
+          "options": [
+            "сестры́",
+            "сестра́",
+            "сестру́",
+            "сестре́"
+          ]
+        },
+        {
+          "id": "w23-e8",
+          "type": "choice",
+          "correctText": "смотре́л",
+          "options": [
+            "смотре́л",
+            "посмотре́л",
+            "смо́трит",
+            "бу́дет смотре́ть"
+          ]
+        },
+        {
+          "id": "w23-e9",
+          "type": "order",
+          "answer": [
+            "За́втра",
+            "я",
+            "пойду́",
+            "в",
+            "магази́н."
+          ],
+          "bank": [
+            "магази́н.",
+            "я",
+            "пойду́",
+            "За́втра",
+            "в"
+          ]
+        },
+        {
+          "id": "w23-e10",
+          "type": "listen",
+          "correctText": "Ayer estuve en el teatro con una amiga.",
+          "options": [
+            "Ayer estuve en el teatro con una amiga.",
+            "Ayer estuve en el cine con mi madre.",
+            "Mañana iré al teatro con una amiga.",
+            "Ayer estuve en el teatro con un amigo."
+          ]
+        },
+        {
+          "id": "w23-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "биле́т",
+              "right": "billete"
+            },
+            {
+              "left": "по́езд",
+              "right": "tren"
+            },
+            {
+              "left": "вокза́л",
+              "right": "estación de tren"
+            },
+            {
+              "left": "аэропо́рт",
+              "right": "aeropuerto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Tu primer A1: evaluación integradora",
+      "vocab": [
+        "па́спорт",
+        "ви́за",
+        "ка́рта",
+        "гости́ница",
+        "биле́т",
+        "чемода́н"
+      ],
+      "exercises": [
+        {
+          "id": "w24-e1",
+          "type": "choice",
+          "correctText": "зову́т",
+          "options": [
+            "зову́т",
+            "зову́",
+            "зовёт",
+            "звать"
+          ]
+        },
+        {
+          "id": "w24-e2",
+          "type": "choice",
+          "correctText": "прочита́л",
+          "options": [
+            "прочита́л",
+            "чита́л",
+            "чита́ю",
+            "бу́ду чита́ть"
+          ]
+        },
+        {
+          "id": "w24-e3",
+          "type": "choice",
+          "correctText": "есть",
+          "options": [
+            "есть",
+            "нет",
+            "бы́ли",
+            "был"
+          ]
+        },
+        {
+          "id": "w24-e4",
+          "type": "choice",
+          "correctText": "в",
+          "options": [
+            "в",
+            "на",
+            "из",
+            "от"
+          ]
+        },
+        {
+          "id": "w24-e5",
+          "type": "choice",
+          "correctText": "врачо́м",
+          "options": [
+            "врачо́м",
+            "врач",
+            "врача́",
+            "врачу́"
+          ]
+        },
+        {
+          "id": "w24-e6",
+          "type": "choice",
+          "correctText": "пойдём",
+          "options": [
+            "пойдём",
+            "ходи́ли",
+            "хо́дим",
+            "ходи́ть"
+          ]
+        },
+        {
+          "id": "w24-e7",
+          "type": "choice",
+          "correctText": "лет",
+          "options": [
+            "лет",
+            "го́да",
+            "год",
+            "го́ды"
+          ]
+        },
+        {
+          "id": "w24-e8",
+          "type": "choice",
+          "correctText": "изуча́ть",
+          "options": [
+            "изуча́ть",
+            "изучи́ть",
+            "изуча́ю",
+            "изуча́л"
+          ]
+        },
+        {
+          "id": "w24-e9",
+          "type": "order",
+          "answer": [
+            "Вчера́",
+            "я",
+            "была́",
+            "у",
+            "ма́мы",
+            "с",
+            "сестро́й."
+          ],
+          "bank": [
+            "была́",
+            "с",
+            "Вчера́",
+            "ма́мы",
+            "я",
+            "сестро́й.",
+            "у"
+          ]
+        },
+        {
+          "id": "w24-e10",
+          "type": "listen",
+          "correctText": "Buenos días. Un café con leche, por favor. ¿Cuánto le debo?",
+          "options": [
+            "Buenos días. Un café con leche, por favor. ¿Cuánto le debo?",
+            "Hola. Un té con leche, por favor. ¿Dónde está el baño?",
+            "Buenos días. Un café sin leche, por favor. ¿Cuánto cuesta?",
+            "Buenas noches. La cuenta, por favor."
+          ]
+        },
+        {
+          "id": "w24-match",
+          "type": "match",
+          "pairs": [
+            {
+              "left": "па́спорт",
+              "right": "pasaporte"
+            },
+            {
+              "left": "ви́за",
+              "right": "visado"
+            },
+            {
+              "left": "ка́рта",
+              "right": "mapa; tarjeta"
+            },
+            {
+              "left": "гости́ница",
+              "right": "hotel"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "w0001",
+      "ru": "приве́т"
+    },
+    {
+      "id": "w0002",
+      "ru": "здра́вствуйте"
+    },
+    {
+      "id": "w0003",
+      "ru": "до́брое у́тро"
+    },
+    {
+      "id": "w0004",
+      "ru": "до́брый день"
+    },
+    {
+      "id": "w0005",
+      "ru": "до́брый ве́чер"
+    },
+    {
+      "id": "w0006",
+      "ru": "споко́йной но́чи"
+    },
+    {
+      "id": "w0007",
+      "ru": "до свида́ния"
+    },
+    {
+      "id": "w0008",
+      "ru": "пока́"
+    },
+    {
+      "id": "w0009",
+      "ru": "спаси́бо"
+    },
+    {
+      "id": "w0010",
+      "ru": "пожа́луйста"
+    },
+    {
+      "id": "w0011",
+      "ru": "извини́те"
+    },
+    {
+      "id": "w0012",
+      "ru": "прости́те"
+    },
+    {
+      "id": "w0013",
+      "ru": "да"
+    },
+    {
+      "id": "w0014",
+      "ru": "нет"
+    },
+    {
+      "id": "w0015",
+      "ru": "хорошо́"
+    },
+    {
+      "id": "w0016",
+      "ru": "пло́хо"
+    },
+    {
+      "id": "w0017",
+      "ru": "норма́льно"
+    },
+    {
+      "id": "w0018",
+      "ru": "коне́чно"
+    },
+    {
+      "id": "w0019",
+      "ru": "ла́дно"
+    },
+    {
+      "id": "w0020",
+      "ru": "ничего́"
+    },
+    {
+      "id": "w0021",
+      "ru": "я"
+    },
+    {
+      "id": "w0022",
+      "ru": "ты"
+    },
+    {
+      "id": "w0023",
+      "ru": "он"
+    },
+    {
+      "id": "w0024",
+      "ru": "она́"
+    },
+    {
+      "id": "w0025",
+      "ru": "оно́"
+    },
+    {
+      "id": "w0026",
+      "ru": "мы"
+    },
+    {
+      "id": "w0027",
+      "ru": "вы"
+    },
+    {
+      "id": "w0028",
+      "ru": "они́"
+    },
+    {
+      "id": "w0029",
+      "ru": "мой"
+    },
+    {
+      "id": "w0030",
+      "ru": "твой"
+    },
+    {
+      "id": "w0031",
+      "ru": "наш"
+    },
+    {
+      "id": "w0032",
+      "ru": "ваш"
+    },
+    {
+      "id": "w0033",
+      "ru": "свой"
+    },
+    {
+      "id": "w0034",
+      "ru": "э́тот"
+    },
+    {
+      "id": "w0035",
+      "ru": "тот"
+    },
+    {
+      "id": "w0036",
+      "ru": "кто"
+    },
+    {
+      "id": "w0037",
+      "ru": "что"
+    },
+    {
+      "id": "w0038",
+      "ru": "где"
+    },
+    {
+      "id": "w0039",
+      "ru": "куда́"
+    },
+    {
+      "id": "w0040",
+      "ru": "отку́да"
+    },
+    {
+      "id": "w0041",
+      "ru": "когда́"
+    },
+    {
+      "id": "w0042",
+      "ru": "почему́"
+    },
+    {
+      "id": "w0043",
+      "ru": "заче́м"
+    },
+    {
+      "id": "w0044",
+      "ru": "как"
+    },
+    {
+      "id": "w0045",
+      "ru": "ско́лько"
+    },
+    {
+      "id": "w0046",
+      "ru": "како́й"
+    },
+    {
+      "id": "w0047",
+      "ru": "чей"
+    },
+    {
+      "id": "w0048",
+      "ru": "все"
+    },
+    {
+      "id": "w0049",
+      "ru": "всё"
+    },
+    {
+      "id": "w0050",
+      "ru": "ка́ждый"
+    },
+    {
+      "id": "w0051",
+      "ru": "друго́й"
+    },
+    {
+      "id": "w0052",
+      "ru": "сам"
+    },
+    {
+      "id": "w0053",
+      "ru": "никто́"
+    },
+    {
+      "id": "w0054",
+      "ru": "семья́"
+    },
+    {
+      "id": "w0055",
+      "ru": "ма́ма"
+    },
+    {
+      "id": "w0056",
+      "ru": "па́па"
+    },
+    {
+      "id": "w0057",
+      "ru": "мать"
+    },
+    {
+      "id": "w0058",
+      "ru": "оте́ц"
+    },
+    {
+      "id": "w0059",
+      "ru": "роди́тели"
+    },
+    {
+      "id": "w0060",
+      "ru": "сын"
+    },
+    {
+      "id": "w0061",
+      "ru": "дочь"
+    },
+    {
+      "id": "w0062",
+      "ru": "брат"
+    },
+    {
+      "id": "w0063",
+      "ru": "сестра́"
+    },
+    {
+      "id": "w0064",
+      "ru": "ба́бушка"
+    },
+    {
+      "id": "w0065",
+      "ru": "де́душка"
+    },
+    {
+      "id": "w0066",
+      "ru": "внук"
+    },
+    {
+      "id": "w0067",
+      "ru": "вну́чка"
+    },
+    {
+      "id": "w0068",
+      "ru": "дя́дя"
+    },
+    {
+      "id": "w0069",
+      "ru": "тётя"
+    },
+    {
+      "id": "w0070",
+      "ru": "муж"
+    },
+    {
+      "id": "w0071",
+      "ru": "жена́"
+    },
+    {
+      "id": "w0072",
+      "ru": "ребёнок"
+    },
+    {
+      "id": "w0073",
+      "ru": "ма́льчик"
+    },
+    {
+      "id": "w0074",
+      "ru": "де́вочка"
+    },
+    {
+      "id": "w0075",
+      "ru": "де́вушка"
+    },
+    {
+      "id": "w0076",
+      "ru": "па́рень"
+    },
+    {
+      "id": "w0077",
+      "ru": "мужчи́на"
+    },
+    {
+      "id": "w0078",
+      "ru": "же́нщина"
+    },
+    {
+      "id": "w0079",
+      "ru": "челове́к"
+    },
+    {
+      "id": "w0080",
+      "ru": "друг"
+    },
+    {
+      "id": "w0081",
+      "ru": "подру́га"
+    },
+    {
+      "id": "w0082",
+      "ru": "сосе́д"
+    },
+    {
+      "id": "w0083",
+      "ru": "гость"
+    },
+    {
+      "id": "w0084",
+      "ru": "и́мя"
+    },
+    {
+      "id": "w0085",
+      "ru": "фами́лия"
+    },
+    {
+      "id": "w0086",
+      "ru": "во́зраст"
+    },
+    {
+      "id": "w0087",
+      "ru": "еда́"
+    },
+    {
+      "id": "w0088",
+      "ru": "вода́"
+    },
+    {
+      "id": "w0089",
+      "ru": "хлеб"
+    },
+    {
+      "id": "w0090",
+      "ru": "молоко́"
+    },
+    {
+      "id": "w0091",
+      "ru": "чай"
+    },
+    {
+      "id": "w0092",
+      "ru": "ко́фе"
+    },
+    {
+      "id": "w0093",
+      "ru": "сок"
+    },
+    {
+      "id": "w0094",
+      "ru": "пи́во"
+    },
+    {
+      "id": "w0095",
+      "ru": "вино́"
+    },
+    {
+      "id": "w0096",
+      "ru": "мя́со"
+    },
+    {
+      "id": "w0097",
+      "ru": "ку́рица"
+    },
+    {
+      "id": "w0098",
+      "ru": "ры́ба"
+    },
+    {
+      "id": "w0099",
+      "ru": "яйцо́"
+    },
+    {
+      "id": "w0100",
+      "ru": "сыр"
+    },
+    {
+      "id": "w0101",
+      "ru": "ма́сло"
+    },
+    {
+      "id": "w0102",
+      "ru": "суп"
+    },
+    {
+      "id": "w0103",
+      "ru": "борщ"
+    },
+    {
+      "id": "w0104",
+      "ru": "сала́т"
+    },
+    {
+      "id": "w0105",
+      "ru": "рис"
+    },
+    {
+      "id": "w0106",
+      "ru": "карто́шка"
+    },
+    {
+      "id": "w0107",
+      "ru": "о́вощи"
+    },
+    {
+      "id": "w0108",
+      "ru": "фру́кты"
+    },
+    {
+      "id": "w0109",
+      "ru": "я́блоко"
+    },
+    {
+      "id": "w0110",
+      "ru": "бана́н"
+    },
+    {
+      "id": "w0111",
+      "ru": "апельси́н"
+    },
+    {
+      "id": "w0112",
+      "ru": "лимо́н"
+    },
+    {
+      "id": "w0113",
+      "ru": "помидо́р"
+    },
+    {
+      "id": "w0114",
+      "ru": "огуре́ц"
+    },
+    {
+      "id": "w0115",
+      "ru": "лук"
+    },
+    {
+      "id": "w0116",
+      "ru": "чесно́к"
+    },
+    {
+      "id": "w0117",
+      "ru": "соль"
+    },
+    {
+      "id": "w0118",
+      "ru": "са́хар"
+    },
+    {
+      "id": "w0119",
+      "ru": "пе́рец"
+    },
+    {
+      "id": "w0120",
+      "ru": "моро́женое"
+    },
+    {
+      "id": "w0121",
+      "ru": "шокола́д"
+    },
+    {
+      "id": "w0122",
+      "ru": "за́втрак"
+    },
+    {
+      "id": "w0123",
+      "ru": "обе́д"
+    },
+    {
+      "id": "w0124",
+      "ru": "у́жин"
+    },
+    {
+      "id": "w0125",
+      "ru": "рестора́н"
+    },
+    {
+      "id": "w0126",
+      "ru": "кафе́"
+    },
+    {
+      "id": "w0127",
+      "ru": "меню́"
+    },
+    {
+      "id": "w0128",
+      "ru": "счёт"
+    },
+    {
+      "id": "w0129",
+      "ru": "таре́лка"
+    },
+    {
+      "id": "w0130",
+      "ru": "стака́н"
+    },
+    {
+      "id": "w0131",
+      "ru": "ча́шка"
+    },
+    {
+      "id": "w0132",
+      "ru": "ви́лка"
+    },
+    {
+      "id": "w0133",
+      "ru": "ло́жка"
+    },
+    {
+      "id": "w0134",
+      "ru": "нож"
+    },
+    {
+      "id": "w0135",
+      "ru": "вку́сный"
+    },
+    {
+      "id": "w0136",
+      "ru": "дом"
+    },
+    {
+      "id": "w0137",
+      "ru": "кварти́ра"
+    },
+    {
+      "id": "w0138",
+      "ru": "ко́мната"
+    },
+    {
+      "id": "w0139",
+      "ru": "ку́хня"
+    },
+    {
+      "id": "w0140",
+      "ru": "ва́нная"
+    },
+    {
+      "id": "w0141",
+      "ru": "туале́т"
+    },
+    {
+      "id": "w0142",
+      "ru": "спа́льня"
+    },
+    {
+      "id": "w0143",
+      "ru": "дверь"
+    },
+    {
+      "id": "w0144",
+      "ru": "окно́"
+    },
+    {
+      "id": "w0145",
+      "ru": "стена́"
+    },
+    {
+      "id": "w0146",
+      "ru": "пол"
+    },
+    {
+      "id": "w0147",
+      "ru": "потоло́к"
+    },
+    {
+      "id": "w0148",
+      "ru": "ле́стница"
+    },
+    {
+      "id": "w0149",
+      "ru": "стол"
+    },
+    {
+      "id": "w0150",
+      "ru": "стул"
+    },
+    {
+      "id": "w0151",
+      "ru": "крова́ть"
+    },
+    {
+      "id": "w0152",
+      "ru": "дива́н"
+    },
+    {
+      "id": "w0153",
+      "ru": "шкаф"
+    },
+    {
+      "id": "w0154",
+      "ru": "ла́мпа"
+    },
+    {
+      "id": "w0155",
+      "ru": "зе́ркало"
+    },
+    {
+      "id": "w0156",
+      "ru": "холоди́льник"
+    },
+    {
+      "id": "w0157",
+      "ru": "плита́"
+    },
+    {
+      "id": "w0158",
+      "ru": "ключ"
+    },
+    {
+      "id": "w0159",
+      "ru": "телефо́н"
+    },
+    {
+      "id": "w0160",
+      "ru": "компью́тер"
+    },
+    {
+      "id": "w0161",
+      "ru": "телеви́зор"
+    },
+    {
+      "id": "w0162",
+      "ru": "кни́га"
+    },
+    {
+      "id": "w0163",
+      "ru": "тетра́дь"
+    },
+    {
+      "id": "w0164",
+      "ru": "ру́чка"
+    },
+    {
+      "id": "w0165",
+      "ru": "каранда́ш"
+    },
+    {
+      "id": "w0166",
+      "ru": "бума́га"
+    },
+    {
+      "id": "w0167",
+      "ru": "су́мка"
+    },
+    {
+      "id": "w0168",
+      "ru": "рюкза́к"
+    },
+    {
+      "id": "w0169",
+      "ru": "часы́"
+    },
+    {
+      "id": "w0170",
+      "ru": "очки́"
+    },
+    {
+      "id": "w0171",
+      "ru": "де́ньги"
+    },
+    {
+      "id": "w0172",
+      "ru": "вещь"
+    },
+    {
+      "id": "w0173",
+      "ru": "письмо́"
+    },
+    {
+      "id": "w0174",
+      "ru": "газе́та"
+    },
+    {
+      "id": "w0175",
+      "ru": "карти́на"
+    },
+    {
+      "id": "w0176",
+      "ru": "го́род"
+    },
+    {
+      "id": "w0177",
+      "ru": "дере́вня"
+    },
+    {
+      "id": "w0178",
+      "ru": "у́лица"
+    },
+    {
+      "id": "w0179",
+      "ru": "пло́щадь"
+    },
+    {
+      "id": "w0180",
+      "ru": "проспе́кт"
+    },
+    {
+      "id": "w0181",
+      "ru": "парк"
+    },
+    {
+      "id": "w0182",
+      "ru": "магази́н"
+    },
+    {
+      "id": "w0183",
+      "ru": "ры́нок"
+    },
+    {
+      "id": "w0184",
+      "ru": "апте́ка"
+    },
+    {
+      "id": "w0185",
+      "ru": "больни́ца"
+    },
+    {
+      "id": "w0186",
+      "ru": "шко́ла"
+    },
+    {
+      "id": "w0187",
+      "ru": "университе́т"
+    },
+    {
+      "id": "w0188",
+      "ru": "библиоте́ка"
+    },
+    {
+      "id": "w0189",
+      "ru": "музе́й"
+    },
+    {
+      "id": "w0190",
+      "ru": "теа́тр"
+    },
+    {
+      "id": "w0191",
+      "ru": "кино́"
+    },
+    {
+      "id": "w0192",
+      "ru": "це́рковь"
+    },
+    {
+      "id": "w0193",
+      "ru": "банк"
+    },
+    {
+      "id": "w0194",
+      "ru": "по́чта"
+    },
+    {
+      "id": "w0195",
+      "ru": "гости́ница"
+    },
+    {
+      "id": "w0196",
+      "ru": "вокза́л"
+    },
+    {
+      "id": "w0197",
+      "ru": "ста́нция"
+    },
+    {
+      "id": "w0198",
+      "ru": "аэропо́рт"
+    },
+    {
+      "id": "w0199",
+      "ru": "остано́вка"
+    },
+    {
+      "id": "w0200",
+      "ru": "метро́"
+    },
+    {
+      "id": "w0201",
+      "ru": "авто́бус"
+    },
+    {
+      "id": "w0202",
+      "ru": "трамва́й"
+    },
+    {
+      "id": "w0203",
+      "ru": "по́езд"
+    },
+    {
+      "id": "w0204",
+      "ru": "самолёт"
+    },
+    {
+      "id": "w0205",
+      "ru": "маши́на"
+    },
+    {
+      "id": "w0206",
+      "ru": "такси́"
+    },
+    {
+      "id": "w0207",
+      "ru": "велосипе́д"
+    },
+    {
+      "id": "w0208",
+      "ru": "биле́т"
+    },
+    {
+      "id": "w0209",
+      "ru": "па́спорт"
+    },
+    {
+      "id": "w0210",
+      "ru": "ви́за"
+    },
+    {
+      "id": "w0211",
+      "ru": "чемода́н"
+    },
+    {
+      "id": "w0212",
+      "ru": "ка́рта"
+    },
+    {
+      "id": "w0213",
+      "ru": "доро́га"
+    },
+    {
+      "id": "w0214",
+      "ru": "мост"
+    },
+    {
+      "id": "w0215",
+      "ru": "страна́"
+    },
+    {
+      "id": "w0216",
+      "ru": "грани́ца"
+    },
+    {
+      "id": "w0217",
+      "ru": "центр"
+    },
+    {
+      "id": "w0218",
+      "ru": "а́дрес"
+    },
+    {
+      "id": "w0219",
+      "ru": "вход"
+    },
+    {
+      "id": "w0220",
+      "ru": "вы́ход"
+    },
+    {
+      "id": "w0221",
+      "ru": "нале́во"
+    },
+    {
+      "id": "w0222",
+      "ru": "напра́во"
+    },
+    {
+      "id": "w0223",
+      "ru": "пря́мо"
+    },
+    {
+      "id": "w0224",
+      "ru": "здесь"
+    },
+    {
+      "id": "w0225",
+      "ru": "там"
+    },
+    {
+      "id": "w0226",
+      "ru": "далеко́"
+    },
+    {
+      "id": "w0227",
+      "ru": "бли́зко"
+    },
+    {
+      "id": "w0228",
+      "ru": "Росси́я"
+    },
+    {
+      "id": "w0229",
+      "ru": "Испа́ния"
+    },
+    {
+      "id": "w0230",
+      "ru": "Ме́ксика"
+    },
+    {
+      "id": "w0231",
+      "ru": "Аргенти́на"
+    },
+    {
+      "id": "w0232",
+      "ru": "Москва́"
+    },
+    {
+      "id": "w0233",
+      "ru": "ру́сский"
+    },
+    {
+      "id": "w0234",
+      "ru": "испа́нец"
+    },
+    {
+      "id": "w0235",
+      "ru": "испа́нка"
+    },
+    {
+      "id": "w0236",
+      "ru": "испа́нский"
+    },
+    {
+      "id": "w0237",
+      "ru": "англи́йский"
+    },
+    {
+      "id": "w0238",
+      "ru": "язы́к"
+    },
+    {
+      "id": "w0239",
+      "ru": "по-ру́сски"
+    },
+    {
+      "id": "w0240",
+      "ru": "по-испа́нски"
+    },
+    {
+      "id": "w0241",
+      "ru": "сло́во"
+    },
+    {
+      "id": "w0242",
+      "ru": "предложе́ние"
+    },
+    {
+      "id": "w0243",
+      "ru": "вопро́с"
+    },
+    {
+      "id": "w0244",
+      "ru": "отве́т"
+    },
+    {
+      "id": "w0245",
+      "ru": "уро́к"
+    },
+    {
+      "id": "w0246",
+      "ru": "перево́д"
+    },
+    {
+      "id": "w0247",
+      "ru": "слова́рь"
+    },
+    {
+      "id": "w0248",
+      "ru": "вре́мя"
+    },
+    {
+      "id": "w0249",
+      "ru": "час"
+    },
+    {
+      "id": "w0250",
+      "ru": "мину́та"
+    },
+    {
+      "id": "w0251",
+      "ru": "секу́нда"
+    },
+    {
+      "id": "w0252",
+      "ru": "день"
+    },
+    {
+      "id": "w0253",
+      "ru": "ночь"
+    },
+    {
+      "id": "w0254",
+      "ru": "у́тро"
+    },
+    {
+      "id": "w0255",
+      "ru": "ве́чер"
+    },
+    {
+      "id": "w0256",
+      "ru": "неде́ля"
+    },
+    {
+      "id": "w0257",
+      "ru": "ме́сяц"
+    },
+    {
+      "id": "w0258",
+      "ru": "год"
+    },
+    {
+      "id": "w0259",
+      "ru": "век"
+    },
+    {
+      "id": "w0260",
+      "ru": "сего́дня"
+    },
+    {
+      "id": "w0261",
+      "ru": "за́втра"
+    },
+    {
+      "id": "w0262",
+      "ru": "вчера́"
+    },
+    {
+      "id": "w0263",
+      "ru": "сейча́с"
+    },
+    {
+      "id": "w0264",
+      "ru": "пото́м"
+    },
+    {
+      "id": "w0265",
+      "ru": "уже́"
+    },
+    {
+      "id": "w0266",
+      "ru": "ещё"
+    },
+    {
+      "id": "w0267",
+      "ru": "всегда́"
+    },
+    {
+      "id": "w0268",
+      "ru": "никогда́"
+    },
+    {
+      "id": "w0269",
+      "ru": "ча́сто"
+    },
+    {
+      "id": "w0270",
+      "ru": "ре́дко"
+    },
+    {
+      "id": "w0271",
+      "ru": "иногда́"
+    },
+    {
+      "id": "w0272",
+      "ru": "ра́но"
+    },
+    {
+      "id": "w0273",
+      "ru": "по́здно"
+    },
+    {
+      "id": "w0274",
+      "ru": "понеде́льник"
+    },
+    {
+      "id": "w0275",
+      "ru": "вто́рник"
+    },
+    {
+      "id": "w0276",
+      "ru": "среда́"
+    },
+    {
+      "id": "w0277",
+      "ru": "четве́рг"
+    },
+    {
+      "id": "w0278",
+      "ru": "пя́тница"
+    },
+    {
+      "id": "w0279",
+      "ru": "суббо́та"
+    },
+    {
+      "id": "w0280",
+      "ru": "воскресе́нье"
+    },
+    {
+      "id": "w0281",
+      "ru": "янва́рь"
+    },
+    {
+      "id": "w0282",
+      "ru": "февра́ль"
+    },
+    {
+      "id": "w0283",
+      "ru": "март"
+    },
+    {
+      "id": "w0284",
+      "ru": "апре́ль"
+    },
+    {
+      "id": "w0285",
+      "ru": "май"
+    },
+    {
+      "id": "w0286",
+      "ru": "ию́нь"
+    },
+    {
+      "id": "w0287",
+      "ru": "ию́ль"
+    },
+    {
+      "id": "w0288",
+      "ru": "а́вгуст"
+    },
+    {
+      "id": "w0289",
+      "ru": "сентя́брь"
+    },
+    {
+      "id": "w0290",
+      "ru": "октя́брь"
+    },
+    {
+      "id": "w0291",
+      "ru": "ноя́брь"
+    },
+    {
+      "id": "w0292",
+      "ru": "дека́брь"
+    },
+    {
+      "id": "w0293",
+      "ru": "зима́"
+    },
+    {
+      "id": "w0294",
+      "ru": "весна́"
+    },
+    {
+      "id": "w0295",
+      "ru": "ле́то"
+    },
+    {
+      "id": "w0296",
+      "ru": "о́сень"
+    },
+    {
+      "id": "w0297",
+      "ru": "пра́здник"
+    },
+    {
+      "id": "w0298",
+      "ru": "пого́да"
+    },
+    {
+      "id": "w0299",
+      "ru": "со́лнце"
+    },
+    {
+      "id": "w0300",
+      "ru": "луна́"
+    },
+    {
+      "id": "w0301",
+      "ru": "звезда́"
+    },
+    {
+      "id": "w0302",
+      "ru": "не́бо"
+    },
+    {
+      "id": "w0303",
+      "ru": "о́блако"
+    },
+    {
+      "id": "w0304",
+      "ru": "дождь"
+    },
+    {
+      "id": "w0305",
+      "ru": "снег"
+    },
+    {
+      "id": "w0306",
+      "ru": "ве́тер"
+    },
+    {
+      "id": "w0307",
+      "ru": "моро́з"
+    },
+    {
+      "id": "w0308",
+      "ru": "жара́"
+    },
+    {
+      "id": "w0309",
+      "ru": "хо́лодно"
+    },
+    {
+      "id": "w0310",
+      "ru": "тепло́"
+    },
+    {
+      "id": "w0311",
+      "ru": "жа́рко"
+    },
+    {
+      "id": "w0312",
+      "ru": "мо́ре"
+    },
+    {
+      "id": "w0313",
+      "ru": "река́"
+    },
+    {
+      "id": "w0314",
+      "ru": "о́зеро"
+    },
+    {
+      "id": "w0315",
+      "ru": "гора́"
+    },
+    {
+      "id": "w0316",
+      "ru": "лес"
+    },
+    {
+      "id": "w0317",
+      "ru": "по́ле"
+    },
+    {
+      "id": "w0318",
+      "ru": "о́стров"
+    },
+    {
+      "id": "w0319",
+      "ru": "де́рево"
+    },
+    {
+      "id": "w0320",
+      "ru": "цвето́к"
+    },
+    {
+      "id": "w0321",
+      "ru": "трава́"
+    },
+    {
+      "id": "w0322",
+      "ru": "земля́"
+    },
+    {
+      "id": "w0323",
+      "ru": "во́здух"
+    },
+    {
+      "id": "w0324",
+      "ru": "ого́нь"
+    },
+    {
+      "id": "w0325",
+      "ru": "соба́ка"
+    },
+    {
+      "id": "w0326",
+      "ru": "кот"
+    },
+    {
+      "id": "w0327",
+      "ru": "ко́шка"
+    },
+    {
+      "id": "w0328",
+      "ru": "ло́шадь"
+    },
+    {
+      "id": "w0329",
+      "ru": "коро́ва"
+    },
+    {
+      "id": "w0330",
+      "ru": "свинья́"
+    },
+    {
+      "id": "w0331",
+      "ru": "медве́дь"
+    },
+    {
+      "id": "w0332",
+      "ru": "волк"
+    },
+    {
+      "id": "w0333",
+      "ru": "пти́ца"
+    },
+    {
+      "id": "w0334",
+      "ru": "те́ло"
+    },
+    {
+      "id": "w0335",
+      "ru": "голова́"
+    },
+    {
+      "id": "w0336",
+      "ru": "лицо́"
+    },
+    {
+      "id": "w0337",
+      "ru": "во́лосы"
+    },
+    {
+      "id": "w0338",
+      "ru": "глаз"
+    },
+    {
+      "id": "w0339",
+      "ru": "у́хо"
+    },
+    {
+      "id": "w0340",
+      "ru": "нос"
+    },
+    {
+      "id": "w0341",
+      "ru": "рот"
+    },
+    {
+      "id": "w0342",
+      "ru": "зуб"
+    },
+    {
+      "id": "w0343",
+      "ru": "ше́я"
+    },
+    {
+      "id": "w0344",
+      "ru": "плечо́"
+    },
+    {
+      "id": "w0345",
+      "ru": "рука́"
+    },
+    {
+      "id": "w0346",
+      "ru": "па́лец"
+    },
+    {
+      "id": "w0347",
+      "ru": "нога́"
+    },
+    {
+      "id": "w0348",
+      "ru": "спина́"
+    },
+    {
+      "id": "w0349",
+      "ru": "живо́т"
+    },
+    {
+      "id": "w0350",
+      "ru": "се́рдце"
+    },
+    {
+      "id": "w0351",
+      "ru": "кровь"
+    },
+    {
+      "id": "w0352",
+      "ru": "здоро́вье"
+    },
+    {
+      "id": "w0353",
+      "ru": "врач"
+    },
+    {
+      "id": "w0354",
+      "ru": "лека́рство"
+    },
+    {
+      "id": "w0355",
+      "ru": "боль"
+    },
+    {
+      "id": "w0356",
+      "ru": "боле́знь"
+    },
+    {
+      "id": "w0357",
+      "ru": "по́мощь"
+    },
+    {
+      "id": "w0358",
+      "ru": "ско́рая по́мощь"
+    },
+    {
+      "id": "w0359",
+      "ru": "боле́ть"
+    },
+    {
+      "id": "w0360",
+      "ru": "оде́жда"
+    },
+    {
+      "id": "w0361",
+      "ru": "руба́шка"
+    },
+    {
+      "id": "w0362",
+      "ru": "футбо́лка"
+    },
+    {
+      "id": "w0363",
+      "ru": "брю́ки"
+    },
+    {
+      "id": "w0364",
+      "ru": "джи́нсы"
+    },
+    {
+      "id": "w0365",
+      "ru": "ю́бка"
+    },
+    {
+      "id": "w0366",
+      "ru": "пла́тье"
+    },
+    {
+      "id": "w0367",
+      "ru": "ку́ртка"
+    },
+    {
+      "id": "w0368",
+      "ru": "пальто́"
+    },
+    {
+      "id": "w0369",
+      "ru": "ша́пка"
+    },
+    {
+      "id": "w0370",
+      "ru": "шарф"
+    },
+    {
+      "id": "w0371",
+      "ru": "перча́тки"
+    },
+    {
+      "id": "w0372",
+      "ru": "о́бувь"
+    },
+    {
+      "id": "w0373",
+      "ru": "боти́нки"
+    },
+    {
+      "id": "w0374",
+      "ru": "носки́"
+    },
+    {
+      "id": "w0375",
+      "ru": "цвет"
+    },
+    {
+      "id": "w0376",
+      "ru": "бе́лый"
+    },
+    {
+      "id": "w0377",
+      "ru": "чёрный"
+    },
+    {
+      "id": "w0378",
+      "ru": "кра́сный"
+    },
+    {
+      "id": "w0379",
+      "ru": "си́ний"
+    },
+    {
+      "id": "w0380",
+      "ru": "голубо́й"
+    },
+    {
+      "id": "w0381",
+      "ru": "зелёный"
+    },
+    {
+      "id": "w0382",
+      "ru": "жёлтый"
+    },
+    {
+      "id": "w0383",
+      "ru": "се́рый"
+    },
+    {
+      "id": "w0384",
+      "ru": "кори́чневый"
+    },
+    {
+      "id": "w0385",
+      "ru": "ро́зовый"
+    },
+    {
+      "id": "w0386",
+      "ru": "ора́нжевый"
+    },
+    {
+      "id": "w0387",
+      "ru": "фиоле́товый"
+    },
+    {
+      "id": "w0388",
+      "ru": "рабо́та"
+    },
+    {
+      "id": "w0389",
+      "ru": "о́фис"
+    },
+    {
+      "id": "w0390",
+      "ru": "учи́тель"
+    },
+    {
+      "id": "w0391",
+      "ru": "учи́тельница"
+    },
+    {
+      "id": "w0392",
+      "ru": "студе́нт"
+    },
+    {
+      "id": "w0393",
+      "ru": "студе́нтка"
+    },
+    {
+      "id": "w0394",
+      "ru": "учени́к"
+    },
+    {
+      "id": "w0395",
+      "ru": "инжене́р"
+    },
+    {
+      "id": "w0396",
+      "ru": "программи́ст"
+    },
+    {
+      "id": "w0397",
+      "ru": "продаве́ц"
+    },
+    {
+      "id": "w0398",
+      "ru": "по́вар"
+    },
+    {
+      "id": "w0399",
+      "ru": "води́тель"
+    },
+    {
+      "id": "w0400",
+      "ru": "полице́йский"
+    },
+    {
+      "id": "w0401",
+      "ru": "писа́тель"
+    },
+    {
+      "id": "w0402",
+      "ru": "худо́жник"
+    },
+    {
+      "id": "w0403",
+      "ru": "нача́льник"
+    },
+    {
+      "id": "w0404",
+      "ru": "колле́га"
+    },
+    {
+      "id": "w0405",
+      "ru": "фи́рма"
+    },
+    {
+      "id": "w0406",
+      "ru": "экза́мен"
+    },
+    {
+      "id": "w0407",
+      "ru": "класс"
+    },
+    {
+      "id": "w0408",
+      "ru": "зада́ние"
+    },
+    {
+      "id": "w0409",
+      "ru": "оши́бка"
+    },
+    {
+      "id": "w0410",
+      "ru": "о́тпуск"
+    },
+    {
+      "id": "w0411",
+      "ru": "кани́кулы"
+    },
+    {
+      "id": "w0412",
+      "ru": "большо́й"
+    },
+    {
+      "id": "w0413",
+      "ru": "ма́ленький"
+    },
+    {
+      "id": "w0414",
+      "ru": "но́вый"
+    },
+    {
+      "id": "w0415",
+      "ru": "ста́рый"
+    },
+    {
+      "id": "w0416",
+      "ru": "молодо́й"
+    },
+    {
+      "id": "w0417",
+      "ru": "хоро́ший"
+    },
+    {
+      "id": "w0418",
+      "ru": "плохо́й"
+    },
+    {
+      "id": "w0419",
+      "ru": "краси́вый"
+    },
+    {
+      "id": "w0420",
+      "ru": "интере́сный"
+    },
+    {
+      "id": "w0421",
+      "ru": "ску́чный"
+    },
+    {
+      "id": "w0422",
+      "ru": "лёгкий"
+    },
+    {
+      "id": "w0423",
+      "ru": "тру́дный"
+    },
+    {
+      "id": "w0424",
+      "ru": "тяжёлый"
+    },
+    {
+      "id": "w0425",
+      "ru": "дорого́й"
+    },
+    {
+      "id": "w0426",
+      "ru": "дешёвый"
+    },
+    {
+      "id": "w0427",
+      "ru": "горя́чий"
+    },
+    {
+      "id": "w0428",
+      "ru": "холо́дный"
+    },
+    {
+      "id": "w0429",
+      "ru": "тёплый"
+    },
+    {
+      "id": "w0430",
+      "ru": "дли́нный"
+    },
+    {
+      "id": "w0431",
+      "ru": "коро́ткий"
+    },
+    {
+      "id": "w0432",
+      "ru": "высо́кий"
+    },
+    {
+      "id": "w0433",
+      "ru": "ни́зкий"
+    },
+    {
+      "id": "w0434",
+      "ru": "широ́кий"
+    },
+    {
+      "id": "w0435",
+      "ru": "у́зкий"
+    },
+    {
+      "id": "w0436",
+      "ru": "бы́стрый"
+    },
+    {
+      "id": "w0437",
+      "ru": "ме́дленный"
+    },
+    {
+      "id": "w0438",
+      "ru": "си́льный"
+    },
+    {
+      "id": "w0439",
+      "ru": "сла́бый"
+    },
+    {
+      "id": "w0440",
+      "ru": "бога́тый"
+    },
+    {
+      "id": "w0441",
+      "ru": "бе́дный"
+    },
+    {
+      "id": "w0442",
+      "ru": "чи́стый"
+    },
+    {
+      "id": "w0443",
+      "ru": "гря́зный"
+    },
+    {
+      "id": "w0444",
+      "ru": "по́лный"
+    },
+    {
+      "id": "w0445",
+      "ru": "пусто́й"
+    },
+    {
+      "id": "w0446",
+      "ru": "откры́тый"
+    },
+    {
+      "id": "w0447",
+      "ru": "закры́тый"
+    },
+    {
+      "id": "w0448",
+      "ru": "пра́вильный"
+    },
+    {
+      "id": "w0449",
+      "ru": "ва́жный"
+    },
+    {
+      "id": "w0450",
+      "ru": "свобо́дный"
+    },
+    {
+      "id": "w0451",
+      "ru": "за́нятый"
+    },
+    {
+      "id": "w0452",
+      "ru": "счастли́вый"
+    },
+    {
+      "id": "w0453",
+      "ru": "весёлый"
+    },
+    {
+      "id": "w0454",
+      "ru": "гру́стный"
+    },
+    {
+      "id": "w0455",
+      "ru": "уста́лый"
+    },
+    {
+      "id": "w0456",
+      "ru": "гото́вый"
+    },
+    {
+      "id": "w0457",
+      "ru": "до́брый"
+    },
+    {
+      "id": "w0458",
+      "ru": "злой"
+    },
+    {
+      "id": "w0459",
+      "ru": "у́мный"
+    },
+    {
+      "id": "w0460",
+      "ru": "глу́пый"
+    },
+    {
+      "id": "w0461",
+      "ru": "люби́мый"
+    },
+    {
+      "id": "w0462",
+      "ru": "быть"
+    },
+    {
+      "id": "w0463",
+      "ru": "де́лать / сде́лать"
+    },
+    {
+      "id": "w0464",
+      "ru": "говори́ть / сказа́ть"
+    },
+    {
+      "id": "w0465",
+      "ru": "чита́ть / прочита́ть"
+    },
+    {
+      "id": "w0466",
+      "ru": "писа́ть / написа́ть"
+    },
+    {
+      "id": "w0467",
+      "ru": "слу́шать / послу́шать"
+    },
+    {
+      "id": "w0468",
+      "ru": "слы́шать / услы́шать"
+    },
+    {
+      "id": "w0469",
+      "ru": "смотре́ть / посмотре́ть"
+    },
+    {
+      "id": "w0470",
+      "ru": "ви́деть / уви́деть"
+    },
+    {
+      "id": "w0471",
+      "ru": "знать"
+    },
+    {
+      "id": "w0472",
+      "ru": "понима́ть / поня́ть"
+    },
+    {
+      "id": "w0473",
+      "ru": "ду́мать / поду́мать"
+    },
+    {
+      "id": "w0474",
+      "ru": "учи́ть / вы́учить"
+    },
+    {
+      "id": "w0475",
+      "ru": "изуча́ть / изучи́ть"
+    },
+    {
+      "id": "w0476",
+      "ru": "рабо́тать"
+    },
+    {
+      "id": "w0477",
+      "ru": "жить"
+    },
+    {
+      "id": "w0478",
+      "ru": "есть / съесть"
+    },
+    {
+      "id": "w0479",
+      "ru": "пить / вы́пить"
+    },
+    {
+      "id": "w0480",
+      "ru": "гото́вить / пригото́вить"
+    },
+    {
+      "id": "w0481",
+      "ru": "спать"
+    },
+    {
+      "id": "w0482",
+      "ru": "встава́ть / встать"
+    },
+    {
+      "id": "w0483",
+      "ru": "ложи́ться / лечь"
+    },
+    {
+      "id": "w0484",
+      "ru": "идти́ / пойти́"
+    },
+    {
+      "id": "w0485",
+      "ru": "ходи́ть"
+    },
+    {
+      "id": "w0486",
+      "ru": "е́хать / пое́хать"
+    },
+    {
+      "id": "w0487",
+      "ru": "е́здить"
+    },
+    {
+      "id": "w0488",
+      "ru": "лете́ть / полете́ть"
+    },
+    {
+      "id": "w0489",
+      "ru": "приходи́ть / прийти́"
+    },
+    {
+      "id": "w0490",
+      "ru": "уходи́ть / уйти́"
+    },
+    {
+      "id": "w0491",
+      "ru": "покупа́ть / купи́ть"
+    },
+    {
+      "id": "w0492",
+      "ru": "продава́ть / прода́ть"
+    },
+    {
+      "id": "w0493",
+      "ru": "плати́ть / заплати́ть"
+    },
+    {
+      "id": "w0494",
+      "ru": "дава́ть / дать"
+    },
+    {
+      "id": "w0495",
+      "ru": "брать / взять"
+    },
+    {
+      "id": "w0496",
+      "ru": "получа́ть / получи́ть"
+    },
+    {
+      "id": "w0497",
+      "ru": "люби́ть"
+    },
+    {
+      "id": "w0498",
+      "ru": "нра́виться / понра́виться"
+    },
+    {
+      "id": "w0499",
+      "ru": "хоте́ть / захоте́ть"
+    },
+    {
+      "id": "w0500",
+      "ru": "мочь / смочь"
+    },
+    {
+      "id": "w0501",
+      "ru": "уме́ть"
+    },
+    {
+      "id": "w0502",
+      "ru": "спра́шивать / спроси́ть"
+    },
+    {
+      "id": "w0503",
+      "ru": "отвеча́ть / отве́тить"
+    },
+    {
+      "id": "w0504",
+      "ru": "проси́ть / попроси́ть"
+    },
+    {
+      "id": "w0505",
+      "ru": "помога́ть / помо́чь"
+    },
+    {
+      "id": "w0506",
+      "ru": "открыва́ть / откры́ть"
+    },
+    {
+      "id": "w0507",
+      "ru": "закрыва́ть / закры́ть"
+    },
+    {
+      "id": "w0508",
+      "ru": "начина́ть / нача́ть"
+    },
+    {
+      "id": "w0509",
+      "ru": "конча́ть / ко́нчить"
+    },
+    {
+      "id": "w0510",
+      "ru": "ждать / подожда́ть"
+    },
+    {
+      "id": "w0511",
+      "ru": "иска́ть / поиска́ть"
+    },
+    {
+      "id": "w0512",
+      "ru": "находи́ть / найти́"
+    },
+    {
+      "id": "w0513",
+      "ru": "теря́ть / потеря́ть"
+    },
+    {
+      "id": "w0514",
+      "ru": "по́мнить"
+    },
+    {
+      "id": "w0515",
+      "ru": "забыва́ть / забы́ть"
+    },
+    {
+      "id": "w0516",
+      "ru": "игра́ть / сыгра́ть"
+    },
+    {
+      "id": "w0517",
+      "ru": "петь / спеть"
+    },
+    {
+      "id": "w0518",
+      "ru": "танцева́ть"
+    },
+    {
+      "id": "w0519",
+      "ru": "гуля́ть / погуля́ть"
+    },
+    {
+      "id": "w0520",
+      "ru": "отдыха́ть / отдохну́ть"
+    },
+    {
+      "id": "w0521",
+      "ru": "звони́ть / позвони́ть"
+    },
+    {
+      "id": "w0522",
+      "ru": "встреча́ть / встре́тить"
+    },
+    {
+      "id": "w0523",
+      "ru": "сиде́ть"
+    },
+    {
+      "id": "w0524",
+      "ru": "стоя́ть"
+    },
+    {
+      "id": "w0525",
+      "ru": "лежа́ть"
+    },
+    {
+      "id": "w0526",
+      "ru": "и"
+    },
+    {
+      "id": "w0527",
+      "ru": "а"
+    },
+    {
+      "id": "w0528",
+      "ru": "но"
+    },
+    {
+      "id": "w0529",
+      "ru": "и́ли"
+    },
+    {
+      "id": "w0530",
+      "ru": "потому́ что"
+    },
+    {
+      "id": "w0531",
+      "ru": "поэ́тому"
+    },
+    {
+      "id": "w0532",
+      "ru": "е́сли"
+    },
+    {
+      "id": "w0533",
+      "ru": "что́бы"
+    },
+    {
+      "id": "w0534",
+      "ru": "хотя́"
+    },
+    {
+      "id": "w0535",
+      "ru": "то́же"
+    },
+    {
+      "id": "w0536",
+      "ru": "та́кже"
+    },
+    {
+      "id": "w0537",
+      "ru": "то́лько"
+    },
+    {
+      "id": "w0538",
+      "ru": "о́чень"
+    },
+    {
+      "id": "w0539",
+      "ru": "мно́го"
+    },
+    {
+      "id": "w0540",
+      "ru": "ма́ло"
+    },
+    {
+      "id": "w0541",
+      "ru": "немно́го"
+    },
+    {
+      "id": "w0542",
+      "ru": "сли́шком"
+    },
+    {
+      "id": "w0543",
+      "ru": "почти́"
+    },
+    {
+      "id": "w0544",
+      "ru": "вме́сте"
+    },
+    {
+      "id": "w0545",
+      "ru": "мо́жет быть"
+    },
+    {
+      "id": "w0546",
+      "ru": "наприме́р"
+    },
+    {
+      "id": "w0547",
+      "ru": "мо́жно"
+    },
+    {
+      "id": "w0548",
+      "ru": "нельзя́"
+    },
+    {
+      "id": "w0549",
+      "ru": "на́до"
+    },
+    {
+      "id": "w0550",
+      "ru": "в"
+    },
+    {
+      "id": "w0551",
+      "ru": "на"
+    },
+    {
+      "id": "w0552",
+      "ru": "с"
+    },
+    {
+      "id": "w0553",
+      "ru": "без"
+    },
+    {
+      "id": "w0554",
+      "ru": "для"
+    },
+    {
+      "id": "w0555",
+      "ru": "из"
+    },
+    {
+      "id": "w0556",
+      "ru": "от"
+    },
+    {
+      "id": "w0557",
+      "ru": "к"
+    },
+    {
+      "id": "w0558",
+      "ru": "по"
+    },
+    {
+      "id": "w0559",
+      "ru": "о"
+    },
+    {
+      "id": "w0560",
+      "ru": "у"
+    },
+    {
+      "id": "w0561",
+      "ru": "за"
+    },
+    {
+      "id": "w0562",
+      "ru": "под"
+    },
+    {
+      "id": "w0563",
+      "ru": "над"
+    },
+    {
+      "id": "w0564",
+      "ru": "пе́ред"
+    },
+    {
+      "id": "w0565",
+      "ru": "ме́жду"
+    },
+    {
+      "id": "w0566",
+      "ru": "по́сле"
+    },
+    {
+      "id": "w0567",
+      "ru": "до"
+    },
+    {
+      "id": "w0568",
+      "ru": "о́коло"
+    }
+  ]
+}

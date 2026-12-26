@@ -1,0 +1,21 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "ezdavai",
+  "outputfilename": "ezdavai",
+  "frontend:dir": ".",
+  "frontend:install": "",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://127.0.0.1:5173",
+  "author": {
+    "name": "Darks Cat Studios",
+    "email": ""
+  },
+  "info": {
+    "companyName": "Darks Cat Studios",
+    "productName": "ezdavai · Ruso desde cero",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026 Darks Cat Studios",
+    "comments": "Aprende ruso desde cero: 24 semanas, micro-lecciones y repaso espaciado."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "ezdavai-ruso-desde-cero",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Darks Cat Studios",
+  "description": "ezdavai · app para aprender ruso desde cero, de español a ruso.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && node scripts/export-e2e-data.mjs && playwright test",
+    "test:all": "npm run test && npm run test:e2e",
+    "desktop:build": "wails build -skipbindings -clean && node scripts/install-desktop.mjs",
+    "desktop:install": "node scripts/install-desktop.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/unbounded": "^5.3.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "^4.14.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
