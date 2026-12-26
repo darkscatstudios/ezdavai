@@ -46,3 +46,12 @@ Pasos recomendados tras publicar la versión 1.4.0:
 4. Usar «Inspección de URL» en la portada y en `/diccionario/` y solicitar la indexación.
 
 Mientras tanto, las páginas estáticas y el sitemap dejan el contenido listo para que cualquier rastreador que llegue al sitio lo pueda leer sin ejecutar React.
+
+## Comprobaciones realizadas (26-12-2026)
+
+- `npm test`: **55/55** pruebas en 6 archivos; las 4 pruebas nuevas cubren orden de las 1300 entradas en ambas direcciones, inversión de la entrada, búsqueda sin tildes, letras iniciales y filtro alfabético.
+- `npm run test:all`: **16/16** E2E; incluye diccionario en la app (búsqueda «agua» → «вода́», cambio a ruso → español, audio con respuesta `206` y `is-playing`, alta en el mazo) y prueba de `robots.txt`, `sitemap.xml` y las dos páginas estáticas con 1300 artículos y búsqueda local. Auditoría axe sin violaciones en 15 estados.
+- Web pública https://darkscatstudios.github.io/ezdavai/: devuelve 200 para portada, `robots.txt`, `sitemap.xml`, `og-image.png`, `/diccionario/` y `/diccionario/ruso-espanol/`. Las páginas estáticas tienen 1300 entradas cada una y el buscador devuelve «libro» → «кни́га»; el enlace de audio responde 200. La ruta `#/diccionario` de la app pública busca, cambia de dirección y reproduce el MP3 (`206`, `is-playing`).
+- Wails v1.4.0: instalador silencioso correcto; el ejecutable instalado coincide en SHA-256 con el portable; UIAutomation abrió «Diccionario», buscó «agua» y encontró «вода́», invocó el audio y mostró «ezdavai · v1.4» en Ajustes.
+- Release https://github.com/darkscatstudios/ezdavai/releases/tag/v1.4.0: tres assets cargados (22.567.424 bytes el ejecutable; 14.994.727 bytes el instalador; 172 bytes `SHA256SUMS.txt`).
+- Estado en Google en el momento de cerrar: la web ya es rastreable y está en el sitemap, pero las consultas de búsqueda realizadas ese día aún no mostraban la propiedad. No se ha podido enviar desde Search Console porque falta verificar la propiedad con una cuenta de Google. Google no ofrece una API pública general para forzar la indexación; el envío del sitemap y la solicitud de inspección son pasos manuales de la cuenta propietaria.
