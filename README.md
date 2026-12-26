@@ -136,6 +136,16 @@ Stack: Vite 8, React 19, TypeScript 7 estricto, Vitest 5, Playwright 1.66, axe-c
 
 Proyecto de Superdesign creado antes del renombre con el título [давай · Ruso desde cero](https://superdesign.dev/teams/eb175161-a512-4ba6-bb06-d0f199387a98/projects/dbb69713-d8a5-428f-89c4-8f7efa610fdc). En `.superdesign/README.md` están los tres drafts importados y sus previews (onboarding, inicio y lección); conservan la marca anterior. Son maquetas estáticas de revisión: la app implementada es la fuente de verdad.
 
+## Licencia
+
+© 2026 **Darks Cat Studios**. La app, su código fuente y sus recursos están bajo **[Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es)**.
+
+- Se puede usar la app y compartir copias sin cambios con fines no comerciales, siempre que se acredite a **Darks Cat Studios** y se enlace la licencia.
+- **No se permite lucrar con la app ni con su código** ni usar material modificado derivado de ellos.
+- El texto legal completo está en [`LICENSE`](LICENSE). Para permisos comerciales o de adaptación, hay que pedir autorización expresa a Darks Cat Studios.
+
+Es una licencia de código disponible con uso gratuito no comercial, no una licencia open source: restringe expresamente el uso comercial y las obras derivadas.
+
 ## Créditos y antecedentes
 
 Contenido basado en la guía `Ruso_desde_cero_plan_24_semanas.pdf` y el manual `Ruso_desde_cero.pdf` del usuario. La evaluación de las playlists que alimenta la guía fue estructural (metadatos, títulos, orden, duración y descripción pública), no un visionado íntegro. Las fuentes académicas citadas están en la propia página de la Guía y en el PDF de 24 semanas.

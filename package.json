@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "author": "Darks Cat Studios",
+  "license": "CC-BY-NC-ND-4.0",
   "description": "ezdavai · app para aprender ruso desde cero, de español a ruso.",
   "type": "module",
   "scripts": {
